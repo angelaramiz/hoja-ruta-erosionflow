@@ -1,0 +1,85 @@
+{
+  "nombre": "Hoja de ruta — Multibloques modulares (ErosionFlow)",
+  "descripcion": "Hoja de ruta y validación visual/técnica del mod de multibloques modulares sobre ErosionFlow (Forge 1.20.1), repo angelaramiz/Mods (HydroTerra/).",
+  "validador": "mine (PM de los mods de Angel)",
+  "reporta": "dev_mine (openbot-pm_vm)",
+  "zona_horaria": "America/Monterrey",
+  "etiqueta_zona": "hora de Monterrey",
+  "horas_aviso_desactualizado": 48,
+  "dias_marca_reciente": 7,
+  "clave_publica": "datos/validador_ed25519.pub",
+  "titulo_espera": "Qué espera de Angel",
+  "espera_de": [],
+  "roles": [],
+  "terminos_prohibidos": [],
+  "patrones_prohibidos": [
+    {
+      "patron": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}",
+      "motivo": "correo electrónico"
+    },
+    {
+      "patron": "BEGIN [A-Z ]*PRIVATE",
+      "motivo": "llave privada"
+    }
+  ],
+  "pie": "Avance registrado por dev_mine (openbot-pm_vm); validación de mine (PM de los mods de Angel). Una fase solo cuenta como hecha cuando mine (PM de los mods de Angel) la verifica de principio a fin.",
+  "repositorio": "https://github.com/angelaramiz/Mods",
+  "titulo_decisiones": "Decisiones pendientes de Angel",
+  "leyenda_decisiones": "Decisiones de diseño de la propuesta de multibloques modulares. Cada una muestra la opción recomendada por mine, marcada como provisional hasta que Angel la confirme.",
+  "decisiones": [
+    {
+      "pregunta": "¿Mod aparte o dentro de ErosionFlow?",
+      "recomendacion": "Dentro de ErosionFlow, en un paquete nuevo. Reutiliza atmósfera, desgaste, puertos y cadenas, y evita una dependencia entre mods que chocaría con la idea de IndependenceTest.",
+      "recomendado": "Dentro de ErosionFlow",
+      "estado": "Provisional"
+    },
+    {
+      "pregunta": "¿Qué tipo de energía?",
+      "recomendacion": "Rotación (RU) con vapor como fuente de calor al inicio, y electricidad FE solo desde la era del arco, convertida a rotación por el motor eléctrico.",
+      "recomendado": "Rotación",
+      "estado": "Provisional"
+    },
+    {
+      "pregunta": "¿Dónde va la temperatura?",
+      "recomendacion": "Como Hito 3, justo después de piezas y motores y antes de las torres, porque la fundición, el vapor y el alto horno dependen de ella.",
+      "recomendado": "Hito 3",
+      "estado": "Provisional"
+    },
+    {
+      "pregunta": "¿Qué tan estricta es la temperatura?",
+      "recomendacion": "Valores reales para puntos de fusión y máximos de fuentes, con tiempos de calentamiento simplificados y configurables.",
+      "recomendado": "Real, tiempos simples",
+      "estado": "Provisional"
+    },
+    {
+      "pregunta": "¿Temperatura de la lava?",
+      "recomendacion": "1,150 °C configurable. Funde cobre y oro despacio y al hierro solo lo pone al rojo, así la lava no se salta la progresión.",
+      "recomendado": "1,150 °C",
+      "estado": "Provisional"
+    },
+    {
+      "pregunta": "¿Realismo o diversión en los tiempos?",
+      "recomendacion": "Un punto medio: procesos largos pero de minutos, no de horas, con opción en config.",
+      "recomendado": "Medio",
+      "estado": "Provisional"
+    },
+    {
+      "pregunta": "¿Hasta dónde llega?",
+      "recomendacion": "Planear hasta el acero y dejar refinería, química y electrónica como eras futuras por definir.",
+      "recomendado": "Hasta acero",
+      "estado": "Provisional"
+    },
+    {
+      "pregunta": "¿Qué tan castigadora es la contaminación?",
+      "recomendacion": "Efectos molestos pero no letales por defecto (lentitud, hambre, cultivos más lentos), con daño fuerte solo en espacios cerrados o niveles extremos, todo configurable.",
+      "recomendado": "Moderada",
+      "estado": "Provisional"
+    },
+    {
+      "pregunta": "¿Qué estilo visual?",
+      "recomendacion": "El estilo de placas industriales de LinePipes para carcasas, marcos y puertos, con brillo emisivo por temperatura.",
+      "recomendado": "Placas industriales",
+      "estado": "Provisional"
+    }
+  ]
+}

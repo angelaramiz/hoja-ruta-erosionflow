@@ -1,0 +1,857 @@
+{
+  "version": 1,
+  "siguientes": {
+    "hito": 11,
+    "fases": {
+      "H1": 6,
+      "H2": 7,
+      "H3": 10,
+      "H4": 2,
+      "H5": 2,
+      "H6": 2,
+      "H7": 2,
+      "H8": 2,
+      "H9": 2,
+      "H10": 2
+    },
+    "criterios": {
+      "H1-F1": 5,
+      "H1-F2": 4,
+      "H1-F3": 5,
+      "H1-F4": 5,
+      "H1-F5": 5,
+      "H2-F1": 4,
+      "H2-F2": 4,
+      "H2-F3": 5,
+      "H2-F4": 5,
+      "H2-F5": 5,
+      "H2-F6": 4,
+      "H3-F1": 4,
+      "H3-F2": 5,
+      "H3-F3": 4,
+      "H3-F4": 6,
+      "H3-F5": 5,
+      "H3-F6": 5,
+      "H3-F7": 4,
+      "H3-F8": 4,
+      "H3-F9": 4,
+      "H4-F1": 2,
+      "H5-F1": 2,
+      "H6-F1": 2,
+      "H7-F1": 2,
+      "H8-F1": 2,
+      "H9-F1": 2,
+      "H10-F1": 2
+    }
+  },
+  "hitos": [
+    {
+      "id": "H1",
+      "orden": 1,
+      "nombre": "Piezas básicas",
+      "objetivo": "Componentes de crafteo (láminas, varillas, pernos, engranes, carcasas, tuberías de máquina y marcos por tier) hechos con procesos tempranos: martillo, prensa y torno simple, reutilizando los metales y cadenas de ErosionFlow.",
+      "depende_de": [],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H1-F1",
+          "orden": 1,
+          "nombre": "Martillo y láminas manuales",
+          "logro": "El martillo permite sacar láminas a mano desde el inicio, antes de la compactadora.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H1-F1-C1",
+              "orden": 1,
+              "texto": "El martillo existe con durabilidad."
+            },
+            {
+              "id": "H1-F1-C2",
+              "orden": 2,
+              "texto": "Golpear un lingote de cobre o hierro sobre piedra da su lámina."
+            },
+            {
+              "id": "H1-F1-C3",
+              "orden": 3,
+              "texto": "Hay una prueba unitaria de la receta."
+            },
+            {
+              "id": "H1-F1-C4",
+              "orden": 4,
+              "texto": "Hay capturas del crafteo del martillo y de su uso."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H1-F2",
+          "orden": 2,
+          "nombre": "Varillas y pernos",
+          "logro": "Varillas y pernos como piezas base de ejes, carcasas y marcos.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H1-F2-C1",
+              "orden": 1,
+              "texto": "Existen varillas de cobre y hierro hechas desde láminas o lingotes."
+            },
+            {
+              "id": "H1-F2-C2",
+              "orden": 2,
+              "texto": "Los pernos se hacen desde varillas."
+            },
+            {
+              "id": "H1-F2-C3",
+              "orden": 3,
+              "texto": "Las recetas están documentadas en docs/chains, así que RecipeDocsTest pasa."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H1-F3",
+          "orden": 3,
+          "nombre": "Torno simple manual",
+          "logro": "Primera máquina de piezas finas, que después se moverá con rotación.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H1-F3-C1",
+              "orden": 1,
+              "texto": "Existe el bloque de torno simple, que trabaja con clic o con manivela."
+            },
+            {
+              "id": "H1-F3-C2",
+              "orden": 2,
+              "texto": "El torno convierte varillas en pernos."
+            },
+            {
+              "id": "H1-F3-C3",
+              "orden": 3,
+              "texto": "El torno talla engranes de madera y de hierro."
+            },
+            {
+              "id": "H1-F3-C4",
+              "orden": 4,
+              "texto": "Hay captura del proceso en el torno."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H1-F4",
+          "orden": 4,
+          "nombre": "Engranes, carcasas y tuberías de máquina",
+          "logro": "Piezas para armar máquinas, motores y transmisión.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H1-F4-C1",
+              "orden": 1,
+              "texto": "Los engranes se pueden craftear."
+            },
+            {
+              "id": "H1-F4-C2",
+              "orden": 2,
+              "texto": "Existen carcasas de madera, cobre y hierro crafteables."
+            },
+            {
+              "id": "H1-F4-C3",
+              "orden": 3,
+              "texto": "Las tuberías de máquina se pueden craftear."
+            },
+            {
+              "id": "H1-F4-C4",
+              "orden": 4,
+              "texto": "Pasa la prueba de recursos de texturas."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H1-F5",
+          "orden": 5,
+          "nombre": "Marcos por tier y ladrillo refractario",
+          "logro": "Marcos que serán el armazón de las torres y ladrillo para aislar el calor.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H1-F5-C1",
+              "orden": 1,
+              "texto": "Existen marcos de madera, cobre y hierro."
+            },
+            {
+              "id": "H1-F5-C2",
+              "orden": 2,
+              "texto": "El ladrillo refractario se hace desde arcilla y arena."
+            },
+            {
+              "id": "H1-F5-C3",
+              "orden": 3,
+              "texto": "El build queda limpio."
+            },
+            {
+              "id": "H1-F5-C4",
+              "orden": 4,
+              "texto": "IndependenceTest y todas las pruebas anteriores quedan en verde."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "orden": 2,
+      "nombre": "Motores básicos y transmisión",
+      "objetivo": "Primeras fuentes de energía que mueven máquinas, con la rotación (RU: velocidad y esfuerzo) como unidad, transmisión por ejes y engranes, y consumo por máquina.",
+      "depende_de": [
+        "H1"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H2-F1",
+          "orden": 1,
+          "nombre": "Red de rotación",
+          "logro": "Ejes y engranes transmiten y reparten la rotación entre fuentes y máquinas.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H2-F1-C1",
+              "orden": 1,
+              "texto": "Los ejes y engranes forman una red con velocidad y esfuerzo."
+            },
+            {
+              "id": "H2-F1-C2",
+              "orden": 2,
+              "texto": "Hay prueba unitaria de propagación, pérdidas y reparto."
+            },
+            {
+              "id": "H2-F1-C3",
+              "orden": 3,
+              "texto": "La red se guarda y se carga en NBT."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H2-F2",
+          "orden": 2,
+          "nombre": "Manivela",
+          "logro": "Fuente manual de rotación.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H2-F2-C1",
+              "orden": 1,
+              "texto": "Girar la manivela entrega rotación mientras se usa."
+            },
+            {
+              "id": "H2-F2-C2",
+              "orden": 2,
+              "texto": "La manivela mueve el torno simple."
+            },
+            {
+              "id": "H2-F2-C3",
+              "orden": 3,
+              "texto": "Hay captura con Jade mostrando la velocidad."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H2-F3",
+          "orden": 3,
+          "nombre": "Rueda de agua y molino",
+          "logro": "Fuentes naturales de rotación.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H2-F3-C1",
+              "orden": 1,
+              "texto": "La rueda de agua gira solo con agua corriente."
+            },
+            {
+              "id": "H2-F3-C2",
+              "orden": 2,
+              "texto": "El molino gira solo con altura libre."
+            },
+            {
+              "id": "H2-F3-C3",
+              "orden": 3,
+              "texto": "Hay prueba de esas condiciones."
+            },
+            {
+              "id": "H2-F3-C4",
+              "orden": 4,
+              "texto": "Hay capturas de la rueda y del molino funcionando."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H2-F4",
+          "orden": 4,
+          "nombre": "Máquina de vapor",
+          "logro": "Convierte el vapor de la caldera existente en rotación.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H2-F4-C1",
+              "orden": 1,
+              "texto": "La máquina de vapor consume vapor de la caldera existente y entrega rotación."
+            },
+            {
+              "id": "H2-F4-C2",
+              "orden": 2,
+              "texto": "Se detiene si no hay vapor."
+            },
+            {
+              "id": "H2-F4-C3",
+              "orden": 3,
+              "texto": "Hay prueba de consumo de vapor."
+            },
+            {
+              "id": "H2-F4-C4",
+              "orden": 4,
+              "texto": "Hay captura de la máquina conectada a la caldera."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H2-F5",
+          "orden": 5,
+          "nombre": "Consumo de máquinas y fuelle",
+          "logro": "Las máquinas piden rotación y el fuelle da aire forzado.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H2-F5-C1",
+              "orden": 1,
+              "texto": "El torno, la prensa y el fuelle piden una velocidad y un esfuerzo mínimos."
+            },
+            {
+              "id": "H2-F5-C2",
+              "orden": 2,
+              "texto": "Sin energía suficiente trabajan más lento o se detienen."
+            },
+            {
+              "id": "H2-F5-C3",
+              "orden": 3,
+              "texto": "El fuelle entrega aire forzado."
+            },
+            {
+              "id": "H2-F5-C4",
+              "orden": 4,
+              "texto": "Hay prueba de sobrecarga de la red."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H2-F6",
+          "orden": 6,
+          "nombre": "Compatibilidad",
+          "logro": "Lo que ya existe sigue funcionando y el motor eléctrico queda planeado.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H2-F6-C1",
+              "orden": 1,
+              "texto": "Los módulos de andamio actuales siguen funcionando sin energía."
+            },
+            {
+              "id": "H2-F6-C2",
+              "orden": 2,
+              "texto": "El selftest headless queda en verde."
+            },
+            {
+              "id": "H2-F6-C3",
+              "orden": 3,
+              "texto": "El motor eléctrico queda documentado para la era eléctrica."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "orden": 3,
+      "nombre": "Temperatura real",
+      "objetivo": "La temperatura en °C como propiedad física de ítems, bloques y fluidos, con fundición, colada, bloques del mundo que se calientan, lava que no funde hierro, calor radiante y protección.",
+      "depende_de": [
+        "H2"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H3-F1",
+          "orden": 1,
+          "nombre": "Modelo de temperatura",
+          "logro": "Temperatura guardada y calculada sin tick por ítem.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H3-F1-C1",
+              "orden": 1,
+              "texto": "La temperatura en °C se guarda en ItemStack, BlockEntity y fluido."
+            },
+            {
+              "id": "H3-F1-C2",
+              "orden": 2,
+              "texto": "Hay una tabla de materiales con punto de fusión, capacidad calorífica y conducción."
+            },
+            {
+              "id": "H3-F1-C3",
+              "orden": 3,
+              "texto": "Hay prueba unitaria del enfriamiento analítico."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H3-F2",
+          "orden": 2,
+          "nombre": "Tooltip y Jade",
+          "logro": "La temperatura se ve en todos los ítems y al inspeccionar bloques y fluidos.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H3-F2-C1",
+              "orden": 1,
+              "texto": "Todo ítem con temperatura muestra en el tooltip una línea como «Temperatura: 1,120 °C · al rojo», y funciona sin Jade."
+            },
+            {
+              "id": "H3-F2-C2",
+              "orden": 2,
+              "texto": "Jade muestra la temperatura de bloques, BlockEntities y fluidos en tanques; en máquinas, también la máxima y la objetivo."
+            },
+            {
+              "id": "H3-F2-C3",
+              "orden": 3,
+              "texto": "Los estados frío, tibio, caliente, al rojo y fundido se muestran con su palabra y su color."
+            },
+            {
+              "id": "H3-F2-C4",
+              "orden": 4,
+              "texto": "Hay capturas con Jade y sin Jade."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H3-F3",
+          "orden": 3,
+          "nombre": "Fuentes de calor y aislamiento",
+          "logro": "Cada fuente tiene un máximo realista y el aislamiento reduce pérdidas.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H3-F3-C1",
+              "orden": 1,
+              "texto": "La fogata, el carbón vegetal, el carbón, el coque con aire forzado y la lava tienen sus máximos de temperatura."
+            },
+            {
+              "id": "H3-F3-C2",
+              "orden": 2,
+              "texto": "El ladrillo refractario reduce la pérdida de calor."
+            },
+            {
+              "id": "H3-F3-C3",
+              "orden": 3,
+              "texto": "Hay prueba de los máximos por fuente."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H3-F4",
+          "orden": 4,
+          "nombre": "Bloques del mundo",
+          "logro": "Los bloques de metal se calientan, cambian de aspecto y queman.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H3-F4-C1",
+              "orden": 1,
+              "texto": "Un bloque de metal junto a lava se calienta por conducción."
+            },
+            {
+              "id": "H3-F4-C2",
+              "orden": 2,
+              "texto": "Su textura cambia por estado de temperatura, con capa emisiva."
+            },
+            {
+              "id": "H3-F4-C3",
+              "orden": 3,
+              "texto": "Daña a quien lo toca según su temperatura."
+            },
+            {
+              "id": "H3-F4-C4",
+              "orden": 4,
+              "texto": "Usa un mapa de calor disperso por chunk, sin hacer tick de todos los bloques."
+            },
+            {
+              "id": "H3-F4-C5",
+              "orden": 5,
+              "texto": "Hay captura de cada estado visual."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H3-F5",
+          "orden": 5,
+          "nombre": "Lava y hierro",
+          "logro": "Regla firme: la lava no es un atajo para fundir hierro.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H3-F5-C1",
+              "orden": 1,
+              "texto": "La lava está a 1,150 °C, configurable."
+            },
+            {
+              "id": "H3-F5-C2",
+              "orden": 2,
+              "texto": "El cobre y el oro se funden despacio junto a la lava."
+            },
+            {
+              "id": "H3-F5-C3",
+              "orden": 3,
+              "texto": "El hierro y el mineral de hierro solo llegan al rojo y nunca dan lingotes ni hierro fundido."
+            },
+            {
+              "id": "H3-F5-C4",
+              "orden": 4,
+              "texto": "Hay una prueba automática de esta regla."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H3-F6",
+          "orden": 6,
+          "nombre": "Fundición y colada",
+          "logro": "Del crisol al molde.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H3-F6-C1",
+              "orden": 1,
+              "texto": "El crisol funde cada metal al llegar a su punto de fusión."
+            },
+            {
+              "id": "H3-F6-C2",
+              "orden": 2,
+              "texto": "El metal fundido es un fluido con temperatura que fluye, prende inflamables, se enfría y se solidifica."
+            },
+            {
+              "id": "H3-F6-C3",
+              "orden": 3,
+              "texto": "Los moldes dan lingotes, láminas o bloques."
+            },
+            {
+              "id": "H3-F6-C4",
+              "orden": 4,
+              "texto": "El estaño, el plomo, el zinc y la plata tienen lingote."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H3-F7",
+          "orden": 7,
+          "nombre": "Forja, temple y quemaduras",
+          "logro": "Trabajo del metal caliente y riesgo de sostenerlo.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H3-F7-C1",
+              "orden": 1,
+              "texto": "La forja solo funciona dentro de la ventana de temperatura."
+            },
+            {
+              "id": "H3-F7-C2",
+              "orden": 2,
+              "texto": "El acero se puede templar y revenir."
+            },
+            {
+              "id": "H3-F7-C3",
+              "orden": 3,
+              "texto": "Un ítem caliente en la mano quema si no se usan tenazas o guantes."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H3-F8",
+          "orden": 8,
+          "nombre": "Calor radiante y protección",
+          "logro": "El calor extremo lastima a distancia.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H3-F8-C1",
+              "orden": 1,
+              "texto": "Hay daño por radiación junto a lava, metal fundido o la boca de un horno, según temperatura y distancia."
+            },
+            {
+              "id": "H3-F8-C2",
+              "orden": 2,
+              "texto": "El delantal de cuero, el equipo aislado, el traje térmico y el muro refractario reducen el daño."
+            },
+            {
+              "id": "H3-F8-C3",
+              "orden": 3,
+              "texto": "Hay capturas con y sin protección."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H3-F9",
+          "orden": 9,
+          "nombre": "Rendimiento",
+          "logro": "La temperatura no baja el rendimiento del servidor.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H3-F9-C1",
+              "orden": 1,
+              "texto": "Hay medición con muchos ítems calientes en cofres y bloques calientes cargados."
+            },
+            {
+              "id": "H3-F9-C2",
+              "orden": 2,
+              "texto": "No hay caída notable de TPS."
+            },
+            {
+              "id": "H3-F9-C3",
+              "orden": 3,
+              "texto": "Solo se procesan BlockEntities activos y bloques registrados."
+            }
+          ],
+          "origen": "Propuesta de diseño de mine para Angel"
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "orden": 4,
+      "nombre": "Torres modulares y validación",
+      "objetivo": "Esquema: pisos apilables, controlador vertical, armazón por tier, límites de pisos, módulos de función y motivo de fallo en Jade.",
+      "depende_de": [
+        "H3"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H4-F1",
+          "orden": 1,
+          "nombre": "Esquema: fases por detallar",
+          "logro": "pisos apilables, controlador vertical, armazón por tier, límites de pisos, módulos de función y motivo de fallo en Jade.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H4-F1-C1",
+              "orden": 1,
+              "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            }
+          ],
+          "origen": "Esquema de la propuesta de diseño"
+        }
+      ]
+    },
+    {
+      "id": "H5",
+      "orden": 5,
+      "nombre": "Bajo horno, fragua y coquería en torre",
+      "objetivo": "Esquema: primeras torres pequeñas, hierro esponja, cobre y bronce con temperatura real.",
+      "depende_de": [
+        "H4"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H5-F1",
+          "orden": 1,
+          "nombre": "Esquema: fases por detallar",
+          "logro": "primeras torres pequeñas, hierro esponja, cobre y bronce con temperatura real.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H5-F1-C1",
+              "orden": 1,
+              "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            }
+          ],
+          "origen": "Esquema de la propuesta de diseño"
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "orden": 6,
+      "nombre": "Alto horno real",
+      "objetivo": "Esquema: pisos por zona, estufas Cowper, soplante, arrabio, escoria y gas de tope, con recetas de varias entradas.",
+      "depende_de": [
+        "H5"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H6-F1",
+          "orden": 1,
+          "nombre": "Esquema: fases por detallar",
+          "logro": "pisos por zona, estufas Cowper, soplante, arrabio, escoria y gas de tope, con recetas de varias entradas.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H6-F1-C1",
+              "orden": 1,
+              "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            }
+          ],
+          "origen": "Esquema de la propuesta de diseño"
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "orden": 7,
+      "nombre": "Acero y convertidor BOF",
+      "objetivo": "Esquema: soplado de oxígeno, acero, colada, temple y marcos de acero.",
+      "depende_de": [
+        "H6"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H7-F1",
+          "orden": 1,
+          "nombre": "Esquema: fases por detallar",
+          "logro": "soplado de oxígeno, acero, colada, temple y marcos de acero.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H7-F1-C1",
+              "orden": 1,
+              "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            }
+          ],
+          "origen": "Esquema de la propuesta de diseño"
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "orden": 8,
+      "nombre": "Contaminación y chimeneas",
+      "objetivo": "Esquema: CO y polvo, emisiones por módulo, chimeneas por tier, filtros y lavadores con subproductos, máscaras y efectos en cultivos.",
+      "depende_de": [
+        "H7"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H8-F1",
+          "orden": 1,
+          "nombre": "Esquema: fases por detallar",
+          "logro": "CO y polvo, emisiones por módulo, chimeneas por tier, filtros y lavadores con subproductos, máscaras y efectos en cultivos.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H8-F1-C1",
+              "orden": 1,
+              "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            }
+          ],
+          "origen": "Esquema de la propuesta de diseño"
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "orden": 9,
+      "nombre": "Integración opcional con LinePipes",
+      "objetivo": "Esquema: pruebas con y sin LinePipes sobre los puertos de la torre, mediante capabilities de Forge.",
+      "depende_de": [
+        "H4"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H9-F1",
+          "orden": 1,
+          "nombre": "Esquema: fases por detallar",
+          "logro": "pruebas con y sin LinePipes sobre los puertos de la torre, mediante capabilities de Forge.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H9-F1-C1",
+              "orden": 1,
+              "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            }
+          ],
+          "origen": "Esquema de la propuesta de diseño"
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "orden": 10,
+      "nombre": "Conceptos futuros: por definir con Angel",
+      "objetivo": "Espacio reservado para los conceptos que Angel tiene en mente; no se define nada todavía.",
+      "depende_de": [],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H10-F1",
+          "orden": 1,
+          "nombre": "Esquema: fases por detallar",
+          "logro": "Espacio reservado para los conceptos que Angel tiene en mente; no se define nada todavía.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H10-F1-C1",
+              "orden": 1,
+              "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            }
+          ],
+          "origen": "Esquema de la propuesta de diseño"
+        }
+      ]
+    }
+  ]
+}

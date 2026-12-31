@@ -1,0 +1,448 @@
+{
+  "cambios": [
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H1",
+      "resumen": "Se añadió el hito H1: Piezas básicas",
+      "detalle": [],
+      "afecta": [
+        "H1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H1-F1",
+      "resumen": "Se añadió la fase H1-F1: Martillo y láminas manuales",
+      "detalle": [],
+      "afecta": [
+        "H1-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H1-F2",
+      "resumen": "Se añadió la fase H1-F2: Varillas y pernos",
+      "detalle": [],
+      "afecta": [
+        "H1-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H1-F3",
+      "resumen": "Se añadió la fase H1-F3: Torno simple manual",
+      "detalle": [],
+      "afecta": [
+        "H1-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H1-F4",
+      "resumen": "Se añadió la fase H1-F4: Engranes, carcasas y tuberías de máquina",
+      "detalle": [],
+      "afecta": [
+        "H1-F4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H1-F5",
+      "resumen": "Se añadió la fase H1-F5: Marcos por tier y ladrillo refractario",
+      "detalle": [],
+      "afecta": [
+        "H1-F5"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H2",
+      "resumen": "Se añadió el hito H2: Motores básicos y transmisión",
+      "detalle": [],
+      "afecta": [
+        "H2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H2-F1",
+      "resumen": "Se añadió la fase H2-F1: Red de rotación",
+      "detalle": [],
+      "afecta": [
+        "H2-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H2-F2",
+      "resumen": "Se añadió la fase H2-F2: Manivela",
+      "detalle": [],
+      "afecta": [
+        "H2-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H2-F3",
+      "resumen": "Se añadió la fase H2-F3: Rueda de agua y molino",
+      "detalle": [],
+      "afecta": [
+        "H2-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H2-F4",
+      "resumen": "Se añadió la fase H2-F4: Máquina de vapor",
+      "detalle": [],
+      "afecta": [
+        "H2-F4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H2-F5",
+      "resumen": "Se añadió la fase H2-F5: Consumo de máquinas y fuelle",
+      "detalle": [],
+      "afecta": [
+        "H2-F5"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H2-F6",
+      "resumen": "Se añadió la fase H2-F6: Compatibilidad",
+      "detalle": [],
+      "afecta": [
+        "H2-F6"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3",
+      "resumen": "Se añadió el hito H3: Temperatura real",
+      "detalle": [],
+      "afecta": [
+        "H3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:54-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3-F1",
+      "resumen": "Se añadió la fase H3-F1: Modelo de temperatura",
+      "detalle": [],
+      "afecta": [
+        "H3-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3-F2",
+      "resumen": "Se añadió la fase H3-F2: Tooltip y Jade",
+      "detalle": [],
+      "afecta": [
+        "H3-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3-F3",
+      "resumen": "Se añadió la fase H3-F3: Fuentes de calor y aislamiento",
+      "detalle": [],
+      "afecta": [
+        "H3-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3-F4",
+      "resumen": "Se añadió la fase H3-F4: Bloques del mundo",
+      "detalle": [],
+      "afecta": [
+        "H3-F4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3-F5",
+      "resumen": "Se añadió la fase H3-F5: Lava y hierro",
+      "detalle": [],
+      "afecta": [
+        "H3-F5"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3-F6",
+      "resumen": "Se añadió la fase H3-F6: Fundición y colada",
+      "detalle": [],
+      "afecta": [
+        "H3-F6"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3-F7",
+      "resumen": "Se añadió la fase H3-F7: Forja, temple y quemaduras",
+      "detalle": [],
+      "afecta": [
+        "H3-F7"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3-F8",
+      "resumen": "Se añadió la fase H3-F8: Calor radiante y protección",
+      "detalle": [],
+      "afecta": [
+        "H3-F8"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H3-F9",
+      "resumen": "Se añadió la fase H3-F9: Rendimiento",
+      "detalle": [],
+      "afecta": [
+        "H3-F9"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H4",
+      "resumen": "Se añadió el hito H4: Torres modulares y validación",
+      "detalle": [],
+      "afecta": [
+        "H4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H4-F1",
+      "resumen": "Se añadió la fase H4-F1: Esquema: fases por detallar",
+      "detalle": [],
+      "afecta": [
+        "H4-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H5",
+      "resumen": "Se añadió el hito H5: Bajo horno, fragua y coquería en torre",
+      "detalle": [],
+      "afecta": [
+        "H5"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H5-F1",
+      "resumen": "Se añadió la fase H5-F1: Esquema: fases por detallar",
+      "detalle": [],
+      "afecta": [
+        "H5-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H6",
+      "resumen": "Se añadió el hito H6: Alto horno real",
+      "detalle": [],
+      "afecta": [
+        "H6"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H6-F1",
+      "resumen": "Se añadió la fase H6-F1: Esquema: fases por detallar",
+      "detalle": [],
+      "afecta": [
+        "H6-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H7",
+      "resumen": "Se añadió el hito H7: Acero y convertidor BOF",
+      "detalle": [],
+      "afecta": [
+        "H7"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H7-F1",
+      "resumen": "Se añadió la fase H7-F1: Esquema: fases por detallar",
+      "detalle": [],
+      "afecta": [
+        "H7-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H8",
+      "resumen": "Se añadió el hito H8: Contaminación y chimeneas",
+      "detalle": [],
+      "afecta": [
+        "H8"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H8-F1",
+      "resumen": "Se añadió la fase H8-F1: Esquema: fases por detallar",
+      "detalle": [],
+      "afecta": [
+        "H8-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:55-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H9",
+      "resumen": "Se añadió el hito H9: Integración opcional con LinePipes",
+      "detalle": [],
+      "afecta": [
+        "H9"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:56-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H9-F1",
+      "resumen": "Se añadió la fase H9-F1: Esquema: fases por detallar",
+      "detalle": [],
+      "afecta": [
+        "H9-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:56-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H10",
+      "resumen": "Se añadió el hito H10: Conceptos futuros: por definir con Angel",
+      "detalle": [],
+      "afecta": [
+        "H10"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T05:13:56-06:00",
+      "quien": "Angel",
+      "motivo": "Plan inicial de la hoja de ruta de multibloques modulares (ErosionFlow), aprobado por Angel",
+      "accion": "agregar",
+      "id": "H10-F1",
+      "resumen": "Se añadió la fase H10-F1: Esquema: fases por detallar",
+      "detalle": [],
+      "afecta": [
+        "H10-F1"
+      ]
+    }
+  ]
+}
