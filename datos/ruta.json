@@ -7,10 +7,10 @@
       "H2": 7,
       "H3": 11,
       "H4": 5,
-      "H5": 7,
+      "H5": 8,
       "H6": 5,
       "H7": 6,
-      "H8": 6,
+      "H8": 7,
       "H9": 2,
       "H10": 2,
       "H11": 2,
@@ -27,18 +27,18 @@
       "H1-F3": 5,
       "H1-F4": 5,
       "H1-F5": 5,
-      "H2-F1": 4,
+      "H2-F1": 5,
       "H2-F2": 4,
       "H2-F3": 5,
       "H2-F4": 5,
       "H2-F5": 5,
       "H2-F6": 4,
-      "H3-F1": 4,
+      "H3-F1": 8,
       "H3-F2": 5,
-      "H3-F3": 4,
-      "H3-F4": 6,
+      "H3-F3": 5,
+      "H3-F4": 7,
       "H3-F5": 5,
-      "H3-F6": 5,
+      "H3-F6": 7,
       "H3-F7": 4,
       "H3-F8": 4,
       "H3-F9": 4,
@@ -46,36 +46,38 @@
       "H5-F1": 3,
       "H6-F1": 3,
       "H7-F1": 3,
-      "H8-F1": 3,
-      "H9-F1": 2,
-      "H10-F1": 2,
-      "H3-F10": 4,
+      "H8-F1": 4,
+      "H9-F1": 4,
+      "H10-F1": 3,
+      "H3-F10": 5,
       "H4-F2": 4,
-      "H4-F3": 4,
+      "H4-F3": 6,
       "H4-F4": 3,
-      "H5-F2": 4,
+      "H5-F2": 5,
       "H5-F3": 4,
-      "H5-F4": 4,
-      "H5-F5": 5,
-      "H5-F6": 5,
-      "H6-F2": 4,
-      "H6-F3": 4,
+      "H5-F4": 6,
+      "H5-F5": 6,
+      "H5-F6": 6,
+      "H6-F2": 6,
+      "H6-F3": 6,
       "H6-F4": 5,
-      "H7-F2": 5,
+      "H7-F2": 6,
       "H7-F3": 4,
-      "H7-F4": 4,
+      "H7-F4": 5,
       "H7-F5": 3,
-      "H8-F2": 3,
+      "H8-F2": 4,
       "H8-F3": 3,
       "H8-F4": 3,
       "H8-F5": 3,
-      "H11-F1": 2,
-      "H12-F1": 2,
-      "H13-F1": 2,
-      "H14-F1": 2,
-      "H15-F1": 2,
+      "H11-F1": 3,
+      "H12-F1": 4,
+      "H13-F1": 4,
+      "H14-F1": 4,
+      "H15-F1": 3,
       "H16-F1": 2,
-      "H17-F1": 2
+      "H17-F1": 2,
+      "H5-F7": 5,
+      "H8-F6": 5
     }
   },
   "hitos": [
@@ -83,7 +85,7 @@
       "id": "H1",
       "orden": 1,
       "nombre": "Motor de materiales y aleaciones",
-      "objetivo": "Motor base: propiedades por material (fusión, capacidad calorífica, conducción, dureza), formas de material y aleaciones, como datos comunes para la temperatura, las recetas y las eras.",
+      "objetivo": "Motor base, dentro de ErosionFlow: propiedades por material (fusión, capacidad calorífica, conducción, dureza), formas de material y aleaciones, como datos comunes para la temperatura, las recetas y las eras.",
       "depende_de": [],
       "cancelado": false,
       "fases": [
@@ -288,6 +290,11 @@
               "texto": "La red se guarda y se carga en NBT.",
               "cancelado": true,
               "motivo_cancelacion": "Criterio sustituido por el nuevo propósito"
+            },
+            {
+              "id": "H2-F1-C4",
+              "orden": 4,
+              "texto": "Cada módulo declara su era y usa el estilo visual de esa era: arcilla, piedra, madera y cuero en Piedra y Bronce; madera con herrajes de hierro y ladrillo en Hierro y preindustrial; placas metálicas remachadas como las de LinePipes desde la Revolución Industrial, cada vez más limpias y modernas en las últimas eras."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -453,7 +460,7 @@
       "id": "H3",
       "orden": 3,
       "nombre": "Motor de temperatura real",
-      "objetivo": "Motor base: temperatura en °C por ítem, bloque y fluido, conducción y radiación, puntos de fusión, tooltip y Jade, texturas y daño por calor.",
+      "objetivo": "Motor base, construido antes de las eras: temperatura real en °C por ítem, bloque y fluido, con fórmulas simples de calentamiento y enfriamiento para evitar lag; lava por profundidad, puntos de fusión, tooltip y Jade, texturas y daño por calor.",
       "depende_de": [
         "H1"
       ],
@@ -463,7 +470,7 @@
           "id": "H3-F1",
           "orden": 1,
           "nombre": "Modelo de temperatura",
-          "logro": "Temperatura guardada y calculada sin tick por ítem.",
+          "logro": "Temperatura real con fórmulas simples de calentamiento y enfriamiento, sin tick por ítem.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -481,6 +488,26 @@
               "id": "H3-F1-C3",
               "orden": 3,
               "texto": "Hay prueba unitaria del enfriamiento analítico."
+            },
+            {
+              "id": "H3-F1-C4",
+              "orden": 4,
+              "texto": "El calentamiento y el enfriamiento usan fórmulas simples, sin una simulación física completa, para evitar lag."
+            },
+            {
+              "id": "H3-F1-C5",
+              "orden": 5,
+              "texto": "El enfriamiento depende de la masa: un lingote a 1,500 °C tarda 1–2 minutos en poder tocarse y un bloque tarda más."
+            },
+            {
+              "id": "H3-F1-C6",
+              "orden": 6,
+              "texto": "Al enfriar en agua, el objeto se enfría rápido y produce vapor."
+            },
+            {
+              "id": "H3-F1-C7",
+              "orden": 7,
+              "texto": "Los tiempos de calentamiento y enfriamiento responden al multiplicador global de tiempo de la configuración."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -538,6 +565,11 @@
               "id": "H3-F3-C3",
               "orden": 3,
               "texto": "Hay prueba de los máximos por fuente."
+            },
+            {
+              "id": "H3-F3-C4",
+              "orden": 4,
+              "texto": "La lava usa la temperatura de su curva por profundidad, según la altura donde se encuentra."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -578,6 +610,11 @@
               "texto": "Hay captura de cada estado visual.",
               "cancelado": true,
               "motivo_cancelacion": "Criterio sustituido por el nuevo propósito"
+            },
+            {
+              "id": "H3-F4-C6",
+              "orden": 6,
+              "texto": "La conducción y la radiación son aproximaciones simples y limitadas, sin simular físicamente todo el mundo."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -616,30 +653,40 @@
         {
           "id": "H3-F6",
           "orden": 6,
-          "nombre": "Lava y hierro",
-          "logro": "Regla firme: la lava no es un atajo para fundir hierro.",
+          "nombre": "Lava por profundidad",
+          "logro": "La lava es más caliente a mayor profundidad; la mena se vuelve escoria y solo se funde el metal ya elaborado.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
             {
               "id": "H3-F6-C1",
               "orden": 1,
-              "texto": "La lava está a 1,150 °C, configurable."
+              "texto": "La temperatura de la lava depende de la profundidad: unos 1,200 °C en la superficie, subiendo con una curva lenta al principio y rápida después hasta unos 2,000 °C junto a la bedrock."
             },
             {
               "id": "H3-F6-C2",
               "orden": 2,
-              "texto": "El cobre y el oro se funden despacio junto a la lava."
+              "texto": "La lava alcanza los 1,538 °C del hierro solo alrededor de y=-40 y por debajo."
             },
             {
               "id": "H3-F6-C3",
               "orden": 3,
-              "texto": "El hierro y el mineral de hierro solo llegan al rojo y nunca dan lingotes ni hierro fundido."
+              "texto": "La mena que entra en contacto con la lava se convierte en escoria y no da metal, porque la mena de hierro necesita carbono para reducirse."
             },
             {
               "id": "H3-F6-C4",
               "orden": 4,
-              "texto": "Hay una prueba automática de esta regla."
+              "texto": "Hay una prueba automática de la curva en la superficie, a profundidades intermedias, en y=-40 y junto a la bedrock, y de la diferencia entre mena y metal elaborado."
+            },
+            {
+              "id": "H3-F6-C5",
+              "orden": 5,
+              "texto": "En la lava solo se funde el metal ya elaborado (por ejemplo, un bloque de hierro) cuando la lava alcanza su punto de fusión."
+            },
+            {
+              "id": "H3-F6-C6",
+              "orden": 6,
+              "texto": "La curva de temperatura de la lava es configurable: temperaturas y alturas de superficie y de bedrock, y forma de la curva."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -744,6 +791,11 @@
               "id": "H3-F10-C3",
               "orden": 3,
               "texto": "Solo se procesan BlockEntities activos y bloques registrados."
+            },
+            {
+              "id": "H3-F10-C4",
+              "orden": 4,
+              "texto": "No hay una simulación física completa de la temperatura; se usan las fórmulas simples de calentamiento y enfriamiento."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -813,7 +865,7 @@
           "id": "H4-F3",
           "orden": 3,
           "nombre": "Tiempo y energía",
-          "logro": "Duración y consumo de energía por receta.",
+          "logro": "Duración de realismo medio, multiplicador global y consumo de energía por receta.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -831,6 +883,16 @@
               "id": "H4-F3-C3",
               "orden": 3,
               "texto": "Hay prueba de duración y consumo."
+            },
+            {
+              "id": "H4-F3-C4",
+              "orden": 4,
+              "texto": "Las duraciones siguen un realismo medio: aproximadamente 1 hora real ≈ 1 minuto de juego, con las duraciones de referencia decididas por Angel para cada proceso."
+            },
+            {
+              "id": "H4-F3-C5",
+              "orden": 5,
+              "texto": "Un único multiplicador global en la configuración cambia los tiempos de todos los procesos; hay prueba con distintos valores."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -862,7 +924,7 @@
       "id": "H5",
       "orden": 5,
       "nombre": "Motor de potencia mecánica y transmisión",
-      "objetivo": "Motor base: sistemas mecánicos al estilo Create (ejes, engranes, bandas) con rotación, velocidad y torque (esfuerzo), fricción y pérdidas, relaciones de engranes, y fuentes limitadas por era: fuerza humana o animal y ruedas de agua y viento con torque bajo; el vapor como primera fuente de alta potencia; electricidad solo en su era.",
+      "objetivo": "Motor base: sistemas mecánicos al estilo Create (ejes, engranes, poleas, bandas) con rotación, velocidad y torque (esfuerzo), fricción y pérdidas, relaciones de engranes, y fuentes limitadas por era, sin energía animal: manivelas, contrapesos y ruedas de agua y viento con torque bajo y limitado; el vapor como primera fuente de alta potencia; electricidad solo en su era.",
       "depende_de": [
         "H2",
         "H3"
@@ -893,8 +955,8 @@
         {
           "id": "H5-F2",
           "orden": 2,
-          "nombre": "Ejes, engranes y bandas",
-          "logro": "La rotación se transmite y se transforma.",
+          "nombre": "Ejes, engranes, poleas y bandas",
+          "logro": "La rotación se transmite y las poleas y los engranes multiplican la fuerza.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -912,6 +974,11 @@
               "id": "H5-F2-C3",
               "orden": 3,
               "texto": "Hay prueba de relaciones de engranes."
+            },
+            {
+              "id": "H5-F2-C4",
+              "orden": 4,
+              "texto": "Las poleas transmiten el movimiento y, junto con los engranes, multiplican la fuerza a costa de reducir la velocidad, sin crear potencia; hay prueba."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -964,6 +1031,16 @@
               "id": "H5-F4-C3",
               "orden": 3,
               "texto": "Hay prueba de los límites por fuente."
+            },
+            {
+              "id": "H5-F4-C4",
+              "orden": 4,
+              "texto": "Las fuentes tempranas son manivelas con poleas y engranes, contrapesos, ruedas de agua y molinos de viento, todos con torque bajo y limitado, aunque se combinen varias; no hay energía animal."
+            },
+            {
+              "id": "H5-F4-C5",
+              "orden": 5,
+              "texto": "Las fuentes tempranas alcanzan para moler, mover fuelles y martillos, pero nunca para generar electricidad a escala."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -989,12 +1066,17 @@
             {
               "id": "H5-F5-C3",
               "orden": 3,
-              "texto": "Un dinamo movido por agua, viento o animales no genera electricidad útil."
+              "texto": "Un dinamo movido por manivelas, contrapesos, agua o viento no genera electricidad útil."
             },
             {
               "id": "H5-F5-C4",
               "orden": 4,
               "texto": "Hay prueba de estos requisitos."
+            },
+            {
+              "id": "H5-F5-C5",
+              "orden": 5,
+              "texto": "La electricidad se desbloquea solo en su era."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1026,9 +1108,45 @@
               "id": "H5-F6-C4",
               "orden": 4,
               "texto": "Hay prueba de guardado y carga."
+            },
+            {
+              "id": "H5-F6-C5",
+              "orden": 5,
+              "texto": "El estado de los contrapesos (altura y energía almacenada) se guarda y se carga."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H5-F7",
+          "orden": 7,
+          "nombre": "Manivelas y contrapesos",
+          "logro": "Las primeras fuentes mecánicas multiplican o almacenan la fuerza humana, sin energía animal.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H5-F7-C1",
+              "orden": 1,
+              "texto": "La manivela genera rotación mientras el jugador la acciona y se conecta a poleas y engranes que multiplican la fuerza."
+            },
+            {
+              "id": "H5-F7-C2",
+              "orden": 2,
+              "texto": "El contrapeso se eleva con fuerza humana, almacena energía y la libera al bajar hasta agotarse; hay prueba de que no crea energía."
+            },
+            {
+              "id": "H5-F7-C3",
+              "orden": 3,
+              "texto": "Las manivelas y los contrapesos tienen torque bajo y limitado, incluso multiplicado por poleas y engranes."
+            },
+            {
+              "id": "H5-F7-C4",
+              "orden": 4,
+              "texto": "No existe ninguna fuente de energía animal."
+            }
+          ],
+          "origen": "Decisiones de Angel del 31 dic 2026"
         }
       ]
     },
@@ -1036,7 +1154,7 @@
       "id": "H6",
       "orden": 6,
       "nombre": "Motor de contaminación",
-      "objetivo": "Motor base: emisión por proceso, acumulación por chunk, dispersión, chimeneas y filtros, y efectos, sobre la atmósfera que ErosionFlow ya simula.",
+      "objetivo": "Motor base: contaminación moderada emitida por hornos, calderas y chimeneas, acumulada por chunk y dispersada por el viento, sobre la atmósfera que ErosionFlow ya simula.",
       "depende_de": [
         "H3",
         "H4"
@@ -1054,7 +1172,7 @@
             {
               "id": "H6-F1-C1",
               "orden": 1,
-              "texto": "Cada proceso emite gases según su combustible y su temperatura, incluidos CO y polvo."
+              "texto": "Los hornos, las calderas y las chimeneas emiten contaminación según su combustible y su temperatura, incluidos CO y polvo."
             },
             {
               "id": "H6-F1-C2",
@@ -1067,8 +1185,8 @@
         {
           "id": "H6-F2",
           "orden": 2,
-          "nombre": "Acumulación y dispersión",
-          "logro": "La contaminación se acumula y se reparte.",
+          "nombre": "Acumulación, viento y recuperación",
+          "logro": "La contaminación se acumula, se dispersa con el viento y la naturaleza la limpia lentamente.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -1080,12 +1198,22 @@
             {
               "id": "H6-F2-C2",
               "orden": 2,
-              "texto": "Se dispersa entre chunks vecinos sobre la atmósfera actual."
+              "texto": "La contaminación se dispersa con el viento entre chunks, sobre la atmósfera actual."
             },
             {
               "id": "H6-F2-C3",
               "orden": 3,
               "texto": "Hay prueba de acumulación y dispersión."
+            },
+            {
+              "id": "H6-F2-C4",
+              "orden": 4,
+              "texto": "Las pruebas verifican que la contaminación se mueva principalmente en la dirección del viento."
+            },
+            {
+              "id": "H6-F2-C5",
+              "orden": 5,
+              "texto": "Cuando bajan las emisiones, la naturaleza limpia lentamente la contaminación; hay prueba de esta recuperación."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1112,6 +1240,16 @@
               "id": "H6-F3-C3",
               "orden": 3,
               "texto": "Hay prueba y capturas de chimeneas y filtros."
+            },
+            {
+              "id": "H6-F3-C4",
+              "orden": 4,
+              "texto": "Cuanto más alta es la chimenea, menor es la contaminación local."
+            },
+            {
+              "id": "H6-F3-C5",
+              "orden": 5,
+              "texto": "Los filtros se desbloquean en eras posteriores a las chimeneas y reducen la contaminación."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1127,12 +1265,12 @@
             {
               "id": "H6-F4-C1",
               "orden": 1,
-              "texto": "Hay efectos en jugadores, mobs y cultivos según el nivel de contaminación."
+              "texto": "Con contaminación baja hay neblina y las hojas se vuelven pardas."
             },
             {
               "id": "H6-F4-C2",
               "orden": 2,
-              "texto": "Las máscaras protegen al jugador."
+              "texto": "Con contaminación alta, la lluvia ácida daña cultivos y bloques; respirarla sin protección lastima al jugador, y una máscara lo protege."
             },
             {
               "id": "H6-F4-C3",
@@ -1207,6 +1345,11 @@
               "id": "H7-F2-C4",
               "orden": 4,
               "texto": "Hay captura con la temperatura en Jade."
+            },
+            {
+              "id": "H7-F2-C5",
+              "orden": 5,
+              "texto": "El estilo visual de esta era usa arcilla, piedra, madera y cuero; se verifica con capturas en el juego."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1259,6 +1402,11 @@
               "id": "H7-F4-C3",
               "orden": 3,
               "texto": "Hay captura del proceso."
+            },
+            {
+              "id": "H7-F4-C4",
+              "orden": 4,
+              "texto": "La cocción en el horno de pozo dura 2–3 minutos con el multiplicador global de tiempo en su valor predeterminado."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1290,7 +1438,7 @@
       "id": "H8",
       "orden": 8,
       "nombre": "Edad del Bronce",
-      "objetivo": "Segunda era: cobre y estaño, horno de arcilla, carbón vegetal, crisol, moldes y bronce, con fuelle manual.",
+      "objetivo": "Segunda era: cobre y estaño, horno de arcilla, carbón vegetal en pila o fosa, crisol, moldes y bronce, con fuelle manual, manivelas, poleas, engranes y contrapesos.",
       "depende_de": [
         "H7"
       ],
@@ -1313,6 +1461,11 @@
               "id": "H8-F1-C2",
               "orden": 2,
               "texto": "Hay prueba de la receta."
+            },
+            {
+              "id": "H8-F1-C3",
+              "orden": 3,
+              "texto": "La pila de carbón vegetal tarda cerca de 1 día de Minecraft (20 minutos) y funciona sin que el jugador la vigile."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1334,6 +1487,11 @@
               "id": "H8-F2-C2",
               "orden": 2,
               "texto": "Hay captura del horno funcionando."
+            },
+            {
+              "id": "H8-F2-C3",
+              "orden": 3,
+              "texto": "El estilo visual de esta era usa arcilla, piedra, madera y cuero; se verifica con capturas en el juego."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1400,6 +1558,37 @@
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H8-F6",
+          "orden": 6,
+          "nombre": "Mecanismos iniciales",
+          "logro": "Primeras máquinas mecánicas de baja potencia.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H8-F6-C1",
+              "orden": 1,
+              "texto": "La manivela con poleas y engranes de madera, piedra o bronce se puede fabricar y usar para moler, mover fuelles y martillos."
+            },
+            {
+              "id": "H8-F6-C2",
+              "orden": 2,
+              "texto": "El contrapeso se puede fabricar, elevar y usar hasta que baje por completo."
+            },
+            {
+              "id": "H8-F6-C3",
+              "orden": 3,
+              "texto": "Su apariencia usa arcilla, piedra, madera y cuero."
+            },
+            {
+              "id": "H8-F6-C4",
+              "orden": 4,
+              "texto": "Hay prueba de los límites de torque y capturas de ambos mecanismos en uso."
+            }
+          ],
+          "origen": "Decisiones de Angel del 31 dic 2026"
         }
       ]
     },
@@ -1407,7 +1596,7 @@
       "id": "H9",
       "orden": 9,
       "nombre": "Edad del Hierro",
-      "objetivo": "Esquema: bajo horno (bloomery), fragua y fuelle; hierro esponja y forja.",
+      "objetivo": "Esquema: bajo horno (bloomery), fragua y fuelle; hierro esponja y forja, unos 5 minutos por lupia.",
       "depende_de": [
         "H8"
       ],
@@ -1417,7 +1606,7 @@
           "id": "H9-F1",
           "orden": 1,
           "nombre": "Esquema: fases por detallar",
-          "logro": "bajo horno (bloomery), fragua y fuelle; hierro esponja y forja.",
+          "logro": "bajo horno (bloomery), fragua y fuelle; hierro esponja y forja, unos 5 minutos por lupia.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -1425,6 +1614,16 @@
               "id": "H9-F1-C1",
               "orden": 1,
               "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            },
+            {
+              "id": "H9-F1-C2",
+              "orden": 2,
+              "texto": "Al detallar este hito, el bajo horno debe tardar unos 5 minutos por lupia y reducir la mena con carbono."
+            },
+            {
+              "id": "H9-F1-C3",
+              "orden": 3,
+              "texto": "El estilo visual de esta era usa madera con herrajes de hierro y ladrillo; se verifica con capturas en el juego."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1435,7 +1634,7 @@
       "id": "H10",
       "orden": 10,
       "nombre": "Preindustrial",
-      "objetivo": "Esquema: rueda de agua, molino de viento y energía animal, con torque bajo y variable para molinos, fuelles y martinetes; engranes y ejes.",
+      "objetivo": "Esquema: rueda de agua y molino de viento, con torque bajo, variable y limitado para molinos, fuelles y martinetes; ejes, poleas, engranes y contrapesos. Sin energía animal.",
       "depende_de": [
         "H9"
       ],
@@ -1445,7 +1644,7 @@
           "id": "H10-F1",
           "orden": 1,
           "nombre": "Esquema: fases por detallar",
-          "logro": "rueda de agua, molino de viento y energía animal, con torque bajo y variable para molinos, fuelles y martinetes; engranes y ejes.",
+          "logro": "rueda de agua y molino de viento, con torque bajo, variable y limitado para molinos, fuelles y martinetes; ejes, poleas, engranes y contrapesos. Sin energía animal.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -1453,6 +1652,11 @@
               "id": "H10-F1-C1",
               "orden": 1,
               "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            },
+            {
+              "id": "H10-F1-C2",
+              "orden": 2,
+              "texto": "El estilo visual de esta era usa madera con herrajes de hierro y ladrillo; se verifica con capturas en el juego."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1481,6 +1685,11 @@
               "id": "H11-F1-C1",
               "orden": 1,
               "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            },
+            {
+              "id": "H11-F1-C2",
+              "orden": 2,
+              "texto": "El estilo visual de esta era usa placas metálicas remachadas como las de LinePipes; se verifica con capturas en el juego."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1491,7 +1700,7 @@
       "id": "H12",
       "orden": 12,
       "nombre": "Acero",
-      "objetivo": "Esquema: alto horno con coque, Bessemer y BOF, colada y temple.",
+      "objetivo": "Esquema: alto horno con coque (unos 10 minutos de calentamiento inicial y después continuo), Bessemer y BOF, colada y temple.",
       "depende_de": [
         "H11"
       ],
@@ -1501,7 +1710,7 @@
           "id": "H12-F1",
           "orden": 1,
           "nombre": "Esquema: fases por detallar",
-          "logro": "alto horno con coque, Bessemer y BOF, colada y temple.",
+          "logro": "alto horno con coque (unos 10 minutos de calentamiento inicial y después continuo), Bessemer y BOF, colada y temple.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -1509,6 +1718,16 @@
               "id": "H12-F1-C1",
               "orden": 1,
               "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            },
+            {
+              "id": "H12-F1-C2",
+              "orden": 2,
+              "texto": "Al detallar este hito, el alto horno necesita unos 10 minutos de calentamiento inicial y después funciona de forma continua."
+            },
+            {
+              "id": "H12-F1-C3",
+              "orden": 3,
+              "texto": "El estilo visual de esta era usa placas metálicas remachadas como las de LinePipes; se verifica con capturas en el juego."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1537,6 +1756,16 @@
               "id": "H13-F1-C1",
               "orden": 1,
               "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            },
+            {
+              "id": "H13-F1-C2",
+              "orden": 2,
+              "texto": "Al detallar este hito, la electricidad aparece por primera vez y los dinamos funcionan con máquinas de vapor o turbinas."
+            },
+            {
+              "id": "H13-F1-C3",
+              "orden": 3,
+              "texto": "El estilo visual de esta era usa placas metálicas remachadas como las de LinePipes, algo más limpias; se verifica con capturas en el juego."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1565,6 +1794,16 @@
               "id": "H14-F1-C1",
               "orden": 1,
               "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            },
+            {
+              "id": "H14-F1-C2",
+              "orden": 2,
+              "texto": "El estilo visual de esta era usa acabados más limpios y modernos que las placas metálicas industriales anteriores; se verifica con capturas en el juego."
+            },
+            {
+              "id": "H14-F1-C3",
+              "orden": 3,
+              "texto": "Al detallar este hito se incluyen filtros que reducen la contaminación."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1593,6 +1832,11 @@
               "id": "H15-F1-C1",
               "orden": 1,
               "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            },
+            {
+              "id": "H15-F1-C2",
+              "orden": 2,
+              "texto": "El estilo visual de esta era usa acabados más limpios y modernos que las placas metálicas industriales anteriores; se verifica con capturas en el juego."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"

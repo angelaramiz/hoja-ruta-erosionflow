@@ -469,7 +469,7 @@ function textoCambio(v) {
 
 const decisiones = lista(proyecto.decisiones);
 const htmlDecisiones = decisiones.length
-  ? '<section class="decisiones" id="decisiones" aria-labelledby="t-decisiones"><h2 id="t-decisiones">' + e(proyecto.titulo_decisiones || "Decisiones pendientes") + '</h2><p class="leyenda">' + e(proyecto.leyenda_decisiones || "Cada decisión muestra la opción recomendada, marcada como provisional hasta que se confirme.") + '</p><ol class="lista-decisiones">' + decisiones.map(d => '<li><p class="decision-pregunta"><strong>' + e(d.pregunta) + '</strong> <span class="insignia e-pendiente">' + e(d.estado || "Provisional") + '</span></p><p class="decision-detalle">' + e(d.recomendacion) + '</p><p class="meta">Recomendado: ' + e(d.recomendado) + '</p></li>').join("") + '</ol></section>'
+  ? '<section class="decisiones" id="decisiones" aria-labelledby="t-decisiones"><h2 id="t-decisiones">' + e(proyecto.titulo_decisiones || "Decisiones pendientes") + '</h2><p class="leyenda">' + e(proyecto.leyenda_decisiones || "Cada decisión muestra la opción recomendada, marcada como provisional hasta que se confirme.") + '</p><ol class="lista-decisiones">' + decisiones.map(d => '<li><p class="decision-pregunta"><strong>' + e(d.pregunta) + '</strong> <span class="insignia ' + (d.estado === "Decidido por Angel" ? "e-hecha" : "e-pendiente") + '">' + e(d.estado || "Provisional") + '</span></p><p class="decision-detalle">' + e(d.recomendacion) + '</p><p class="meta">' + (d.estado === "Decidido por Angel" ? "Decisión: " : "Recomendado: ") + e(d.recomendado) + '</p></li>').join("") + '</ol></section>'
   : "";
 
 const espera = lista(proyecto.espera_de);

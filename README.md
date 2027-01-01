@@ -22,7 +22,7 @@ La guía completa está en `COMO-USAR.md`.
 
 ## Archivos
 
-- `datos/proyecto.json`: nombre, descripción, roles, zona horaria, términos prohibidos y decisiones pendientes de Angel.
+- `datos/proyecto.json`: nombre, descripción, roles, zona horaria, términos prohibidos y decisiones de Angel.
 - `datos/ruta.json`: hitos, fases y criterios.
 - `datos/avance.json`: avance reportado por dev_mine (openbot-pm_vm).
 - `datos/validaciones.json`: validaciones firmadas por mine (PM de los mods de Angel).
@@ -31,14 +31,15 @@ La guía completa está en `COMO-USAR.md`.
 - `datos/parches.json`: parches menores firmados (vacío al inicio).
 - `datos/validador_ed25519.pub`: clave pública del validador. La privada no está en el repositorio.
 
-## Decisiones pendientes de Angel
+## Decisiones de Angel
 
-`datos/proyecto.json` puede traer `decisiones` (lista de `pregunta`, `recomendacion`, `recomendado` y `estado`), `titulo_decisiones` y `leyenda_decisiones`. Si hay decisiones, la página muestra la sección visible «Decisiones pendientes de Angel» antes de los hitos.
+`datos/proyecto.json` puede traer `decisiones` (lista de `pregunta`, `recomendacion`, `recomendado` y `estado`), `titulo_decisiones` y `leyenda_decisiones`. Si hay decisiones, la página muestra la sección visible «Decisiones de Angel» antes de los hitos.
 
 ## Plan
 
-- Hitos 1 a 3 detallados: Piezas básicas (F1–F5), Motores básicos y transmisión (F1–F6) y Temperatura real (F1–F9).
-- Hitos 4 a 10 en esquema, cada uno con una fase provisional «Esquema: fases por detallar». El Hito 10 es «Conceptos futuros: por definir con Angel».
+- Hitos 1 a 6 detallados: motores base de materiales y aleaciones, estructuras modulares, temperatura real, procesos y recetas, potencia mecánica y transmisión, y contaminación.
+- Hitos 7 y 8 detallados: Edad de Piedra y Edad del Bronce.
+- Hitos 9 a 17 en esquema: eras restantes hasta la era moderna, integración opcional mediante capabilities y conceptos futuros.
 
 ## Parches menores
 
