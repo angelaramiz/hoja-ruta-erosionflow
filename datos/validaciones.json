@@ -1,3 +1,143 @@
 {
-  "validaciones": []
+  "validaciones": [
+    {
+      "version_firma": 2,
+      "fase": "H1-F1",
+      "resultado": "validada",
+      "motivo": "APROBADA: 16 materiales con puntos de fusión reales, separación MENA vs METAL_ELABORADO (fundible()), banderas refractario/aislante y consultas en vivo correctas",
+      "fecha": "2027-01-01T04:40:10-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "6b5552c87e5c567fd9c4bf7d98d802d559689f40221cfbd248e664e8fb645e91",
+      "definicion_sha256": "54aaecf5684d0fb53dca8de478bee29a86895a1683001cdef92914321ad976bb",
+      "capturas": [
+        {
+          "archivo": "capturas/H1-F1-1.png",
+          "descripcion": "Consulta en vivo /erosionflow materiales hierro mostrando metal ya elaborado, punto de fusión 1,538 °C, capacidad calorífica, conducción térmica y dureza",
+          "fecha": "2027-01-01T04:40:10-06:00",
+          "commit": "565977a3294761f8612ee2ac99bc2217242669b6",
+          "sha256": "ba238f1aba981e9d44fa8c48a2ef5dd6be0bb7f1c5d89d47df95edb37bf4e967",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H1-F1-2.png",
+          "descripcion": "Consulta en vivo de material desconocido (kryptonita) listando los 16 materiales disponibles sin romper el juego",
+          "fecha": "2027-01-01T04:40:10-06:00",
+          "commit": "565977a3294761f8612ee2ac99bc2217242669b6",
+          "sha256": "9e0764968bca093e2721b5616ea7146bc8821e441dec85e516ca73ff28899a03",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de código en Materiales.java/FormaMaterial.java, build limpio con TablaMaterialesTest 9/9 y prueba en vivo en servidor dedicado y cliente Forge 1.20.1 con /erosionflow materiales",
+        "resultado": "APROBADA: 16 materiales con puntos de fusión reales, separación MENA vs METAL_ELABORADO (fundible()), banderas refractario/aislante y consultas en vivo correctas",
+        "commit": "565977a3294761f8612ee2ac99bc2217242669b6",
+        "fecha": "2027-01-01T04:40:10-06:00"
+      },
+      "firma": "1p8LQDdoxAvkWtfPhfnTBX6+HfwgDY0CAVJM1U/Ha04SwkrNiNAA4MZqypSO4CMeNcY6PKhbSqQD4nAhbx9KDg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H1-F2",
+      "resultado": "validada",
+      "motivo": "APROBADA: 4 lingotes y 4 bloques registrados con texturas 16x16 propias, etiquetas forge:ingots/* y forge:storage_blocks/*, recetas 9<->1 activas y sin atajos desde mena",
+      "fecha": "2027-01-01T04:40:11-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "4860222aa295c7dc19d01fc6a68d952c8d79676b9cfdb2f816d0900872bb80a9",
+      "definicion_sha256": "056b35cc7e4e57ff7d8c03141354bd9758dabcb4ba7b3b88d99ec53c82096e19",
+      "capturas": [
+        {
+          "archivo": "capturas/H1-F2-1.png",
+          "descripcion": "Bloques de estaño, plomo, zinc y plata (derecha) y bronce, latón y acero (izquierda) colocados en el mundo en Forge 1.20.1 con texturas propias 16x16",
+          "fecha": "2027-01-01T04:40:11-06:00",
+          "commit": "edde8fc274ba3a8a0f8f6476c165174050efd309",
+          "sha256": "6aefad33a7c54924ac9957bca41ef12b8e40480287950b096ba4a9f49581c917",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H1-F2-2.png",
+          "descripcion": "Inventario en vivo mostrando los 4 polvos existentes, los 4 lingotes y 4 bloques nuevos (más formas de aleaciones) sin texturas faltantes",
+          "fecha": "2027-01-01T04:40:11-06:00",
+          "commit": "edde8fc274ba3a8a0f8f6476c165174050efd309",
+          "sha256": "add85d013ac5ad589d672f35b662ed39ef6371be4ad525bc4564c742f62680cc",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de registro EFItems/EFBlocks/EFCreativeTabs, recetas 9<->1 desbloqueadas en servidor vivo, FormasMaterialTest 8/8, ItemResourceTest 7/7 y verificación visual en cliente Forge 1.20.1",
+        "resultado": "APROBADA: 4 lingotes y 4 bloques registrados con texturas 16x16 propias, etiquetas forge:ingots/* y forge:storage_blocks/*, recetas 9<->1 activas y sin atajos desde mena",
+        "commit": "edde8fc274ba3a8a0f8f6476c165174050efd309",
+        "fecha": "2027-01-01T04:40:11-06:00"
+      },
+      "firma": "xduXSrYoG+iqmaVdQR/nTGfmD7P7jS4KrVb3ff+ipiovvOgqCZVxGzg5GwuIVq/T3jOYDHQKBD5ZXjtEvlE/DA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H1-F3",
+      "resultado": "validada",
+      "motivo": "APROBADA: bronce (9:1, 1,000 °C), latón (3:1, 950 °C) y acero (99:1, 1,500 °C) evaluados con conservación de cantidad y rechazo claro de proporciones/componentes inválidos",
+      "fecha": "2027-01-01T04:40:11-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "77ae12f6f6c1bbe41b6069a44293323ca90a3d72b91aa36248283535e940ee29",
+      "definicion_sha256": "5d7cf7826e39ec87ada02c9d7c6a7eb717d0eb8e2fdf84df6f38cfeb4ce96db8",
+      "capturas": [
+        {
+          "archivo": "capturas/H1-F3-1.png",
+          "descripcion": "Prueba en vivo de /erosionflow aleacion: mezcla válida en múltiplo (6 cobre + 2 zinc -> 8 latón a 950 °C) y mezcla inválida (5 cobre + 2 estaño) rechazada con PROPORCION_INVALIDA",
+          "fecha": "2027-01-01T04:40:11-06:00",
+          "commit": "4224fbca3b47a7c721c05da494391cca14d900be",
+          "sha256": "07537881118a92fe14d00931decb593b1bd475435f64ccbf6b36b8dd1fe61e8e",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de Aleaciones.java, AleacionesTest 9/9, docs/chains/aleaciones.md y pruebas en vivo de mezclas válidas, múltiplos e inválidas en Forge 1.20.1",
+        "resultado": "APROBADA: bronce (9:1, 1,000 °C), latón (3:1, 950 °C) y acero (99:1, 1,500 °C) evaluados con conservación de cantidad y rechazo claro de proporciones/componentes inválidos",
+        "commit": "4224fbca3b47a7c721c05da494391cca14d900be",
+        "fecha": "2027-01-01T04:40:11-06:00"
+      },
+      "firma": "AsisTvHrfhH4lBnglhcgWn30Ms2FIt3dtqAq6Cah8ctpr0FIyNzSZn3hQKfz2uAj2A1dG/uFsxhZnCmtenRmBg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H1-F4",
+      "resultado": "validada",
+      "motivo": "APROBADA: /reload aplica cambios y altas al vuelo, sincroniza al cliente y rechaza entradas inválidas con error claro en log conservando valores válidos. Nota: se implementó vía datapack (cubre criterio 'datapack o config'; config no se agregó)",
+      "fecha": "2027-01-01T04:40:11-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "8a694c69d8fdc19e31708390211726252597d12562d562c66e736fc7801cc92b",
+      "definicion_sha256": "9fbb194219730f7b08900c5968e3e01957a5ebbddae9dbb8efc4cf478b9ad2d4",
+      "capturas": [
+        {
+          "archivo": "capturas/H1-F4-1.png",
+          "descripcion": "Antes del datapack QA: /erosionflow materiales hierro devuelve 1,538 °C",
+          "fecha": "2027-01-01T04:40:11-06:00",
+          "commit": "85f2b5c3ead1dba63fc1cf29bd2ba83034723aca",
+          "sha256": "ba238f1aba981e9d44fa8c48a2ef5dd6be0bb7f1c5d89d47df95edb37bf4e967",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H1-F4-2.png",
+          "descripcion": "Tras aplicar datapack QA y ejecutar /reload en vivo: hierro pasa a 1,605 °C sin recompilar, con sincronización al cliente y rechazo limpio de JSON inválido en log",
+          "fecha": "2027-01-01T04:40:11-06:00",
+          "commit": "85f2b5c3ead1dba63fc1cf29bd2ba83034723aca",
+          "sha256": "a87c3c6284d7455dad28ac0bbd1a320671f5c3147ce8dfd29a0a5002b63a3ab1",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Build limpio ./gradlew clean test build (314/314), CargadorMaterialesTest 9/9, MaterialSyncTest 3/3, IndependenceTest 3/3 y prueba en vivo con datapack QA (sobrescritura iron=1605 °C, alta titanio_qa=1668 °C y JSON inválido corrupto_qa)",
+        "resultado": "APROBADA: /reload aplica cambios y altas al vuelo, sincroniza al cliente y rechaza entradas inválidas con error claro en log conservando valores válidos. Nota: se implementó vía datapack (cubre criterio 'datapack o config'; config no se agregó)",
+        "commit": "85f2b5c3ead1dba63fc1cf29bd2ba83034723aca",
+        "fecha": "2027-01-01T04:40:11-06:00"
+      },
+      "firma": "UacrT5sewfTdANNG1My+Vn2hU58HDSMAeJJUeME9fPIct14C/1Z0Uh5t33uwNUA69UJXyZ0LxCAlbezfCLL1Bw=="
+    }
+  ]
 }

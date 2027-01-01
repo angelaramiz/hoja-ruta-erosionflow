@@ -1,5 +1,123 @@
 {
-  "actualizado": "2026-12-31T05:12:59-06:00",
-  "fases": {},
-  "bitacora": []
+  "actualizado": "2027-01-01T04:39:33-06:00",
+  "fases": {
+    "H1-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H1-F1-C2",
+        "H1-F1-C1"
+      ],
+      "nota": "Tabla común de 16 materiales con propiedades físicas reales, separación mena vs metal elaborado y comando /erosionflow materiales",
+      "evidencia": {
+        "rama": "main",
+        "commit": "565977a3294761f8612ee2ac99bc2217242669b6",
+        "dictamen": "c-myceisns-8b6a-r1-H1-F1",
+        "pruebas": "TablaMaterialesTest 9/9, IndependenceTest 3/3, RecipeDocsTest 1/1 (suite total 314/314)"
+      },
+      "fecha": "2027-01-01T04:39:33-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H1-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H1-F2-C2",
+        "H1-F2-C1"
+      ],
+      "nota": "Lingotes y bloques de estaño, plomo, zinc y plata con modelos, texturas 16x16, traducciones en_us/es_es, loot tables, etiquetas Forge y conversión reversible 9<->1",
+      "evidencia": {
+        "rama": "main",
+        "commit": "edde8fc274ba3a8a0f8f6476c165174050efd309",
+        "dictamen": "c-myceisns-8b6a-r1-H1-F2",
+        "pruebas": "FormasMaterialTest 8/8, ItemResourceTest 7/7, IndependenceTest 3/3, RecipeDocsTest 1/1 (suite total 314/314)"
+      },
+      "fecha": "2027-01-01T04:39:33-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H1-F3": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H1-F3-C2",
+        "H1-F3-C1"
+      ],
+      "nota": "Aleaciones por composición (bronce 9:1, latón 3:1, acero 99:1), evaluación pura con rechazo de mezclas inválidas, formas de aleación y comandos /erosionflow aleacion y aleaciones",
+      "evidencia": {
+        "rama": "main",
+        "commit": "4224fbca3b47a7c721c05da494391cca14d900be",
+        "dictamen": "c-myceisns-8b6a-r1-H1-F3",
+        "pruebas": "AleacionesTest 9/9, FormasMaterialTest 8/8, IndependenceTest 3/3, RecipeDocsTest 1/1 (suite total 314/314)"
+      },
+      "fecha": "2027-01-01T04:39:33-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H1-F4": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H1-F4-C2",
+        "H1-F4-C1"
+      ],
+      "nota": "Carga de materiales por datapack data/erosionflow/materiales/*.json, validación defensiva sin caer servidor, recarga atómica con /reload y sincronización servidor->cliente",
+      "evidencia": {
+        "rama": "main",
+        "commit": "85f2b5c3ead1dba63fc1cf29bd2ba83034723aca",
+        "dictamen": "c-myceisns-8b6a-r1-H1-F4",
+        "pruebas": "CargadorMaterialesTest 9/9, MaterialSyncTest 3/3, IndependenceTest 3/3, RecipeDocsTest 1/1, ./gradlew clean test build 314/314"
+      },
+      "fecha": "2027-01-01T04:39:33-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    }
+  },
+  "bitacora": [
+    {
+      "fecha": "2027-01-01T04:38:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F1",
+      "texto": "H1-F1: criterio cumplido H1-F1-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T04:38:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F2",
+      "texto": "H1-F2: criterio cumplido H1-F2-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T04:39:00-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F3",
+      "texto": "H1-F3: criterio cumplido H1-F3-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T04:39:00-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F4",
+      "texto": "H1-F4: criterio cumplido H1-F4-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T04:39:33-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F1",
+      "texto": "H1-F1: criterio cumplido H1-F1-C1."
+    },
+    {
+      "fecha": "2027-01-01T04:39:33-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F2",
+      "texto": "H1-F2: criterio cumplido H1-F2-C1."
+    },
+    {
+      "fecha": "2027-01-01T04:39:33-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F3",
+      "texto": "H1-F3: criterio cumplido H1-F3-C1."
+    },
+    {
+      "fecha": "2027-01-01T04:39:33-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F4",
+      "texto": "H1-F4: criterio cumplido H1-F4-C1."
+    }
+  ]
 }
