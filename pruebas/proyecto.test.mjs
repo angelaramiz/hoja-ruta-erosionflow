@@ -13,12 +13,14 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   assert.equal(r.status, 0, r.stdout + r.stderr);
   const html = fs.readFileSync(path.join(salida, "index.html"), "utf8");
   assert.match(html, /<title>Hoja de ruta — Multibloques modulares \(ErosionFlow\)<\/title>/);
-  for (const n of ["Piezas básicas", "Motores básicos y transmisión", "Temperatura real", "Conceptos futuros: por definir con Angel"]) assert.ok(html.includes(n), n);
-  assert.match(html, /0 de 27 fases hechas/);
+  for (const n of ["Motor de materiales y aleaciones", "Motor de estructuras modulares", "Motor de temperatura real", "Motor de potencia mecánica y transmisión", "Edad de Piedra", "Conceptos futuros: por definir con Angel"]) assert.ok(html.includes(n), n);
+  assert.match(html, /0 de 53 fases hechas/);
   assert.doesNotMatch(html, /data-estado="hecha"/);
   const i = html.indexOf('id="decisiones"');
   assert.ok(i > 0 && i < html.indexOf('class="hitos"'), "las decisiones van antes de los hitos");
-  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Provisional</g) || []).length, 9);
+  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Provisional</g) || []).length, 8);
+  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel</g) || []).length, 1);
+  assert.ok(html.includes("potencia mecánica y la energía"));
   const vals = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "validaciones.json"), "utf8"));
   assert.equal(vals.validaciones.length, 0);
   fs.rmSync(salida, { recursive: true, force: true });

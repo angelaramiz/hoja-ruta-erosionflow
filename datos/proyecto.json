@@ -34,15 +34,15 @@
       "estado": "Provisional"
     },
     {
-      "pregunta": "¿Qué tipo de energía?",
-      "recomendacion": "Rotación (RU) con vapor como fuente de calor al inicio, y electricidad FE solo desde la era del arco, convertida a rotación por el motor eléctrico.",
-      "recomendado": "Rotación",
+      "pregunta": "¿Cómo se maneja la potencia mecánica y la energía en cada era?",
+      "recomendacion": "Un motor de potencia mecánica y transmisión al estilo Create (ejes, engranes, bandas, velocidad y torque), con fuentes limitadas por era: fuerza humana o animal y ruedas de agua y viento con torque bajo y variable, suficiente para moler, soplar con fuelle o martillar, pero no para generar electricidad a escala; el vapor como primera fuente de alta potencia, con combustible, caldera, presión y temperatura; y electricidad solo en su era, con dinamos movidos por máquinas de vapor o turbinas.",
+      "recomendado": "Por era",
       "estado": "Provisional"
     },
     {
       "pregunta": "¿Dónde va la temperatura?",
-      "recomendacion": "Como Hito 3, justo después de piezas y motores y antes de las torres, porque la fundición, el vapor y el alto horno dependen de ella.",
-      "recomendado": "Hito 3",
+      "recomendacion": "Como motor base, antes de las eras, justo después de materiales y junto al motor de estructuras, porque la fundición y casi todos los procesos dependen de ella.",
+      "recomendado": "Motor base",
       "estado": "Provisional"
     },
     {
@@ -58,16 +58,16 @@
       "estado": "Provisional"
     },
     {
-      "pregunta": "¿Realismo o diversión en los tiempos?",
-      "recomendacion": "Un punto medio: procesos largos pero de minutos, no de horas, con opción en config.",
-      "recomendado": "Medio",
+      "pregunta": "¿Qué tan realistas son los tiempos de proceso?",
+      "recomendacion": "Tiempos proporcionales al proceso real pero comprimidos: segundos en la Edad de Piedra, pocos minutos en procesos industriales largos, y un multiplicador en config para ajustar realismo contra diversión.",
+      "recomendado": "Comprimidos",
       "estado": "Provisional"
     },
     {
       "pregunta": "¿Hasta dónde llega?",
-      "recomendacion": "Planear hasta el acero y dejar refinería, química y electrónica como eras futuras por definir.",
-      "recomendado": "Hasta acero",
-      "estado": "Provisional"
+      "recomendacion": "Decidido por Angel: industria real desde la Edad de Piedra hasta la era moderna.",
+      "recomendado": "Piedra a moderna",
+      "estado": "Decidido por Angel"
     },
     {
       "pregunta": "¿Qué tan castigadora es la contaminación?",
@@ -77,8 +77,8 @@
     },
     {
       "pregunta": "¿Qué estilo visual?",
-      "recomendacion": "El estilo de placas industriales de LinePipes para carcasas, marcos y puertos, con brillo emisivo por temperatura.",
-      "recomendado": "Placas industriales",
+      "recomendacion": "Materiales propios de cada era (piedra, arcilla, ladrillo) y, desde la era industrial, el estilo de placas industriales de LinePipes, con brillo emisivo por temperatura.",
+      "recomendado": "Por era",
       "estado": "Provisional"
     }
   ]
