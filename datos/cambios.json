@@ -3907,6 +3907,351 @@
         "H12-F1-C3",
         "H12-F1"
       ]
+    },
+    {
+      "fecha": "2026-12-31T20:48:26-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió la adaptación del convertidor Bessemer, la gravedad solo para líquidos y el tier refractario de LinePipes en la llamada del 31 dic 2026, 8:46 PM",
+      "accion": "agregar",
+      "id": "H3-F11",
+      "resumen": "Se añadió la fase H3-F11: Gravedad solo para líquidos y canales de colada",
+      "detalle": [],
+      "afecta": [
+        "H3-F11"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:48:26-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió la adaptación del convertidor Bessemer, la gravedad solo para líquidos y el tier refractario de LinePipes en la llamada del 31 dic 2026, 8:46 PM",
+      "accion": "agregar",
+      "id": "H12-F2",
+      "resumen": "Se añadió la fase H12-F2: Convertidor Bessemer fijo",
+      "detalle": [],
+      "afecta": [
+        "H12-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:48:26-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió la adaptación del convertidor Bessemer, la gravedad solo para líquidos y el tier refractario de LinePipes en la llamada del 31 dic 2026, 8:46 PM",
+      "accion": "agregar",
+      "id": "H16-F2",
+      "resumen": "Se añadió la fase H16-F2: Tuberías de LinePipes del tier refractario",
+      "detalle": [],
+      "afecta": [
+        "H16-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:48:26-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió la adaptación del convertidor Bessemer, la gravedad solo para líquidos y el tier refractario de LinePipes en la llamada del 31 dic 2026, 8:46 PM",
+      "accion": "editar",
+      "id": "H3",
+      "resumen": "Se modificó el hito H3",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Motor base, construido antes de las eras: temperatura real en °C por ítem, bloque y fluido, con fórmulas simples de calentamiento y enfriamiento para evitar lag; lava por profundidad, puntos de fusión, tooltip y Jade, texturas y daño por calor.",
+          "despues": "Motor base, construido antes de las eras: temperatura real en °C por ítem, bloque y fluido, con fórmulas simples de calentamiento y enfriamiento para evitar lag; lava por profundidad, puntos de fusión, tooltip y Jade, texturas y daño por calor; gravedad solo para líquidos y canales de colada refractarios."
+        }
+      ],
+      "afecta": [
+        "H3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:48:26-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió la adaptación del convertidor Bessemer, la gravedad solo para líquidos y el tier refractario de LinePipes en la llamada del 31 dic 2026, 8:46 PM",
+      "accion": "editar",
+      "id": "H16",
+      "resumen": "Se modificó el hito H16",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Esquema: pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
+          "despues": "Esquema: tuberías de líquidos del tier refractario para metal fundido, con riesgo de taponamiento por solidificación, y pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge."
+        }
+      ],
+      "afecta": [
+        "H16"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "agregar",
+      "id": "H18",
+      "resumen": "Se añadió el hito H18: Edad del Cobre (Calcolítico)",
+      "detalle": [],
+      "afecta": [
+        "H18"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "agregar",
+      "id": "H18-F1",
+      "resumen": "Se añadió la fase H18-F1: Fundición de cobre nativo y malaquita",
+      "detalle": [],
+      "afecta": [
+        "H18-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "agregar",
+      "id": "H18-F2",
+      "resumen": "Se añadió la fase H18-F2: Colada y herramientas de cobre",
+      "detalle": [],
+      "afecta": [
+        "H18-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "agregar",
+      "id": "H18-F3",
+      "resumen": "Se añadió la fase H18-F3: Desbloqueo de las tuberías de cobre",
+      "detalle": [],
+      "afecta": [
+        "H18-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H8",
+      "resumen": "Se modificó el hito H8",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Segunda era: cobre y estaño, horno de arcilla, carbón vegetal en pila o fosa, crisol, moldes y bronce, con fuelle manual, manivelas, poleas, engranes y contrapesos.",
+          "despues": "Tercera era: aleación de cobre y estaño para obtener bronce, con crisol y moldes; se siguen usando el horno de arcilla, el carbón vegetal en pila o fosa y el fuelle manual de la Edad del Cobre, y se agregan manivelas, poleas, engranes y contrapesos."
+        },
+        {
+          "campo": "depende_de",
+          "antes": [
+            "H7"
+          ],
+          "despues": [
+            "H18"
+          ]
+        }
+      ],
+      "afecta": [
+        "H8"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H8-F1",
+      "resumen": "Se modificó la fase H8-F1 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "logro",
+          "antes": "Combustible para fundir.",
+          "despues": "El carbón vegetal de la Edad del Cobre sigue siendo el combustible para fundir."
+        }
+      ],
+      "afecta": [
+        "H8-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H8-F1-C1",
+      "resumen": "Se modificó el criterio H8-F1-C1 (si H8-F1 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Hay una pila o fosa de carbonización que convierte troncos en carbón vegetal.",
+          "despues": "En la Edad del Bronce se sigue usando la pila o fosa de carbonización de la Edad del Cobre (H18-F1), que convierte troncos en carbón vegetal."
+        }
+      ],
+      "afecta": [
+        "H8-F1-C1",
+        "H8-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H8-F1-C2",
+      "resumen": "Se modificó el criterio H8-F1-C2 (si H8-F1 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Hay prueba de la receta.",
+          "despues": "Hay prueba de que la receta del carbón vegetal sigue funcionando en la Edad del Bronce."
+        }
+      ],
+      "afecta": [
+        "H8-F1-C2",
+        "H8-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H8-F1-C3",
+      "resumen": "Se modificó el criterio H8-F1-C3 (si H8-F1 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "La pila de carbón vegetal tarda cerca de 1 día de Minecraft (20 minutos) y funciona sin que el jugador la vigile.",
+          "despues": "La pila de carbón vegetal sigue tardando cerca de 1 día de Minecraft (20 minutos) y funciona sin que el jugador la vigile."
+        }
+      ],
+      "afecta": [
+        "H8-F1-C3",
+        "H8-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:17-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H8-F2",
+      "resumen": "Se modificó la fase H8-F2 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "logro",
+          "antes": "Horno cerrado que conserva el calor.",
+          "despues": "El horno de arcilla de la Edad del Cobre se sigue usando para el bronce."
+        }
+      ],
+      "afecta": [
+        "H8-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:18-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H8-F2-C1",
+      "resumen": "Se modificó el criterio H8-F2-C1 (si H8-F2 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "El horno de arcilla con carbón vegetal y fuelle manual pasa de 1,085 °C.",
+          "despues": "En la Edad del Bronce se sigue usando el horno de arcilla de la Edad del Cobre (H18-F1), que con carbón vegetal y fuelle manual pasa de 1,085 °C."
+        }
+      ],
+      "afecta": [
+        "H8-F2-C1",
+        "H8-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:18-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H8-F3",
+      "resumen": "Se modificó la fase H8-F3 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "nombre",
+          "antes": "Cobre y estaño",
+          "despues": "Estaño y cobre para el bronce"
+        },
+        {
+          "campo": "logro",
+          "antes": "Fundición de los metales del bronce.",
+          "despues": "Fundición del estaño y preparación de los metales para la aleación."
+        }
+      ],
+      "afecta": [
+        "H8-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:18-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "agregar",
+      "id": "H8-F5-C3",
+      "resumen": "Se añadió el criterio H8-F5-C3 a H8-F5",
+      "detalle": [],
+      "afecta": [
+        "H8-F5-C3",
+        "H8-F5"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:18-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H16",
+      "resumen": "Se modificó el hito H16",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Esquema: tuberías de líquidos del tier refractario para metal fundido, con riesgo de taponamiento por solidificación, y pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
+          "despues": "Esquema: tuberías de cobre de LinePipes para ítems y líquidos, desbloqueadas en la Edad del Cobre (H18); tuberías de líquidos del tier refractario para metal fundido, con riesgo de taponamiento por solidificación; y pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge."
+        }
+      ],
+      "afecta": [
+        "H16"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:50:18-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "agregar",
+      "id": "H16-F1-C2",
+      "resumen": "Se añadió el criterio H16-F1-C2 a H16-F1",
+      "detalle": [],
+      "afecta": [
+        "H16-F1-C2",
+        "H16-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T20:51:00-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió agregar la Edad del Cobre (Calcolítico) entre Piedra y Bronce en la llamada del 31 dic 2026, 8:49 PM",
+      "accion": "editar",
+      "id": "H16-F1-C2",
+      "resumen": "Se modificó el criterio H16-F1-C2 (si H16-F1 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Las tuberías de cobre de LinePipes, tanto de ítems como de líquidos (tier de cobre), se desbloquean en la Edad del Cobre (Calcolítico), H18,, y no antes. Nota histórica: hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C.",
+          "despues": "Las tuberías de cobre de LinePipes, tanto de ítems como de líquidos (tier de cobre), se desbloquean en la Edad del Cobre (Calcolítico), identificada como H18, y no antes. Nota histórica: hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C."
+        }
+      ],
+      "afecta": [
+        "H16-F1-C2",
+        "H16-F1"
+      ]
     }
   ]
 }

@@ -469,15 +469,15 @@ function textoCambio(v) {
 
 const decisiones = lista(proyecto.decisiones);
 const htmlDecisiones = decisiones.length
-  ? '<section class="decisiones" id="decisiones" aria-labelledby="t-decisiones"><h2 id="t-decisiones">' + e(proyecto.titulo_decisiones || "Decisiones pendientes") + '</h2><p class="leyenda">' + e(proyecto.leyenda_decisiones || "Cada decisión muestra la opción recomendada, marcada como provisional hasta que se confirme.") + '</p><ol class="lista-decisiones">' + decisiones.map(d => '<li><p class="decision-pregunta"><strong>' + e(d.pregunta) + '</strong> <span class="insignia ' + (d.estado === "Decidido por Angel" ? "e-hecha" : "e-pendiente") + '">' + e(d.estado || "Provisional") + '</span></p><p class="decision-detalle">' + e(d.recomendacion) + '</p><p class="meta">' + (d.estado === "Decidido por Angel" ? "Decisión: " : "Recomendado: ") + e(d.recomendado) + '</p></li>').join("") + '</ol></section>'
+  ? '<section class="decisiones" id="decisiones" aria-labelledby="t-decisiones"><h2 id="t-decisiones">' + e(proyecto.titulo_decisiones || "Decisiones pendientes") + '</h2><p class="leyenda">' + e(proyecto.leyenda_decisiones || "Cada decisión muestra la opción recomendada, marcada como provisional hasta que se confirme.") + '</p><ol class="lista-decisiones">' + decisiones.map(d => '<li><p class="decision-pregunta"><strong>' + e(d.pregunta) + '</strong> <span class="insignia ' + (String(d.estado || "").startsWith("Decidido por Angel") ? "e-hecha" : "e-pendiente") + '">' + e(d.estado || "Provisional") + '</span></p><p class="decision-detalle">' + e(d.recomendacion) + '</p><p class="meta">' + (String(d.estado || "").startsWith("Decidido por Angel") ? "Decisión: " : "Recomendado: ") + e(d.recomendado) + '</p></li>').join("") + '</ol></section>'
   : "";
 
 const espera = lista(proyecto.espera_de);
 const horas = proyecto.horas_aviso_desactualizado ?? 48;
 const bloqueadas = activas.filter(f => !info.get(f.id).hecha && info.get(f.id).estadoMostrado === "bloqueada");
 
-let num = 0;
-const htmlHitos = hitosOrden.map(h => renderHito(h, h.cancelado ? "–" : ++num)).join("\n");
+
+const htmlHitos = hitosOrden.map(h => renderHito(h, h.cancelado ? "–" : h.id.slice(1))).join("\n");
 const esperaItems = espera.map(x => `<li>${e(typeof x === "string" ? x : x.texto)}${x && x.hito ? ` <a href="#${e(x.hito)}">(${e(x.hito)})</a>` : ""}</li>`).join("");
 const tituloEspera = proyecto.titulo_espera || "Qué espera de la persona responsable";
 

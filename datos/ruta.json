@@ -1,11 +1,11 @@
 {
   "version": 1,
   "siguientes": {
-    "hito": 18,
+    "hito": 19,
     "fases": {
       "H1": 6,
       "H2": 7,
-      "H3": 11,
+      "H3": 12,
       "H4": 5,
       "H5": 8,
       "H6": 5,
@@ -14,12 +14,13 @@
       "H9": 2,
       "H10": 2,
       "H11": 2,
-      "H12": 2,
+      "H12": 3,
       "H13": 2,
       "H14": 2,
       "H15": 2,
-      "H16": 2,
-      "H17": 2
+      "H16": 3,
+      "H17": 2,
+      "H18": 4
     },
     "criterios": {
       "H1-F1": 5,
@@ -68,16 +69,22 @@
       "H8-F2": 4,
       "H8-F3": 3,
       "H8-F4": 3,
-      "H8-F5": 3,
+      "H8-F5": 4,
       "H11-F1": 3,
       "H12-F1": 4,
       "H13-F1": 4,
       "H14-F1": 4,
       "H15-F1": 3,
-      "H16-F1": 2,
+      "H16-F1": 3,
       "H17-F1": 2,
       "H5-F7": 5,
-      "H8-F6": 5
+      "H8-F6": 5,
+      "H3-F11": 5,
+      "H12-F2": 10,
+      "H16-F2": 7,
+      "H18-F1": 7,
+      "H18-F2": 4,
+      "H18-F3": 5
     }
   },
   "hitos": [
@@ -460,7 +467,7 @@
       "id": "H3",
       "orden": 3,
       "nombre": "Motor de temperatura real",
-      "objetivo": "Motor base, construido antes de las eras: temperatura real en °C por ítem, bloque y fluido, con fórmulas simples de calentamiento y enfriamiento para evitar lag; lava por profundidad, puntos de fusión, tooltip y Jade, texturas y daño por calor.",
+      "objetivo": "Motor base, construido antes de las eras: temperatura real en °C por ítem, bloque y fluido, con fórmulas simples de calentamiento y enfriamiento para evitar lag; lava por profundidad, puntos de fusión, tooltip y Jade, texturas y daño por calor; gravedad solo para líquidos y canales de colada refractarios.",
       "depende_de": [
         "H1"
       ],
@@ -799,6 +806,40 @@
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H3-F11",
+          "orden": 11,
+          "nombre": "Gravedad solo para líquidos y canales de colada",
+          "logro": "El metal fundido baja de los bloques más altos a los más bajos, sin un motor general de gravedad o física.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F7",
+            "H1-F5"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F11-C1",
+              "orden": 1,
+              "texto": "La gravedad solo aplica a líquidos: el metal fundido fluye por sí solo de los bloques más altos a los más bajos."
+            },
+            {
+              "id": "H3-F11-C2",
+              "orden": 2,
+              "texto": "No hay un motor general de gravedad o física para bloques, porque sería muy complejo y causaría lag."
+            },
+            {
+              "id": "H3-F11-C3",
+              "orden": 3,
+              "texto": "Hay canales de colada: canales abiertos revestidos de ladrillo refractario, con pendiente hacia abajo, que llevan el metal de las salidas de los hornos y convertidores a los moldes o a los cucharones."
+            },
+            {
+              "id": "H3-F11-C4",
+              "orden": 4,
+              "texto": "Hay una prueba automática de que el metal fundido fluye hacia abajo y de que los bloques sólidos no se mueven, y una captura del metal corriendo por un canal de colada."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
@@ -1436,11 +1477,11 @@
     },
     {
       "id": "H8",
-      "orden": 8,
+      "orden": 9,
       "nombre": "Edad del Bronce",
-      "objetivo": "Segunda era: cobre y estaño, horno de arcilla, carbón vegetal en pila o fosa, crisol, moldes y bronce, con fuelle manual, manivelas, poleas, engranes y contrapesos.",
+      "objetivo": "Tercera era: aleación de cobre y estaño para obtener bronce, con crisol y moldes; se siguen usando el horno de arcilla, el carbón vegetal en pila o fosa y el fuelle manual de la Edad del Cobre, y se agregan manivelas, poleas, engranes y contrapesos.",
       "depende_de": [
-        "H7"
+        "H18"
       ],
       "cancelado": false,
       "fases": [
@@ -1448,24 +1489,24 @@
           "id": "H8-F1",
           "orden": 1,
           "nombre": "Carbón vegetal",
-          "logro": "Combustible para fundir.",
+          "logro": "El carbón vegetal de la Edad del Cobre sigue siendo el combustible para fundir.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
             {
               "id": "H8-F1-C1",
               "orden": 1,
-              "texto": "Hay una pila o fosa de carbonización que convierte troncos en carbón vegetal."
+              "texto": "En la Edad del Bronce se sigue usando la pila o fosa de carbonización de la Edad del Cobre (H18-F1), que convierte troncos en carbón vegetal."
             },
             {
               "id": "H8-F1-C2",
               "orden": 2,
-              "texto": "Hay prueba de la receta."
+              "texto": "Hay prueba de que la receta del carbón vegetal sigue funcionando en la Edad del Bronce."
             },
             {
               "id": "H8-F1-C3",
               "orden": 3,
-              "texto": "La pila de carbón vegetal tarda cerca de 1 día de Minecraft (20 minutos) y funciona sin que el jugador la vigile."
+              "texto": "La pila de carbón vegetal sigue tardando cerca de 1 día de Minecraft (20 minutos) y funciona sin que el jugador la vigile."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1474,14 +1515,14 @@
           "id": "H8-F2",
           "orden": 2,
           "nombre": "Horno de arcilla",
-          "logro": "Horno cerrado que conserva el calor.",
+          "logro": "El horno de arcilla de la Edad del Cobre se sigue usando para el bronce.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
             {
               "id": "H8-F2-C1",
               "orden": 1,
-              "texto": "El horno de arcilla con carbón vegetal y fuelle manual pasa de 1,085 °C."
+              "texto": "En la Edad del Bronce se sigue usando el horno de arcilla de la Edad del Cobre (H18-F1), que con carbón vegetal y fuelle manual pasa de 1,085 °C."
             },
             {
               "id": "H8-F2-C2",
@@ -1499,8 +1540,8 @@
         {
           "id": "H8-F3",
           "orden": 3,
-          "nombre": "Cobre y estaño",
-          "logro": "Fundición de los metales del bronce.",
+          "nombre": "Estaño y cobre para el bronce",
+          "logro": "Fundición del estaño y preparación de los metales para la aleación.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -1555,6 +1596,11 @@
               "id": "H8-F5-C2",
               "orden": 2,
               "texto": "Hay piezas de bronce crafteables."
+            },
+            {
+              "id": "H8-F5-C3",
+              "orden": 3,
+              "texto": "La Edad del Bronce es la era de la aleación de cobre con estaño; las herramientas de bronce son más duras que las de cobre (H18-F2)."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1594,7 +1640,7 @@
     },
     {
       "id": "H9",
-      "orden": 9,
+      "orden": 10,
       "nombre": "Edad del Hierro",
       "objetivo": "Esquema: bajo horno (bloomery), fragua y fuelle; hierro esponja y forja, unos 5 minutos por lupia.",
       "depende_de": [
@@ -1632,7 +1678,7 @@
     },
     {
       "id": "H10",
-      "orden": 10,
+      "orden": 11,
       "nombre": "Preindustrial",
       "objetivo": "Esquema: rueda de agua y molino de viento, con torque bajo, variable y limitado para molinos, fuelles y martinetes; ejes, poleas, engranes y contrapesos. Sin energía animal.",
       "depende_de": [
@@ -1665,7 +1711,7 @@
     },
     {
       "id": "H11",
-      "orden": 11,
+      "orden": 12,
       "nombre": "Primera Revolución Industrial",
       "objetivo": "Esquema: coque, calderas y máquina de vapor como primera fuente de alta potencia, pudelado y laminado.",
       "depende_de": [
@@ -1698,7 +1744,7 @@
     },
     {
       "id": "H12",
-      "orden": 12,
+      "orden": 13,
       "nombre": "Acero",
       "objetivo": "Esquema: alto horno con coque (unos 10 minutos de calentamiento inicial y después continuo), Bessemer y BOF, colada y temple.",
       "depende_de": [
@@ -1731,12 +1777,71 @@
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
+        },
+        {
+          "id": "H12-F2",
+          "orden": 2,
+          "nombre": "Convertidor Bessemer fijo",
+          "logro": "Un convertidor Bessemer fijo convierte arrabio líquido en acero sin volcar bloques.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F11",
+            "H2-F3"
+          ],
+          "criterios": [
+            {
+              "id": "H12-F2-C1",
+              "orden": 1,
+              "texto": "El convertidor es un multibloque fijo de placas de acero remachadas con revestimiento refractario."
+            },
+            {
+              "id": "H12-F2-C2",
+              "orden": 2,
+              "texto": "El arrabio líquido se carga por la boca superior con un cucharón o una tubería."
+            },
+            {
+              "id": "H12-F2-C3",
+              "orden": 3,
+              "texto": "En la base hay toberas y una caja de aire alimentada por un soplador movido a vapor."
+            },
+            {
+              "id": "H12-F2-C4",
+              "orden": 4,
+              "texto": "El convertidor no usa combustible: la oxidación del carbono lo calienta hasta unos 1,600 °C."
+            },
+            {
+              "id": "H12-F2-C5",
+              "orden": 5,
+              "texto": "La llama sobre la boca cambia de color durante el soplado y baja cuando el acero está listo. Si se sopla de más, se quema el hierro; si se detiene antes de tiempo, el acero sale frágil."
+            },
+            {
+              "id": "H12-F2-C6",
+              "orden": 6,
+              "texto": "El acero sale por una válvula de sangrado lateral, que se abre con la válvula o con redstone, hacia un canal de colada refractario (H3-F11) o una tubería de líquidos de LinePipes del tier refractario (H16-F2)."
+            },
+            {
+              "id": "H12-F2-C7",
+              "orden": 7,
+              "texto": "La escoria sale por una salida separada, ubicada más arriba que la del acero."
+            },
+            {
+              "id": "H12-F2-C8",
+              "orden": 8,
+              "texto": "El controlador puede dibujar el recipiente girando como animación, al estilo de Create, pero ningún bloque real se mueve, gira ni se vuelca."
+            },
+            {
+              "id": "H12-F2-C9",
+              "orden": 9,
+              "texto": "Hay pruebas del acero en su punto, del soplado excesivo y del soplado detenido antes de tiempo, y capturas del convertidor soplando y sacando el acero y la escoria."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
     {
       "id": "H13",
-      "orden": 13,
+      "orden": 14,
       "nombre": "Electrificación",
       "objetivo": "Esquema: dinamos movidos por máquinas de vapor o turbinas, horno de arco eléctrico y electrólisis del aluminio.",
       "depende_de": [
@@ -1774,7 +1879,7 @@
     },
     {
       "id": "H14",
-      "orden": 14,
+      "orden": 15,
       "nombre": "Petroquímica",
       "objetivo": "Esquema: destilación, craqueo, plásticos y química.",
       "depende_de": [
@@ -1812,7 +1917,7 @@
     },
     {
       "id": "H15",
-      "orden": 15,
+      "orden": 16,
       "nombre": "Moderna",
       "objetivo": "Esquema: automatización, CNC, electrónica y control de emisiones.",
       "depende_de": [
@@ -1845,9 +1950,9 @@
     },
     {
       "id": "H16",
-      "orden": 16,
+      "orden": 17,
       "nombre": "Integración opcional con LinePipes",
-      "objetivo": "Esquema: pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
+      "objetivo": "Esquema: tuberías de cobre de LinePipes para ítems y líquidos, desbloqueadas en la Edad del Cobre (H18); tuberías de líquidos del tier refractario para metal fundido, con riesgo de taponamiento por solidificación; y pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
       "depende_de": [
         "H2"
       ],
@@ -1865,15 +1970,63 @@
               "id": "H16-F1-C1",
               "orden": 1,
               "texto": "Las fases y los criterios de este hito se detallan y se aprueban antes de empezarlo."
+            },
+            {
+              "id": "H16-F1-C2",
+              "orden": 2,
+              "texto": "Las tuberías de cobre de LinePipes, tanto de ítems como de líquidos (tier de cobre), se desbloquean en la Edad del Cobre (Calcolítico), identificada como H18, y no antes. Nota histórica: hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
+        },
+        {
+          "id": "H16-F2",
+          "orden": 2,
+          "nombre": "Tuberías de LinePipes del tier refractario",
+          "logro": "LinePipes transporta metal fundido con tuberías de líquidos del tier refractario, que se pueden tapar si el metal se solidifica.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F11"
+          ],
+          "criterios": [
+            {
+              "id": "H16-F2-C1",
+              "orden": 1,
+              "texto": "Las tuberías de líquidos de LinePipes tienen un tier refractario que soporta y transporta metal fundido."
+            },
+            {
+              "id": "H16-F2-C2",
+              "orden": 2,
+              "texto": "Las tuberías metálicas normales se funden a las temperaturas del metal fundido, según el motor de temperatura (H3)."
+            },
+            {
+              "id": "H16-F2-C3",
+              "orden": 3,
+              "texto": "El metal fundido conserva su temperatura dentro de las tuberías y se enfría en el camino según el motor de temperatura; si baja de su punto de solidificación, se solidifica y tapa la tubería."
+            },
+            {
+              "id": "H16-F2-C4",
+              "orden": 4,
+              "texto": "El taponamiento se reduce con tramos cortos, aislamiento o calentamiento de las tuberías, y hay un bloque o una herramienta para romper el tapón."
+            },
+            {
+              "id": "H16-F2-C5",
+              "orden": 5,
+              "texto": "Sin LinePipes, el metal fundido se puede seguir transportando por los canales de colada refractarios (H3-F11)."
+            },
+            {
+              "id": "H16-F2-C6",
+              "orden": 6,
+              "texto": "Hay pruebas con y sin LinePipes, y pruebas de que una tubería normal se funde, de que la tubería refractaria transporta metal fundido, de que se tapa si se enfría y de que el tapón se puede romper."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
     {
       "id": "H17",
-      "orden": 17,
+      "orden": 18,
       "nombre": "Conceptos futuros: por definir con Angel",
       "objetivo": "Espacio reservado para otros conceptos que Angel tiene en mente; no se define nada todavía.",
       "depende_de": [],
@@ -1894,6 +2047,122 @@
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
+        }
+      ]
+    },
+    {
+      "id": "H18",
+      "orden": 8,
+      "nombre": "Edad del Cobre (Calcolítico)",
+      "objetivo": "Segunda era, entre la Edad de Piedra (H7) y la Edad del Bronce (H8): fundición de cobre nativo y malaquita a unos 1,085 °C en el horno de arcilla con fuelle, colada de cobre en moldes abiertos y herramientas de cobre, más blandas que las de bronce. En esta era se desbloquean las tuberías de cobre de LinePipes (H16).",
+      "depende_de": [
+        "H7"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H18-F1",
+          "orden": 1,
+          "nombre": "Fundición de cobre nativo y malaquita",
+          "logro": "El horno de arcilla con fuelle produce cobre a partir de cobre nativo y malaquita.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H7-F5"
+          ],
+          "criterios": [
+            {
+              "id": "H18-F1-C1",
+              "orden": 1,
+              "texto": "Desde esta era hay una pila o fosa de carbonización que convierte troncos en carbón vegetal; tarda cerca de 1 día de Minecraft (20 minutos) y funciona sin que el jugador la vigile."
+            },
+            {
+              "id": "H18-F1-C2",
+              "orden": 2,
+              "texto": "Desde esta era se puede construir el horno de arcilla, un horno cerrado que conserva el calor y que, con carbón vegetal y fuelle manual, alcanza unos 1,085 °C."
+            },
+            {
+              "id": "H18-F1-C3",
+              "orden": 3,
+              "texto": "El cobre nativo se funde en el horno de arcilla a unos 1,085 °C."
+            },
+            {
+              "id": "H18-F1-C4",
+              "orden": 4,
+              "texto": "La malaquita se reduce con carbón en el horno de arcilla y produce cobre, que se funde a unos 1,085 °C."
+            },
+            {
+              "id": "H18-F1-C5",
+              "orden": 5,
+              "texto": "Hay pruebas de la fundición del cobre nativo y de la malaquita, y capturas del horno con fuelle funcionando."
+            },
+            {
+              "id": "H18-F1-C6",
+              "orden": 6,
+              "texto": "El estilo visual de esta era usa arcilla, piedra, madera y cuero; se verifica con capturas en el juego."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H18-F2",
+          "orden": 2,
+          "nombre": "Colada y herramientas de cobre",
+          "logro": "El cobre colado sirve para fabricar las primeras herramientas de metal.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H18-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H18-F2-C1",
+              "orden": 1,
+              "texto": "El cobre fundido se vierte en moldes abiertos, donde se solidifica al enfriarse."
+            },
+            {
+              "id": "H18-F2-C2",
+              "orden": 2,
+              "texto": "Con el cobre se fabrican herramientas; el cobre es más blando que el bronce, y sus herramientas también lo son."
+            },
+            {
+              "id": "H18-F2-C3",
+              "orden": 3,
+              "texto": "Hay captura de la colada en moldes abiertos y prueba que compara las herramientas de cobre con las de bronce."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H18-F3",
+          "orden": 3,
+          "nombre": "Desbloqueo de las tuberías de cobre",
+          "logro": "En la Edad del Cobre se desbloquean las tuberías de cobre.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H18-F2"
+          ],
+          "criterios": [
+            {
+              "id": "H18-F3-C1",
+              "orden": 1,
+              "texto": "En esta era se desbloquean las tuberías de cobre de LinePipes para ítems y líquidos (tier de cobre); antes de esta era no están disponibles."
+            },
+            {
+              "id": "H18-F3-C2",
+              "orden": 2,
+              "texto": "Hay una prueba de que las tuberías de cobre de LinePipes no se pueden fabricar en la Edad de Piedra y sí a partir de la Edad del Cobre."
+            },
+            {
+              "id": "H18-F3-C3",
+              "orden": 3,
+              "texto": "Sin LinePipes instalado, el avance a la Edad del Bronce no requiere fabricar tuberías."
+            },
+            {
+              "id": "H18-F3-C4",
+              "orden": 4,
+              "texto": "Nota histórica: hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     }

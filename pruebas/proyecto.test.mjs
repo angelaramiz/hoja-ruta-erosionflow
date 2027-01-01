@@ -14,13 +14,14 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   const html = fs.readFileSync(path.join(salida, "index.html"), "utf8");
   assert.match(html, /<title>Hoja de ruta — Multibloques modulares \(ErosionFlow\)<\/title>/);
   for (const n of ["Motor de materiales y aleaciones", "Motor de estructuras modulares", "Motor de temperatura real", "Motor de potencia mecánica y transmisión", "Edad de Piedra", "Conceptos futuros: por definir con Angel"]) assert.ok(html.includes(n), n);
-  assert.match(html, /0 de 55 fases hechas/);
+  assert.match(html, /0 de 61 fases hechas/);
   assert.doesNotMatch(html, /data-estado="hecha"/);
   const i = html.indexOf('id="decisiones"');
   assert.ok(i > 0 && i < html.indexOf('class="hitos"'), "las decisiones van antes de los hitos");
   assert.ok(html.slice(i, html.indexOf('class="hitos"')).includes("<h2 id=\"t-decisiones\">Decisiones de Angel</h2>"));
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Provisional</g) || []).length, 0);
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel</g) || []).length, 9);
+  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel \(31-dic-2026\)</g) || []).length, 4);
   assert.ok(html.includes("potencia mecánica y la energía"));
   const vals = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "validaciones.json"), "utf8"));
   assert.equal(vals.validaciones.length, 0);
@@ -28,7 +29,7 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
 });
 
 test("no quedan referencias ajenas al proyecto fuera de la integración con LinePipes", () => {
-  const permitidas = [/placas metálicas remachadas como las de LinePipes/, /Integración opcional con LinePipes/, /estilo de placas industriales de LinePipes/, /con y sin LinePipes/, /pruebas con y sin LinePipes/];
+  const permitidas = [/Sin LinePipes instalado, el avance a la Edad del Bronce/, /tuberías de cobre de LinePipes/, /tuberías de líquidos de LinePipes tienen un tier refractario/, /tier refractario de LinePipes/, /LinePipes transporta metal fundido con tuberías de líquidos del tier refractario/, /Sin LinePipes, el metal fundido/, /tubería de líquidos de LinePipes del tier refractario/, /tuberías de LinePipes del tier refractario/i, /¿Cómo transporta LinePipes el metal fundido\?/, /placas metálicas remachadas como las de LinePipes/, /Integración opcional con LinePipes/, /estilo de placas industriales de LinePipes/, /con y sin LinePipes/, /pruebas con y sin LinePipes/];
   const archivos = [];
   const rec = d => { for (const n of fs.readdirSync(d)) { const f = path.join(d, n); if (n === ".git" || n === "public" || n === "node_modules" || n === "proyecto.test.mjs") continue; if (fs.statSync(f).isDirectory()) rec(f); else archivos.push(f); } };
   rec(MOTOR);
@@ -43,8 +44,8 @@ test("no quedan referencias ajenas al proyecto fuera de la integración con Line
 
 test("la hoja de ruta refleja las nueve decisiones de Angel", () => {
   const proyecto = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "proyecto.json"), "utf8"));
-  assert.equal(proyecto.decisiones.length, 9);
-  for (const d of proyecto.decisiones) assert.equal(d.estado, "Decidido por Angel", d.pregunta);
+  assert.ok(proyecto.decisiones.length >= 9);
+  for (const d of proyecto.decisiones.slice(0, 9)) assert.equal(d.estado, "Decidido por Angel", d.pregunta);
   const plan = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "ruta.json"), "utf8"));
   const texto = id => {
     for (const h of plan.hitos) {
@@ -60,4 +61,53 @@ test("la hoja de ruta refleja las nueve decisiones de Angel", () => {
   assert.match(texto("H4-F3"), /multiplicador global/);
   assert.match(texto("H6"), /viento/);
   for (let n = 7; n <= 15; n++) assert.match(texto("H" + n), /estilo visual de esta era/);
+});
+
+test("la hoja de ruta refleja el convertidor Bessemer y el transporte de metal fundido", () => {
+  const proyecto = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "proyecto.json"), "utf8"));
+  assert.equal(proyecto.decisiones.length, 13);
+  for (const d of proyecto.decisiones.slice(9)) assert.equal(d.estado, "Decidido por Angel (31-dic-2026)", d.pregunta);
+  const plan = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "ruta.json"), "utf8"));
+  const casos = [
+    ["H3", "H3-F11", [/gravedad solo aplica a líquidos/i, /más altos a los más bajos/, /No hay un motor general de gravedad/, /canales de colada/i, /ladrillo refractario/]],
+    ["H12", "H12-F2", [/multibloque fijo/, /boca superior/, /toberas/, /soplador movido a vapor/, /1,600 °C/, /frágil/, /válvula de sangrado lateral/, /redstone/, /escoria/, /ningún bloque real se mueve/]],
+    ["H16", "H16-F2", [/tier refractario/, /tuberías metálicas normales se funden/, /tapa la tubería/, /aislamiento/, /romper el tapón/]]
+  ];
+  for (const [h, f, reglas] of casos) {
+    const fase = plan.hitos.find(x => x.id === h).fases.find(x => x.id === f && !x.cancelada && !x.cancelado);
+    assert.ok(fase, f + " debe estar en " + h);
+    assert.equal(fase.origen, "Decidido por Angel (31-dic-2026)");
+    const texto = [fase.nombre, fase.logro, ...fase.criterios.filter(c => !c.cancelado).map(c => c.texto)].join(" ");
+    for (const re of reglas) assert.match(texto, re, f);
+  }
+});
+
+test("la Edad del Cobre va entre Piedra y Bronce y desbloquea las tuberías de cobre", () => {
+  const plan = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "ruta.json"), "utf8"));
+  const proyecto = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "proyecto.json"), "utf8"));
+  const orden = [...plan.hitos].filter(h => !h.cancelado).sort((a, b) => a.orden - b.orden).map(h => h.id);
+  assert.deepEqual(orden.slice(orden.indexOf("H7"), orden.indexOf("H7") + 3), ["H7", "H18", "H8"]);
+  assert.deepEqual([...orden].sort(), Array.from({ length: 18 }, (_, i) => "H" + (i + 1)).sort());
+  const h = id => plan.hitos.find(x => x.id === id);
+  const t = id => JSON.stringify(h(id));
+  assert.equal(h("H18").nombre, "Edad del Cobre (Calcolítico)");
+  assert.deepEqual(h("H18").depende_de, ["H7"]);
+  assert.deepEqual(h("H8").depende_de, ["H18"]);
+  for (const re of [/cobre nativo/, /malaquita/i, /1,085 °C/, /horno de arcilla/, /fuelle/, /moldes abiertos/, /más blando que el bronce/, /tuberías de cobre de LinePipes/, /Sahure/, /2500 a\. C\./, /estilo visual de esta era/]) assert.match(t("H18"), re);
+  for (const f of h("H18").fases) assert.equal(f.origen, "Decidido por Angel (31-dic-2026)");
+  assert.match(h("H8").objetivo, /aleación de cobre y estaño/);
+  for (const re of [/Las tuberías de cobre de LinePipes, tanto de ítems como de líquidos \(tier de cobre\), se desbloquean en la Edad del Cobre/, /Sahure/, /2500 a\. C\./]) assert.match(t("H16"), re);
+  const d = proyecto.decisiones.find(d => d.pregunta === "¿Hay una era entre la Edad de Piedra y la Edad del Bronce?");
+  assert.equal(d.estado, "Decidido por Angel (31-dic-2026)");
+
+  const salida = fs.mkdtempSync(path.join(os.tmpdir(), "hoja-erosionflow-cobre-"));
+  try {
+    const r = spawnSync(process.execPath, [path.join(MOTOR, "herramientas", "construir.mjs"), "--salida", salida], { cwd: MOTOR, encoding: "utf8" });
+    assert.equal(r.status, 0, r.stdout + r.stderr);
+    const html = fs.readFileSync(path.join(salida, "index.html"), "utf8");
+    assert.ok(html.indexOf('id="H7"') < html.indexOf('id="H18"') && html.indexOf('id="H18"') < html.indexOf('id="H8"'));
+    for (const id of orden) assert.ok(html.includes('<span class="hid">Hito ' + id.slice(1) + '</span> <span class="hnombre">' + h(id).nombre + '</span>'), id);
+  } finally {
+    fs.rmSync(salida, { recursive: true, force: true });
+  }
 });
