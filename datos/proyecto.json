@@ -25,7 +25,7 @@
   "pie": "Avance registrado por dev_mine (openbot-pm_vm); validación de mine (PM de los mods de Angel). Una fase solo cuenta como hecha cuando mine (PM de los mods de Angel) la verifica de principio a fin.",
   "repositorio": "https://github.com/angelaramiz/Mods",
   "titulo_decisiones": "Decisiones de Angel",
-  "leyenda_decisiones": "Las nueve primeras decisiones de diseño que Angel tomó el 31 de diciembre de 2026, entre las 8:25 y las 8:31 PM, y las tres decisiones sobre el convertidor Bessemer y el transporte de metal fundido que tomó ese mismo día a las 8:46 PM (hora de México). A las 8:49 PM del mismo día decidió agregar la Edad del Cobre (Calcolítico).",
+  "leyenda_decisiones": "Las nueve primeras decisiones de diseño que Angel tomó el 31 de diciembre de 2026, entre las 8:25 y las 8:31 PM, y las tres decisiones sobre el convertidor Bessemer y el transporte de metal fundido que tomó ese mismo día a las 8:46 PM (hora de México). A las 8:49 PM del mismo día decidió agregar la Edad del Cobre (Calcolítico). A las 8:54 PM del mismo día tomó la decisión sobre la minería.",
   "decisiones": [
     {
       "pregunta": "¿Mod aparte o dentro de ErosionFlow?",
@@ -103,6 +103,12 @@
       "pregunta": "¿Hay una era entre la Edad de Piedra y la Edad del Bronce?",
       "recomendacion": "Sí: la Edad del Cobre (Calcolítico), identificada como H18, va entre la Edad de Piedra (H7) y la Edad del Bronce (H8). Se funden cobre nativo y malaquita a unos 1,085 °C en el horno de arcilla con fuelle, el cobre se cuela en moldes abiertos y se fabrican herramientas de cobre, más blandas que las de bronce. En esta era se desbloquean las tuberías de cobre de LinePipes para ítems y líquidos, del tier de cobre (H16). Históricamente, hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C. La Edad del Bronce sigue siendo la era de la aleación de cobre con estaño.",
       "recomendado": "Edad del Cobre entre Piedra y Bronce",
+      "estado": "Decidido por Angel (31-dic-2026)"
+    },
+    {
+      "pregunta": "¿Cómo se mina?",
+      "recomendacion": "Minería con bloques normales de Minecraft: se descartan por completo los mini-bloques o voxels, tanto en mena como en roca, con cualquier herramienta.",
+      "recomendado": "Bloques normales de Minecraft",
       "estado": "Decidido por Angel (31-dic-2026)"
     }
   ]

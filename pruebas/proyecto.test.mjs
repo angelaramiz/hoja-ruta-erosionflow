@@ -21,7 +21,7 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   assert.ok(html.slice(i, html.indexOf('class="hitos"')).includes("<h2 id=\"t-decisiones\">Decisiones de Angel</h2>"));
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Provisional</g) || []).length, 0);
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel</g) || []).length, 9);
-  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel \(31-dic-2026\)</g) || []).length, 4);
+  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel \(31-dic-2026\)</g) || []).length, 5);
   assert.ok(html.includes("potencia mecánica y la energía"));
   const vals = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "validaciones.json"), "utf8"));
   assert.equal(vals.validaciones.length, 0);
@@ -65,8 +65,9 @@ test("la hoja de ruta refleja las nueve decisiones de Angel", () => {
 
 test("la hoja de ruta refleja el convertidor Bessemer y el transporte de metal fundido", () => {
   const proyecto = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "proyecto.json"), "utf8"));
-  assert.equal(proyecto.decisiones.length, 13);
+  assert.equal(proyecto.decisiones.length, 14);
   for (const d of proyecto.decisiones.slice(9)) assert.equal(d.estado, "Decidido por Angel (31-dic-2026)", d.pregunta);
+  assert.equal(proyecto.decisiones[13].recomendacion, "Minería con bloques normales de Minecraft: se descartan por completo los mini-bloques o voxels, tanto en mena como en roca, con cualquier herramienta.");
   const plan = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "ruta.json"), "utf8"));
   const casos = [
     ["H3", "H3-F11", [/gravedad solo aplica a líquidos/i, /más altos a los más bajos/, /No hay un motor general de gravedad/, /canales de colada/i, /ladrillo refractario/]],
