@@ -5264,6 +5264,60 @@
         "H16-F1-C6",
         "H16-F1"
       ]
+    },
+    {
+      "fecha": "2027-01-01T05:03:11-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó agregar los marcos por era el 1 ene 2027, 5:01 AM (reemplazan lo prometido en H1-F5 cancelada)",
+      "accion": "agregar",
+      "id": "H7-F7",
+      "resumen": "Se añadió la fase H7-F7: Marcos de madera",
+      "detalle": [],
+      "afecta": [
+        "H7-F7"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T05:03:11-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó agregar los marcos por era el 1 ene 2027, 5:01 AM (reemplazan lo prometido en H1-F5 cancelada)",
+      "accion": "agregar",
+      "id": "H18-F5",
+      "resumen": "Se añadió la fase H18-F5: Marcos de cobre",
+      "detalle": [],
+      "afecta": [
+        "H18-F5"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T05:03:11-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó agregar los marcos por era el 1 ene 2027, 5:01 AM (reemplazan lo prometido en H1-F5 cancelada)",
+      "accion": "agregar",
+      "id": "H9-F5",
+      "resumen": "Se añadió la fase H9-F5: Marcos de hierro",
+      "detalle": [],
+      "afecta": [
+        "H9-F5"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T05:03:11-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó agregar los marcos por era el 1 ene 2027, 5:01 AM (reemplazan lo prometido en H1-F5 cancelada)",
+      "accion": "editar",
+      "id": "H1-F5",
+      "resumen": "Se añadió a H1-F5 la nota sobre dónde quedaron los marcos y el ladrillo refractario",
+      "detalle": [
+        {
+          "campo": "nota",
+          "antes": null,
+          "despues": "El contenido de esta fase cancelada se movió: los marcos de madera están en H7-F7 (Edad de Piedra), los de cobre en H18-F5 (Edad del Cobre) y los de hierro en H9-F5 (Edad del Hierro); el ladrillo refractario está en H9-F2 (arcilla refractaria), H11-F2 (sílice) y H12-F3 (magnesita o dolomita). La fase sigue cancelada."
+        }
+      ],
+      "afecta": [
+        "H1-F5"
+      ]
     }
   ]
 }

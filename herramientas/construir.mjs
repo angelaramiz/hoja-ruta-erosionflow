@@ -383,7 +383,7 @@ function renderFase(f) {
   const deps = lista(f.depende_de);
   const reg = i.v.registro;
   const linea = lineaReporte(f);
-  const quePasa = i.hecha ? "" : i.rechazadaVigente && reg ? `${validador}: ${reg.motivo}` : (a.estado === "bloqueada" && a.bloqueo ? `Bloqueada: ${a.bloqueo}` : (a.nota || f.logro || ""));
+  const quePasa = i.hecha ? "" : i.rechazadaVigente && reg ? `${validador}: ${reg.motivo}` : (a.estado === "bloqueada" && a.bloqueo ? `Bloqueada: ${a.bloqueo}` : (a.nota || f.nota || f.logro || ""));
   let verificacion = "";
   if (i.hecha && reg) {
     const p = reg.prueba_e2e || {};
@@ -403,6 +403,7 @@ ${reg.motivo && reg.motivo !== p.resultado ? `<p class="nota">${e(reg.motivo)}</
 <summary><span class="fila-fase"><span class="fid">${e(f.id)}</span> <span class="fnombre">${e(f.nombre)}</span>${m ? ` <span class="marca">${e(m.tipo)}</span>` : ""}</span><span class="insignia e-${e(ev.clave)}">${e(ev.texto)}</span>${linea ? `<span class="linea-reporte">${e(linea)}</span>` : ""}${quePasa ? `<span class="que-pasa">${e(quePasa)}</span>` : ""}</summary>
 <div class="fase-cuerpo">
 <p class="logro">${e(f.logro)}</p>
+${f.nota ? `<p class="nota"><strong>Nota:</strong> ${e(f.nota)}</p>` : ""}
 <dl class="datos">
 <dt>Responsable</dt><dd>${e(f.responsable)}</dd>
 <dt>Depende de</dt><dd>${deps.length ? deps.map(d => `<a href="#${e(d)}">${e(d)}</a>`).join(", ") : "Nada"}</dd>

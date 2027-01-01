@@ -9,9 +9,9 @@
       "H4": 5,
       "H5": 8,
       "H6": 5,
-      "H7": 7,
+      "H7": 8,
       "H8": 9,
-      "H9": 5,
+      "H9": 6,
       "H10": 3,
       "H11": 4,
       "H12": 5,
@@ -20,7 +20,7 @@
       "H15": 2,
       "H16": 4,
       "H17": 2,
-      "H18": 5,
+      "H18": 6,
       "H19": 7
     },
     "criterios": {
@@ -106,7 +106,10 @@
       "H10-F2": 6,
       "H11-F3": 6,
       "H12-F4": 6,
-      "H13-F2": 6
+      "H13-F2": 6,
+      "H7-F7": 8,
+      "H18-F5": 8,
+      "H9-F5": 8
     }
   },
   "hitos": [
@@ -283,7 +286,8 @@
           "origen": "Propuesta de diseño de mine para Angel",
           "cancelada": true,
           "motivo_cancelacion": "Las piezas básicas pasan a las eras en que aparecen; el hito ahora es el motor de materiales",
-          "cancelada_en": "2026-12-31T20:14:55-06:00"
+          "cancelada_en": "2026-12-31T20:14:55-06:00",
+          "nota": "El contenido de esta fase cancelada se movió: los marcos de madera están en H7-F7 (Edad de Piedra), los de cobre en H18-F5 (Edad del Cobre) y los de hierro en H9-F5 (Edad del Hierro); el ladrillo refractario está en H9-F2 (arcilla refractaria), H11-F2 (sílice) y H12-F3 (magnesita o dolomita). La fase sigue cancelada."
         },
         {
           "id": "H1-F6",
@@ -1625,6 +1629,58 @@
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H7-F7",
+          "orden": 7,
+          "nombre": "Marcos de madera",
+          "logro": "El marco de madera es el primer armazón de las torres y multibloques, hecho a mano en la Edad de Piedra.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H7-F1",
+            "H1-F1",
+            "H2-F3",
+            "H2-F4",
+            "H3-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H7-F7-C1",
+              "orden": 1,
+              "texto": "Existe un bloque de marco de madera que funciona como armazón de torres y multibloques (H2-F1), hecho con bloques normales de Minecraft. Sus texturas de bloque y de objeto son pixel art de 32×32. Madera tallada con amarres de fibras vegetales o cuero, con el estilo de la Edad de Piedra."
+            },
+            {
+              "id": "H7-F7-C2",
+              "orden": 2,
+              "texto": "Su receta usa procesos de su era. Se fabrica solo a mano en la Edad de Piedra: se cortan y tallan troncos o tablones con un hacha o cuchillo de pedernal, y las piezas se unen con amarres de fibras vegetales o tiras de cuero usando el martillo de piedra (H7-F1). Propuesta de mine: 4 tablones y 4 fibras vegetales dan 1 marco. No requiere metal ni automatización (decisión 20). La receta se desbloquea en la Edad de Piedra (H7); antes no se puede fabricar. Hay pruebas de la receta y del desbloqueo."
+            },
+            {
+              "id": "H7-F7-C3",
+              "orden": 3,
+              "texto": "Límites propuestos por mine y ajustables en la configuración: la estructura puede medir hasta 6 bloques de altura y sostener hasta 32 bloques, contando todos los bloques de la torre o multibloque, y tolera hasta 150 °C en sus marcos."
+            },
+            {
+              "id": "H7-F7-C4",
+              "orden": 4,
+              "texto": "Se aplican los límites del tier: el controlador (H2-F3) valida la estructura en el límite exacto y la marca como inválida si supera cualquiera de ellos, indicando el bloque y el motivo en el controlador y en Jade. Propuesta de mine: en una estructura con marcos de distintos tiers se usan los límites del más bajo. La validación estructural se hace al cambiar la estructura y la temperatura se mide con el motor de H3, sin escanear el mundo en cada tick; los bloques sólidos no se mueven y los andamios existentes siguen funcionando (H2-F6). Hay pruebas en el límite y por encima de cada límite de altura, carga y temperatura."
+            },
+            {
+              "id": "H7-F7-C5",
+              "orden": 5,
+              "texto": "La temperatura del marco sigue el motor de temperatura (H3-F1, H3-F4) y se muestra en Jade junto con los límites del marco; el objeto también muestra esos datos (H3-F2). La tabla de H1 no incluye la madera como material, así que este valor se propone aparte. Al pasar de 150 °C la estructura deja de ser válida y, a partir de 300 °C, el marco de madera se quema; ambos umbrales son propuesta de mine. La fogata (H7-F2) llega a 600–900 °C, por lo que estos marcos deben quedar alejados del fuego o protegidos con aislamiento."
+            },
+            {
+              "id": "H7-F7-C6",
+              "orden": 6,
+              "texto": "El build queda limpio. IndependenceTest y todas las pruebas anteriores quedan en verde."
+            },
+            {
+              "id": "H7-F7-C7",
+              "orden": 7,
+              "texto": "Hay capturas reales en vivo de Minecraft que muestran el marco de madera y su textura, su fabricación, una estructura válida y el aviso del controlador cuando se supera un límite de altura, de carga o de temperatura."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
         }
       ]
     },
@@ -2050,6 +2106,56 @@
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H9-F5",
+          "orden": 5,
+          "nombre": "Marcos de hierro",
+          "logro": "El marco de hierro es el armazón de la Edad del Hierro y sostiene torres y multibloques más altos y con más carga que el de cobre.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H9-F1",
+            "H3-F8",
+            "H18-F5"
+          ],
+          "criterios": [
+            {
+              "id": "H9-F5-C1",
+              "orden": 1,
+              "texto": "Existe un bloque de marco de hierro que funciona como armazón de torres y multibloques (H2-F1), hecho con bloques normales de Minecraft. Sus texturas de bloque y de objeto son pixel art de 32×32. Hierro forjado unido con remaches de hierro, con el estilo de la Edad del Hierro."
+            },
+            {
+              "id": "H9-F5-C2",
+              "orden": 2,
+              "texto": "Su receta usa procesos de su era. Se parte del hierro esponja obtenido en el bajo horno (H9-F1): se consolida y se forja a mano en la fragua con fuelle, yunque y martillo, dentro de la ventana de temperatura de forja (H3-F8), para hacer barras que se unen con remaches de hierro forjado. De forma opcional, el martinete y el estampado de hierro movidos por rueda de agua (H9-F4) también fabrican las barras. Propuesta de mine: 4 lingotes de hierro dan 1 marco. No se usa mena directamente. La receta se desbloquea en la Edad del Hierro (H9); antes no se puede fabricar. Hay pruebas de la receta y del desbloqueo."
+            },
+            {
+              "id": "H9-F5-C3",
+              "orden": 3,
+              "texto": "Límites propuestos por mine y ajustables en la configuración: la estructura puede medir hasta 16 bloques de altura y sostener hasta 128 bloques, contando todos los bloques de la torre o multibloque, y tolera hasta 600 °C en sus marcos."
+            },
+            {
+              "id": "H9-F5-C4",
+              "orden": 4,
+              "texto": "Se aplican los límites del tier: el controlador (H2-F3) valida la estructura en el límite exacto y la marca como inválida si supera cualquiera de ellos, indicando el bloque y el motivo en el controlador y en Jade. Propuesta de mine: en una estructura con marcos de distintos tiers se usan los límites del más bajo. La validación estructural se hace al cambiar la estructura y la temperatura se mide con el motor de H3, sin escanear el mundo en cada tick; los bloques sólidos no se mueven y los andamios existentes siguen funcionando (H2-F6). Hay pruebas en el límite y por encima de cada límite de altura, carga y temperatura."
+            },
+            {
+              "id": "H9-F5-C5",
+              "orden": 5,
+              "texto": "La temperatura del marco sigue el motor de temperatura (H3-F1, H3-F4) y se muestra en Jade junto con los límites del marco; el objeto también muestra esos datos (H3-F2). Según la tabla de H1, el hierro funde a 1,538 °C, tiene dureza 4.0 y conduce el calor menos que el cobre (80.4). Si el marco llega a 1,538 °C, se funde según H3-F7; cerca de hornos más calientes necesita aislamiento refractario (H9-F2). Propuesta de mine: al detallar el Acero (H12), sus marcos de acero deberían sostener más altura y más carga que estos."
+            },
+            {
+              "id": "H9-F5-C6",
+              "orden": 6,
+              "texto": "El build queda limpio. IndependenceTest y todas las pruebas anteriores quedan en verde."
+            },
+            {
+              "id": "H9-F5-C7",
+              "orden": 7,
+              "texto": "Hay capturas reales en vivo de Minecraft que muestran el marco de hierro y su textura, su fabricación, una estructura válida y el aviso del controlador cuando se supera un límite de altura, de carga o de temperatura."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
         }
       ]
     },
@@ -2976,6 +3082,55 @@
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H18-F5",
+          "orden": 5,
+          "nombre": "Marcos de cobre",
+          "logro": "El marco de cobre es el armazón de la Edad del Cobre y sostiene torres y multibloques más altos y con más carga que el de madera.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H18-F2",
+            "H7-F7"
+          ],
+          "criterios": [
+            {
+              "id": "H18-F5-C1",
+              "orden": 1,
+              "texto": "Existe un bloque de marco de cobre que funciona como armazón de torres y multibloques (H2-F1), hecho con bloques normales de Minecraft. Sus texturas de bloque y de objeto son pixel art de 32×32. Cobre fundido y martillado a mano, con ensambles de cobre, acorde con la Edad del Cobre."
+            },
+            {
+              "id": "H18-F5-C2",
+              "orden": 2,
+              "texto": "Su receta usa procesos de su era. Se funde cobre ya elaborado, obtenido del cobre nativo o de la malaquita en el horno de arcilla con fuelle manual (H18-F1), se vierte en moldes abiertos para hacer barras (H18-F2) y las barras se ajustan a mano con herramientas de cobre y se unen con remaches de cobre. Propuesta de mine: 4 lingotes de cobre dan 1 marco. Toda la fabricación es manual (decisión 20); no se usa mena directamente. La receta se desbloquea en la Edad del Cobre (H18); antes no se puede fabricar. Hay pruebas de la receta y del desbloqueo."
+            },
+            {
+              "id": "H18-F5-C3",
+              "orden": 3,
+              "texto": "Límites propuestos por mine y ajustables en la configuración: la estructura puede medir hasta 10 bloques de altura y sostener hasta 64 bloques, contando todos los bloques de la torre o multibloque, y tolera hasta 300 °C en sus marcos."
+            },
+            {
+              "id": "H18-F5-C4",
+              "orden": 4,
+              "texto": "Se aplican los límites del tier: el controlador (H2-F3) valida la estructura en el límite exacto y la marca como inválida si supera cualquiera de ellos, indicando el bloque y el motivo en el controlador y en Jade. Propuesta de mine: en una estructura con marcos de distintos tiers se usan los límites del más bajo. La validación estructural se hace al cambiar la estructura y la temperatura se mide con el motor de H3, sin escanear el mundo en cada tick; los bloques sólidos no se mueven y los andamios existentes siguen funcionando (H2-F6). Hay pruebas en el límite y por encima de cada límite de altura, carga y temperatura."
+            },
+            {
+              "id": "H18-F5-C5",
+              "orden": 5,
+              "texto": "La temperatura del marco sigue el motor de temperatura (H3-F1, H3-F4) y se muestra en Jade junto con los límites del marco; el objeto también muestra esos datos (H3-F2). Según la tabla de H1, el cobre funde a 1,085 °C, tiene dureza 3.0 y conduce el calor muy rápido (401). Si el marco llega a 1,085 °C, se funde según H3-F7; cerca de hornos necesita aislamiento."
+            },
+            {
+              "id": "H18-F5-C6",
+              "orden": 6,
+              "texto": "El build queda limpio. IndependenceTest y todas las pruebas anteriores quedan en verde."
+            },
+            {
+              "id": "H18-F5-C7",
+              "orden": 7,
+              "texto": "Hay capturas reales en vivo de Minecraft que muestran el marco de cobre y su textura, su fabricación, una estructura válida y el aviso del controlador cuando se supera un límite de altura, de carga o de temperatura."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
         }
       ]
     },

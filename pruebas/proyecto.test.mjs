@@ -14,7 +14,7 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   const html = fs.readFileSync(path.join(salida, "index.html"), "utf8");
   assert.match(html, /<title>Hoja de ruta — Multibloques modulares \(ErosionFlow\)<\/title>/);
   for (const n of ["Motor de materiales y aleaciones", "Motor de estructuras modulares", "Motor de temperatura real", "Motor de potencia mecánica y transmisión", "Edad de Piedra", "Conceptos futuros: por definir con Angel"]) assert.ok(html.includes(n), n);
-  assert.match(html, /4 de 82 fases hechas/);
+  assert.match(html, /4 de 85 fases hechas/);
   assert.match(html, /data-estado="hecha"/);
   const i = html.indexOf('id="decisiones"');
   assert.ok(i > 0 && i < html.indexOf('class="hitos"'), "las decisiones van antes de los hitos");
@@ -95,7 +95,7 @@ test("la Edad del Cobre va entre Piedra y Bronce y desbloquea las tuberías de c
   assert.deepEqual(h("H18").depende_de, ["H7"]);
   assert.deepEqual(h("H8").depende_de, ["H18"]);
   for (const re of [/cobre nativo/, /malaquita/i, /1,085 °C/, /horno de arcilla/, /fuelle/, /moldes abiertos/, /más blando que el bronce/, /tuberías de cobre de LinePipes/, /Sahure/, /2500 a\. C\./, /estilo visual de esta era/]) assert.match(t("H18"), re);
-  for (const f of h("H18").fases) assert.equal(f.origen, "Decidido por Angel (31-dic-2026)");
+  for (const f of h("H18").fases) assert.equal(f.origen, f.id === "H18-F5" ? "Decidido por Angel (1-ene-2027)" : "Decidido por Angel (31-dic-2026)");
   assert.match(h("H8").objetivo, /aleación de cobre y estaño/);
   for (const re of [/se desbloquean las tuberías de cobre de LinePipes para ítems y líquidos \(tier de cobre\)|Las tuberías de cobre de LinePipes, tanto de ítems como de líquidos \(tier de cobre\), se desbloquean en la Edad del Cobre/, /Sahure/, /2500 a\. C\./]) assert.match(t("H16"), re);
   const d = proyecto.decisiones.find(d => d.pregunta === "¿Hay una era entre la Edad de Piedra y la Edad del Bronce?");
