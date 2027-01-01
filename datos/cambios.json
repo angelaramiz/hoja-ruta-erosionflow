@@ -4513,6 +4513,646 @@
       "afecta": [
         "H9-F2"
       ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:54-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H19",
+      "resumen": "Se añadió el hito H19: Motor de mantenimiento",
+      "detalle": [],
+      "afecta": [
+        "H19"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:54-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H19-F1",
+      "resumen": "Se añadió la fase H19-F1: Estado de condición",
+      "detalle": [],
+      "afecta": [
+        "H19-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:54-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H19-F2",
+      "resumen": "Se añadió la fase H19-F2: Modos de falla por tipo",
+      "detalle": [],
+      "afecta": [
+        "H19-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:54-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H19-F3",
+      "resumen": "Se añadió la fase H19-F3: Avisos antes de fallar",
+      "detalle": [],
+      "afecta": [
+        "H19-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:54-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H19-F4",
+      "resumen": "Se añadió la fase H19-F4: Acciones de mantenimiento y materiales",
+      "detalle": [],
+      "afecta": [
+        "H19-F4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:54-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H19-F5",
+      "resumen": "Se añadió la fase H19-F5: Progresión, dificultad y configuración",
+      "detalle": [],
+      "afecta": [
+        "H19-F5"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H19-F6",
+      "resumen": "Se añadió la fase H19-F6: Rendimiento",
+      "detalle": [],
+      "afecta": [
+        "H19-F6"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H5-F3-C4",
+      "resumen": "Se añadió el criterio H5-F3-C4 a H5-F3",
+      "detalle": [],
+      "afecta": [
+        "H5-F3-C4",
+        "H5-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H7-F1-C3",
+      "resumen": "Se añadió el criterio H7-F1-C3 a H7-F1",
+      "detalle": [],
+      "afecta": [
+        "H7-F1-C3",
+        "H7-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H7-F4-C5",
+      "resumen": "Se añadió el criterio H7-F4-C5 a H7-F4",
+      "detalle": [],
+      "afecta": [
+        "H7-F4-C5",
+        "H7-F4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H18-F1-C7",
+      "resumen": "Se añadió el criterio H18-F1-C7 a H18-F1",
+      "detalle": [],
+      "afecta": [
+        "H18-F1-C7",
+        "H18-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H18-F2-C4",
+      "resumen": "Se añadió el criterio H18-F2-C4 a H18-F2",
+      "detalle": [],
+      "afecta": [
+        "H18-F2-C4",
+        "H18-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H18-F3-C5",
+      "resumen": "Se añadió el criterio H18-F3-C5 a H18-F3",
+      "detalle": [],
+      "afecta": [
+        "H18-F3-C5",
+        "H18-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H8-F2-C4",
+      "resumen": "Se añadió el criterio H8-F2-C4 a H8-F2",
+      "detalle": [],
+      "afecta": [
+        "H8-F2-C4",
+        "H8-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H8-F6-C5",
+      "resumen": "Se añadió el criterio H8-F6-C5 a H8-F6",
+      "detalle": [],
+      "afecta": [
+        "H8-F6-C5",
+        "H8-F6"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H9-F1-C4",
+      "resumen": "Se añadió el criterio H9-F1-C4 a H9-F1",
+      "detalle": [],
+      "afecta": [
+        "H9-F1-C4",
+        "H9-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H10-F1-C4",
+      "resumen": "Se añadió el criterio H10-F1-C4 a H10-F1",
+      "detalle": [],
+      "afecta": [
+        "H10-F1-C4",
+        "H10-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H11-F1-C3",
+      "resumen": "Se añadió el criterio H11-F1-C3 a H11-F1",
+      "detalle": [],
+      "afecta": [
+        "H11-F1-C3",
+        "H11-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H12-F2-C11",
+      "resumen": "Se añadió el criterio H12-F2-C11 a H12-F2",
+      "detalle": [],
+      "afecta": [
+        "H12-F2-C11",
+        "H12-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H13-F1-C4",
+      "resumen": "Se añadió el criterio H13-F1-C4 a H13-F1",
+      "detalle": [],
+      "afecta": [
+        "H13-F1-C4",
+        "H13-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H16-F1-C3",
+      "resumen": "Se añadió el criterio H16-F1-C3 a H16-F1",
+      "detalle": [],
+      "afecta": [
+        "H16-F1-C3",
+        "H16-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H16-F2-C8",
+      "resumen": "Se añadió el criterio H16-F2-C8 a H16-F2",
+      "detalle": [],
+      "afecta": [
+        "H16-F2-C8",
+        "H16-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:55-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H1-F6",
+      "resumen": "Se añadió la fase H1-F6: Vetas finitas, roca anfitriona e indicadores de superficie",
+      "detalle": [],
+      "afecta": [
+        "H1-F6"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H7-F6",
+      "resumen": "Se añadió la fase H7-F6: Minería temprana: Era Cero y Edad de Piedra",
+      "detalle": [],
+      "afecta": [
+        "H7-F6"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H18-F4",
+      "resumen": "Se añadió la fase H18-F4: Minería de cobre",
+      "detalle": [],
+      "afecta": [
+        "H18-F4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H8-F7",
+      "resumen": "Se añadió la fase H8-F7: Minería de bronce",
+      "detalle": [],
+      "afecta": [
+        "H8-F7"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H8-F6-C6",
+      "resumen": "Se añadió el criterio H8-F6-C6 a H8-F6",
+      "detalle": [],
+      "afecta": [
+        "H8-F6-C6",
+        "H8-F6"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "agregar",
+      "id": "H9-F3",
+      "resumen": "Se añadió la fase H9-F3: Puntales de madera y derrumbes",
+      "detalle": [],
+      "afecta": [
+        "H9-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "editar",
+      "id": "H1",
+      "resumen": "Se modificó el hito H1",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Motor base, dentro de ErosionFlow: propiedades por material (fusión, capacidad calorífica, conducción, dureza), formas de material y aleaciones, como datos comunes para la temperatura, las recetas y las eras.",
+          "despues": "Motor base, dentro de ErosionFlow: propiedades por material (fusión, capacidad calorífica, conducción, dureza), formas de material y aleaciones, como datos comunes para la temperatura, las recetas y las eras. Incluye la generación de vetas finitas ligadas a su roca anfitriona, con grado pobre, normal o rico e indicadores de superficie (H1-F6)."
+        }
+      ],
+      "afecta": [
+        "H1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "editar",
+      "id": "H7",
+      "resumen": "Se modificó el hito H7",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Primera era: herramientas de piedra, fogata, arcilla y horno de pozo para cerámica, con energía de las manos.",
+          "despues": "Primera era, incluida la Era Cero: herramientas de piedra, fogata, arcilla y horno de pozo para cerámica, con energía de las manos; minería temprana con martillo de piedra, pico de asta, batea y fractura por fuego (H7-F6)."
+        }
+      ],
+      "afecta": [
+        "H7"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "editar",
+      "id": "H18",
+      "resumen": "Se modificó el hito H18",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Segunda era, entre la Edad de Piedra (H7) y la Edad del Bronce (H8): fundición de cobre nativo y malaquita a unos 1,085 °C en el horno de arcilla con fuelle, colada de cobre en moldes abiertos y herramientas de cobre, más blandas que las de bronce. En esta era se desbloquean las tuberías de cobre de LinePipes (H16).",
+          "despues": "Segunda era, entre la Edad de Piedra (H7) y la Edad del Bronce (H8): fundición de cobre nativo y malaquita a unos 1,085 °C en el horno de arcilla con fuelle, colada de cobre en moldes abiertos y herramientas de cobre, más blandas que las de bronce. En esta era se desbloquean las tuberías de cobre de LinePipes (H16). Incluye la minería de cobre guiada por las manchas de malaquita (H18-F4)."
+        }
+      ],
+      "afecta": [
+        "H18"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "editar",
+      "id": "H8",
+      "resumen": "Se modificó el hito H8",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Tercera era: aleación de cobre y estaño para obtener bronce, con crisol y moldes; se siguen usando el horno de arcilla, el carbón vegetal en pila o fosa y el fuelle manual de la Edad del Cobre, y se agregan manivelas, poleas, engranes y contrapesos.",
+          "despues": "Tercera era: aleación de cobre y estaño para obtener bronce, con crisol y moldes; se siguen usando el horno de arcilla, el carbón vegetal en pila o fosa y el fuelle manual de la Edad del Cobre, y se agregan manivelas, poleas, engranes y contrapesos. Incluye la minería de bronce: pico de bronce, canales de lavado y pico de prospección (H8-F7)."
+        }
+      ],
+      "afecta": [
+        "H8"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió el 31 dic 2026 por la noche que el mantenimiento real es el pilar central de ErosionFlow y se adoptó la minería temprana basada en ideas de otros mods",
+      "accion": "editar",
+      "id": "H9",
+      "resumen": "Se modificó el hito H9",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Esquema: bajo horno (bloomery), fragua y fuelle; hierro esponja y forja, unos 5 minutos por lupia.",
+          "despues": "Esquema: bajo horno (bloomery), fragua y fuelle; hierro esponja y forja, unos 5 minutos por lupia. Incluye puntales de madera y derrumbes que dejan escombro fijo (H9-F3)."
+        }
+      ],
+      "afecta": [
+        "H9"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "editar",
+      "id": "H16",
+      "resumen": "Se modificó el hito H16",
+      "detalle": [
+        {
+          "campo": "nombre",
+          "antes": "Integración opcional con LinePipes",
+          "despues": "Add-on aparte: integración LinePipes × ErosionFlow"
+        },
+        {
+          "campo": "objetivo",
+          "antes": "Esquema: tuberías de cobre de LinePipes para ítems y líquidos, desbloqueadas en la Edad del Cobre (H18); tuberías de líquidos del tier refractario para metal fundido, con riesgo de taponamiento por solidificación; y pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
+          "despues": "La integración con LinePipes es un add-on aparte, con su propio jar (nombre de trabajo «LinePipes × ErosionFlow»), que requiere LinePipes y ErosionFlow y solo hace algo cuando ambos están instalados. Ninguno de los dos mods base lo contiene: LinePipes sigue siendo solo tuberías, puertos y tuberías Ender, y el núcleo de ErosionFlow no incluye código de LinePipes. Es una excepción a la decisión 1 (decisión 19). Incluye el desbloqueo de las tuberías de cobre en la Edad del Cobre (H18), las tuberías de líquidos del tier refractario para metal fundido, con riesgo de taponamiento por solidificación, el desgaste y mantenimiento de tuberías, puertos, acoplamientos y tuberías Ender (H16-F3), y pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge."
+        }
+      ],
+      "afecta": [
+        "H16"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "editar",
+      "id": "H16-F1",
+      "resumen": "Se modificó la fase H16-F1 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "logro",
+          "antes": "pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
+          "despues": "El add-on aparte conecta los puertos de las estructuras con LinePipes mediante capabilities de Forge y solo actúa cuando ambos mods están instalados."
+        }
+      ],
+      "afecta": [
+        "H16-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "editar",
+      "id": "H16-F1-C2",
+      "resumen": "Se modificó el criterio H16-F1-C2 (si H16-F1 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Las tuberías de cobre de LinePipes, tanto de ítems como de líquidos (tier de cobre), se desbloquean en la Edad del Cobre (Calcolítico), identificada como H18, y no antes. Nota histórica: hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C.",
+          "despues": "En esta era se desbloquean las tuberías de cobre de LinePipes para ítems y líquidos (tier de cobre); antes de esta era no están disponibles. Este desbloqueo lo aplica el add-on aparte «LinePipes × ErosionFlow», no el mod base de LinePipes ni el núcleo de ErosionFlow. Nota histórica: hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C."
+        }
+      ],
+      "afecta": [
+        "H16-F1-C2",
+        "H16-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "editar",
+      "id": "H16-F1-C3",
+      "resumen": "Se modificó el criterio H16-F1-C3 (si H16-F1 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Al detallar este hito, las tuberías de LinePipes tienen mantenimiento por corrosión u oxidación y por taponamiento, con avisos antes de fallar (H19).",
+          "despues": "Al detallar este hito, el add-on aparte da a las tuberías de LinePipes mantenimiento por corrosión u oxidación y por taponamiento, con avisos antes de fallar, según H16-F3 y el motor de mantenimiento (H19)."
+        }
+      ],
+      "afecta": [
+        "H16-F1-C3",
+        "H16-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "agregar",
+      "id": "H16-F1-C4",
+      "resumen": "Se añadió el criterio H16-F1-C4 a H16-F1",
+      "detalle": [],
+      "afecta": [
+        "H16-F1-C4",
+        "H16-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:56-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "agregar",
+      "id": "H16-F1-C5",
+      "resumen": "Se añadió el criterio H16-F1-C5 a H16-F1",
+      "detalle": [],
+      "afecta": [
+        "H16-F1-C5",
+        "H16-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:57-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "editar",
+      "id": "H16-F2",
+      "resumen": "Se modificó la fase H16-F2 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "logro",
+          "antes": "LinePipes transporta metal fundido con tuberías de líquidos del tier refractario, que se pueden tapar si el metal se solidifica.",
+          "despues": "El add-on aparte transporta metal fundido con tuberías de líquidos de LinePipes del tier refractario, que se pueden tapar si el metal se solidifica."
+        }
+      ],
+      "afecta": [
+        "H16-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:57-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "agregar",
+      "id": "H16-F2-C9",
+      "resumen": "Se añadió el criterio H16-F2-C9 a H16-F2",
+      "detalle": [],
+      "afecta": [
+        "H16-F2-C9",
+        "H16-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:57-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "agregar",
+      "id": "H16-F3",
+      "resumen": "Se añadió la fase H16-F3: Desgaste y mantenimiento de LinePipes en el add-on",
+      "detalle": [],
+      "afecta": [
+        "H16-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:57-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "cancelar",
+      "id": "H18-F3-C5",
+      "resumen": "Se canceló el criterio H18-F3-C5",
+      "detalle": [],
+      "afecta": [
+        "H18-F3-C5"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:57-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "editar",
+      "id": "H19-F2-C4",
+      "resumen": "Se modificó el criterio H19-F2-C4 (si H19-F2 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Corrosión u oxidación y taponamiento en las tuberías de LinePipes y en los canales de colada donde el metal se solidifica (H16-F2).",
+          "despues": "Corrosión u oxidación y taponamiento en los canales de colada de ErosionFlow donde el metal se solidifica (H3-F11). El desgaste de las tuberías de LinePipes no va en el núcleo de ErosionFlow: vive solo en el add-on aparte «LinePipes × ErosionFlow» (H16-F3)."
+        }
+      ],
+      "afecta": [
+        "H19-F2-C4",
+        "H19-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:27:57-06:00",
+      "quien": "Angel",
+      "motivo": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte",
+      "accion": "editar",
+      "id": "H16-F2-C8",
+      "resumen": "Se modificó el criterio H16-F2-C8 (si H16-F2 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Además del taponamiento por solidificación, las tuberías del tier refractario pierden revestimiento con los ciclos de calor y se reviste de nuevo; Jade muestra su condición (H19).",
+          "despues": "Además del taponamiento por solidificación, las tuberías del tier refractario del add-on pierden revestimiento con los ciclos de calor y se revisten de nuevo; Jade muestra su condición (H19, H16-F3)."
+        }
+      ],
+      "afecta": [
+        "H16-F2-C8",
+        "H16-F2"
+      ]
     }
   ]
 }

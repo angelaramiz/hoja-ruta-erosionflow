@@ -37,9 +37,9 @@ La guía completa está en `COMO-USAR.md`.
 
 ## Plan
 
-- Hitos 1 a 6 detallados: motores base de materiales y aleaciones, estructuras modulares, temperatura real (con gravedad solo para líquidos y canales de colada), procesos y recetas, potencia mecánica y transmisión, y contaminación.
+- Hitos 1 a 6 y 19 detallados: motores base de materiales y aleaciones, estructuras modulares, temperatura real (con gravedad solo para líquidos y canales de colada), procesos y recetas, potencia mecánica y transmisión, contaminación, y mantenimiento (H19, que se muestra después de H6).
 - Hitos 7, 18 y 8 detallados, en ese orden: Edad de Piedra (H7), Edad del Cobre o Calcolítico (H18) y Edad del Bronce (H8). El orden visible depende del campo orden; los ids no se renumeran.
-- Hitos 9 a 17 en esquema: eras restantes hasta la era moderna, integración opcional mediante capabilities y conceptos futuros. Ya están definidas las fases del convertidor Bessemer fijo (H12-F2) y de las tuberías de LinePipes del tier refractario (H16-F2). También están definidos los tres niveles de ladrillo refractario (H9-F2, H11-F2 y H12-F3).
+- Hitos 9 a 17 en esquema: eras restantes hasta la era moderna, integración opcional mediante capabilities y conceptos futuros. Ya están definidas las fases del convertidor Bessemer fijo (H12-F2) y de las tuberías de LinePipes del tier refractario (H16-F2). También están definidos los tres niveles de ladrillo refractario (H9-F2, H11-F2 y H12-F3). H19 es el motor base de mantenimiento (decisión 17). La minería temprana está definida en H1-F6, H7-F6, H18-F4, H8-F7 y H9-F3 (decisión 18). H16 es el add-on aparte «LinePipes × ErosionFlow», que incluye el desgaste y mantenimiento de LinePipes en H16-F3 (decisión 19).
 
 ## Parches menores
 

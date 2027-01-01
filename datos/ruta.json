@@ -1,26 +1,27 @@
 {
   "version": 1,
   "siguientes": {
-    "hito": 19,
+    "hito": 20,
     "fases": {
-      "H1": 6,
+      "H1": 7,
       "H2": 7,
       "H3": 12,
       "H4": 5,
       "H5": 8,
       "H6": 5,
-      "H7": 6,
-      "H8": 7,
-      "H9": 3,
+      "H7": 7,
+      "H8": 8,
+      "H9": 4,
       "H10": 2,
       "H11": 3,
       "H12": 4,
       "H13": 2,
       "H14": 2,
       "H15": 2,
-      "H16": 3,
+      "H16": 4,
       "H17": 2,
-      "H18": 4
+      "H18": 5,
+      "H19": 7
     },
     "criterios": {
       "H1-F1": 5,
@@ -46,16 +47,16 @@
       "H4-F1": 3,
       "H5-F1": 3,
       "H6-F1": 3,
-      "H7-F1": 3,
+      "H7-F1": 4,
       "H8-F1": 4,
-      "H9-F1": 4,
-      "H10-F1": 4,
+      "H9-F1": 5,
+      "H10-F1": 5,
       "H3-F10": 6,
       "H4-F2": 4,
       "H4-F3": 6,
       "H4-F4": 3,
       "H5-F2": 5,
-      "H5-F3": 4,
+      "H5-F3": 5,
       "H5-F4": 6,
       "H5-F5": 6,
       "H5-F6": 6,
@@ -64,30 +65,42 @@
       "H6-F4": 5,
       "H7-F2": 6,
       "H7-F3": 4,
-      "H7-F4": 5,
+      "H7-F4": 6,
       "H7-F5": 3,
-      "H8-F2": 4,
+      "H8-F2": 5,
       "H8-F3": 3,
       "H8-F4": 3,
       "H8-F5": 4,
-      "H11-F1": 3,
+      "H11-F1": 4,
       "H12-F1": 5,
-      "H13-F1": 4,
+      "H13-F1": 5,
       "H14-F1": 4,
       "H15-F1": 4,
-      "H16-F1": 3,
+      "H16-F1": 6,
       "H17-F1": 2,
       "H5-F7": 5,
-      "H8-F6": 5,
+      "H8-F6": 7,
       "H3-F11": 5,
-      "H12-F2": 11,
-      "H16-F2": 8,
-      "H18-F1": 7,
-      "H18-F2": 4,
-      "H18-F3": 5,
+      "H12-F2": 12,
+      "H16-F2": 10,
+      "H18-F1": 8,
+      "H18-F2": 5,
+      "H18-F3": 6,
       "H9-F2": 7,
       "H11-F2": 8,
-      "H12-F3": 6
+      "H12-F3": 6,
+      "H19-F1": 6,
+      "H19-F2": 9,
+      "H19-F3": 7,
+      "H19-F4": 9,
+      "H19-F5": 5,
+      "H19-F6": 5,
+      "H1-F6": 9,
+      "H7-F6": 9,
+      "H18-F4": 5,
+      "H8-F7": 5,
+      "H9-F3": 9,
+      "H16-F3": 10
     }
   },
   "hitos": [
@@ -95,7 +108,7 @@
       "id": "H1",
       "orden": 1,
       "nombre": "Motor de materiales y aleaciones",
-      "objetivo": "Motor base, dentro de ErosionFlow: propiedades por material (fusión, capacidad calorífica, conducción, dureza), formas de material y aleaciones, como datos comunes para la temperatura, las recetas y las eras.",
+      "objetivo": "Motor base, dentro de ErosionFlow: propiedades por material (fusión, capacidad calorífica, conducción, dureza), formas de material y aleaciones, como datos comunes para la temperatura, las recetas y las eras. Incluye la generación de vetas finitas ligadas a su roca anfitriona, con grado pobre, normal o rico e indicadores de superficie (H1-F6).",
       "depende_de": [],
       "cancelado": false,
       "fases": [
@@ -265,6 +278,59 @@
           "cancelada": true,
           "motivo_cancelacion": "Las piezas básicas pasan a las eras en que aparecen; el hito ahora es el motor de materiales",
           "cancelada_en": "2026-12-31T20:14:55-06:00"
+        },
+        {
+          "id": "H1-F6",
+          "orden": 6,
+          "nombre": "Vetas finitas, roca anfitriona e indicadores de superficie",
+          "logro": "Las menas aparecen en vetas finitas ligadas a su roca, con grado e indicadores en la superficie.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H1-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H1-F6-C1",
+              "orden": 1,
+              "texto": "Las vetas son finitas y se generan una sola vez al crear el mundo; al extraerlas no se regeneran."
+            },
+            {
+              "id": "H1-F6-C2",
+              "orden": 2,
+              "texto": "Cada mena está ligada a su roca anfitriona: la malaquita en caliza, el cobre nativo en basalto y la casiterita en granito; las demás menas siguen la misma regla con su roca."
+            },
+            {
+              "id": "H1-F6-C3",
+              "orden": 3,
+              "texto": "El grado pobre, normal o rico se guarda como estado del bloque de mena y cambia cuánto metal da; no hay voxels ni mini-bloques (decisión 14)."
+            },
+            {
+              "id": "H1-F6-C4",
+              "orden": 4,
+              "texto": "Hay indicadores de superficie, agrupados y de colores claros, que señalan vetas cercanas: fragmentos de mena y manchas minerales."
+            },
+            {
+              "id": "H1-F6-C5",
+              "orden": 5,
+              "texto": "Siempre hay cobre cerca del punto de aparición del mundo."
+            },
+            {
+              "id": "H1-F6-C6",
+              "orden": 6,
+              "texto": "Todo usa bloques normales de Minecraft."
+            },
+            {
+              "id": "H1-F6-C7",
+              "orden": 7,
+              "texto": "Las ideas vienen de TerraFirmaCraft; el código y el arte son propios, porque TerraFirmaCraft usa la licencia EUPL."
+            },
+            {
+              "id": "H1-F6-C8",
+              "orden": 8,
+              "texto": "Hay pruebas de la generación única, de la roca anfitriona de cada mena, del grado y del cobre garantizado cerca del punto de aparición, y capturas de los indicadores de superficie."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
@@ -1054,6 +1120,11 @@
               "id": "H5-F3-C3",
               "orden": 3,
               "texto": "Hay prueba de sobrecarga."
+            },
+            {
+              "id": "H5-F3-C4",
+              "orden": 4,
+              "texto": "El desgaste mecánico y la falta de lubricación de ejes, engranes, manivelas, ruedas de agua y molinos de viento bajan la condición según las horas trabajadas, la carga y el sobre-torque, y aumentan la fricción (H19); la pieza más débil falla primero."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1338,9 +1409,9 @@
     },
     {
       "id": "H7",
-      "orden": 7,
+      "orden": 8,
       "nombre": "Edad de Piedra",
-      "objetivo": "Primera era: herramientas de piedra, fogata, arcilla y horno de pozo para cerámica, con energía de las manos.",
+      "objetivo": "Primera era, incluida la Era Cero: herramientas de piedra, fogata, arcilla y horno de pozo para cerámica, con energía de las manos; minería temprana con martillo de piedra, pico de asta, batea y fractura por fuego (H7-F6).",
       "depende_de": [
         "H6"
       ],
@@ -1363,6 +1434,11 @@
               "id": "H7-F1-C2",
               "orden": 2,
               "texto": "Hay capturas de las herramientas."
+            },
+            {
+              "id": "H7-F1-C3",
+              "orden": 3,
+              "texto": "Las herramientas de piedra se desafilan con el uso y se pueden volver a afilar; desafiladas trabajan más lento (H19)."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1456,6 +1532,11 @@
               "id": "H7-F4-C4",
               "orden": 4,
               "texto": "La cocción en el horno de pozo dura 2–3 minutos con el multiplicador global de tiempo en su valor predeterminado."
+            },
+            {
+              "id": "H7-F4-C5",
+              "orden": 5,
+              "texto": "El horno de pozo y la fogata pierden parte de su revestimiento de arcilla o de sus piedras con los ciclos de calor y se reparan con arcilla (H19)."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1480,14 +1561,67 @@
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
+        },
+        {
+          "id": "H7-F6",
+          "orden": 6,
+          "nombre": "Minería temprana: Era Cero y Edad de Piedra",
+          "logro": "La minería empieza con herramientas simples, batea y fuego para fracturar la roca.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H7-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H7-F6-C1",
+              "orden": 1,
+              "texto": "Incluye la Era Cero: en la superficie hay piedras sueltas, pedernal, arcilla y algunos fragmentos de cobre nativo que se recogen a mano."
+            },
+            {
+              "id": "H7-F6-C2",
+              "orden": 2,
+              "texto": "Hay un martillo de piedra y un pico de asta, hecho con astas mudadas, sin energía animal, que sirven para roca blanda o fracturada."
+            },
+            {
+              "id": "H7-F6-C3",
+              "orden": 3,
+              "texto": "Hay una batea de madera que solo funciona en depósitos de grava de río marcados y da cobre, oro o estaño; esos depósitos se agotan."
+            },
+            {
+              "id": "H7-F6-C4",
+              "orden": 4,
+              "texto": "Fractura por fuego (fire-setting): se prende un fuego controlado junto a un afloramiento, la roca se calienta hasta la temperatura propia de esa roca según el motor de temperatura (H3) y luego se enfría con agua; el bloque pasa al estado fracturado y se rompe con herramientas simples."
+            },
+            {
+              "id": "H7-F6-C5",
+              "orden": 5,
+              "texto": "La fractura por fuego solo funciona en roca común y en mena de cobre o estaño expuesta; no funciona en menas más duras, así que no reemplaza los picos posteriores."
+            },
+            {
+              "id": "H7-F6-C6",
+              "orden": 6,
+              "texto": "La fractura por fuego emite vapor y humo que registra el motor de contaminación (H6)."
+            },
+            {
+              "id": "H7-F6-C7",
+              "orden": 7,
+              "texto": "Todo usa bloques normales de Minecraft, sin voxels ni mini-bloques."
+            },
+            {
+              "id": "H7-F6-C8",
+              "orden": 8,
+              "texto": "Hay pruebas de la batea y del agotamiento de la grava, de la fractura por fuego y de sus límites, y capturas de cada herramienta y del bloque fracturado."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
     {
       "id": "H8",
-      "orden": 9,
+      "orden": 10,
       "nombre": "Edad del Bronce",
-      "objetivo": "Tercera era: aleación de cobre y estaño para obtener bronce, con crisol y moldes; se siguen usando el horno de arcilla, el carbón vegetal en pila o fosa y el fuelle manual de la Edad del Cobre, y se agregan manivelas, poleas, engranes y contrapesos.",
+      "objetivo": "Tercera era: aleación de cobre y estaño para obtener bronce, con crisol y moldes; se siguen usando el horno de arcilla, el carbón vegetal en pila o fosa y el fuelle manual de la Edad del Cobre, y se agregan manivelas, poleas, engranes y contrapesos. Incluye la minería de bronce: pico de bronce, canales de lavado y pico de prospección (H8-F7).",
       "depende_de": [
         "H18"
       ],
@@ -1541,6 +1675,11 @@
               "id": "H8-F2-C3",
               "orden": 3,
               "texto": "El estilo visual de esta era usa arcilla, piedra, madera y cuero; se verifica con capturas en el juego."
+            },
+            {
+              "id": "H8-F2-C4",
+              "orden": 4,
+              "texto": "El horno de arcilla sigue teniendo vida de campaña en la Edad del Bronce y se reviste de nuevo con arcilla (H19)."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -1640,17 +1779,60 @@
               "id": "H8-F6-C4",
               "orden": 4,
               "texto": "Hay prueba de los límites de torque y capturas de ambos mecanismos en uso."
+            },
+            {
+              "id": "H8-F6-C5",
+              "orden": 5,
+              "texto": "La manivela, las poleas, los engranes y el contrapeso se desgastan con las horas de uso y necesitan lubricación con grasa animal o aceite; sin lubricación rechinan y pierden rendimiento (H19)."
+            },
+            {
+              "id": "H8-F6-C6",
+              "orden": 6,
+              "texto": "La manivela con polea y contrapeso sirve como malacate para izar cestas en los primeros pozos de mina."
             }
           ],
           "origen": "Decisiones de Angel del 31 dic 2026"
+        },
+        {
+          "id": "H8-F7",
+          "orden": 7,
+          "nombre": "Minería de bronce",
+          "logro": "El bronce permite romper roca dura, lavar estaño y prospectar.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H8-F5"
+          ],
+          "criterios": [
+            {
+              "id": "H8-F7-C1",
+              "orden": 1,
+              "texto": "El pico de bronce rompe roca dura que el pico de cobre no puede romper."
+            },
+            {
+              "id": "H8-F7-C2",
+              "orden": 2,
+              "texto": "Los canales de lavado sobre agua corriente procesan depósitos de casiterita y dan estaño."
+            },
+            {
+              "id": "H8-F7-C3",
+              "orden": 3,
+              "texto": "El pico de prospección de bronce da lecturas aproximadas de la mena cercana y solo cuando se usa; la idea viene de Vintage Story, y el código y el arte son propios."
+            },
+            {
+              "id": "H8-F7-C4",
+              "orden": 4,
+              "texto": "Hay pruebas del pico de bronce, de los canales de lavado y del pico de prospección, y capturas de cada uno en uso."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
     {
       "id": "H9",
-      "orden": 10,
+      "orden": 11,
       "nombre": "Edad del Hierro",
-      "objetivo": "Esquema: bajo horno (bloomery), fragua y fuelle; hierro esponja y forja, unos 5 minutos por lupia.",
+      "objetivo": "Esquema: bajo horno (bloomery), fragua y fuelle; hierro esponja y forja, unos 5 minutos por lupia. Incluye puntales de madera y derrumbes que dejan escombro fijo (H9-F3).",
       "depende_de": [
         "H8"
       ],
@@ -1678,6 +1860,11 @@
               "id": "H9-F1-C3",
               "orden": 3,
               "texto": "El estilo visual de esta era usa madera con herrajes de hierro y ladrillo; se verifica con capturas en el juego."
+            },
+            {
+              "id": "H9-F1-C4",
+              "orden": 4,
+              "texto": "Al detallar este hito, el bajo horno tiene vida de campaña de su revestimiento, que se reviste de nuevo con ladrillo de arcilla refractaria de nivel 1 (H9-F2), y la fragua y el fuelle se desgastan con el uso (H19)."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1724,12 +1911,65 @@
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H9-F3",
+          "orden": 3,
+          "nombre": "Puntales de madera y derrumbes",
+          "logro": "Las minas profundas necesitan puntales; sin ellos el techo se derrumba y deja escombro fijo.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H9-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H9-F3-C1",
+              "orden": 1,
+              "texto": "En la Edad del Hierro se llega a vetas duras más profundas."
+            },
+            {
+              "id": "H9-F3-C2",
+              "orden": 2,
+              "texto": "Los postes y vigas de madera protegen un área fija a su alrededor."
+            },
+            {
+              "id": "H9-F3-C3",
+              "orden": 3,
+              "texto": "Minar sin soporte da primero un aviso de polvo y sonido; después, unos pocos bloques del techo se convierten en bloques de escombro fijos, sin entidades que caen, porque la gravedad solo mueve líquidos (decisión 11)."
+            },
+            {
+              "id": "H9-F3-C4",
+              "orden": 4,
+              "texto": "El escombro fijo se puede retirar para seguir avanzando."
+            },
+            {
+              "id": "H9-F3-C5",
+              "orden": 5,
+              "texto": "Un fuego bajo tierra, incluida la fractura por fuego, necesita ventilación."
+            },
+            {
+              "id": "H9-F3-C6",
+              "orden": 6,
+              "texto": "Los soportes se revisan solo cuando se rompe un bloque, dentro de un área limitada, sin escaneos globales."
+            },
+            {
+              "id": "H9-F3-C7",
+              "orden": 7,
+              "texto": "Todo usa bloques normales de Minecraft."
+            },
+            {
+              "id": "H9-F3-C8",
+              "orden": 8,
+              "texto": "Hay pruebas del área protegida, del aviso y del escombro fijo, y capturas de una mina con puntales y de un derrumbe."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
     {
       "id": "H10",
-      "orden": 11,
+      "orden": 12,
       "nombre": "Preindustrial",
       "objetivo": "Esquema: rueda de agua y molino de viento, con torque bajo, variable y limitado para molinos, fuelles y martinetes; ejes, poleas, engranes y contrapesos. Sin energía animal.",
       "depende_de": [
@@ -1759,6 +1999,11 @@
               "id": "H10-F1-C3",
               "orden": 3,
               "texto": "Al detallar este hito, la era preindustrial sigue usando el ladrillo de arcilla refractaria de nivel 1 (H9-F2), incluido el alto horno de ladrillo."
+            },
+            {
+              "id": "H10-F1-C4",
+              "orden": 4,
+              "texto": "Al detallar este hito, las ruedas de agua y los molinos de viento se desgastan, necesitan lubricación y falla primero su pieza más débil; el alto horno de ladrillo tiene vida de campaña de su revestimiento de nivel 1 (H9-F2, H19)."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1767,7 +2012,7 @@
     },
     {
       "id": "H11",
-      "orden": 12,
+      "orden": 13,
       "nombre": "Primera Revolución Industrial",
       "objetivo": "Esquema: coque, calderas y máquina de vapor como primera fuente de alta potencia, pudelado y laminado.",
       "depende_de": [
@@ -1792,6 +2037,11 @@
               "id": "H11-F1-C2",
               "orden": 2,
               "texto": "El estilo visual de esta era usa placas metálicas remachadas como las de LinePipes; se verifica con capturas en el juego."
+            },
+            {
+              "id": "H11-F1-C3",
+              "orden": 3,
+              "texto": "Al detallar este hito, las calderas acumulan incrustaciones y trabajan con presión, se desincrustan, y los manómetros y lubricadores alargan los intervalos sin eliminar el mantenimiento (H19)."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1848,7 +2098,7 @@
     },
     {
       "id": "H12",
-      "orden": 13,
+      "orden": 14,
       "nombre": "Acero",
       "objetivo": "Esquema: alto horno con coque (unos 10 minutos de calentamiento inicial y después continuo), Bessemer y BOF, colada y temple.",
       "depende_de": [
@@ -1948,6 +2198,11 @@
               "id": "H12-F2-C10",
               "orden": 10,
               "texto": "El convertidor Bessemer no se puede construir sin ladrillo de sílice; sin ese revestimiento el controlador no valida la estructura. Hay prueba del bloqueo."
+            },
+            {
+              "id": "H12-F2-C11",
+              "orden": 11,
+              "texto": "El revestimiento de ladrillo de sílice del convertidor Bessemer tiene vida de campaña: se erosiona con cada colada, avisa antes de fallar y se reviste de nuevo con ladrillo de sílice de nivel 2 (H11-F2, H19)."
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
@@ -1994,7 +2249,7 @@
     },
     {
       "id": "H13",
-      "orden": 14,
+      "orden": 15,
       "nombre": "Electrificación",
       "objetivo": "Esquema: dinamos movidos por máquinas de vapor o turbinas, horno de arco eléctrico y electrólisis del aluminio.",
       "depende_de": [
@@ -2024,6 +2279,11 @@
               "id": "H13-F1-C3",
               "orden": 3,
               "texto": "El estilo visual de esta era usa placas metálicas remachadas como las de LinePipes, algo más limpias; se verifica con capturas en el juego."
+            },
+            {
+              "id": "H13-F1-C4",
+              "orden": 4,
+              "texto": "Al detallar este hito, el aislamiento eléctrico de dinamos, cables y motores se deteriora con el uso, avisa antes de fallar y se revisa y reemplaza (H19)."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -2032,7 +2292,7 @@
     },
     {
       "id": "H14",
-      "orden": 15,
+      "orden": 16,
       "nombre": "Petroquímica",
       "objetivo": "Esquema: destilación, craqueo, plásticos y química.",
       "depende_de": [
@@ -2070,7 +2330,7 @@
     },
     {
       "id": "H15",
-      "orden": 16,
+      "orden": 17,
       "nombre": "Moderna",
       "objetivo": "Esquema: automatización, CNC, electrónica y control de emisiones.",
       "depende_de": [
@@ -2108,9 +2368,9 @@
     },
     {
       "id": "H16",
-      "orden": 17,
-      "nombre": "Integración opcional con LinePipes",
-      "objetivo": "Esquema: tuberías de cobre de LinePipes para ítems y líquidos, desbloqueadas en la Edad del Cobre (H18); tuberías de líquidos del tier refractario para metal fundido, con riesgo de taponamiento por solidificación; y pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
+      "orden": 18,
+      "nombre": "Add-on aparte: integración LinePipes × ErosionFlow",
+      "objetivo": "La integración con LinePipes es un add-on aparte, con su propio jar (nombre de trabajo «LinePipes × ErosionFlow»), que requiere LinePipes y ErosionFlow y solo hace algo cuando ambos están instalados. Ninguno de los dos mods base lo contiene: LinePipes sigue siendo solo tuberías, puertos y tuberías Ender, y el núcleo de ErosionFlow no incluye código de LinePipes. Es una excepción a la decisión 1 (decisión 19). Incluye el desbloqueo de las tuberías de cobre en la Edad del Cobre (H18), las tuberías de líquidos del tier refractario para metal fundido, con riesgo de taponamiento por solidificación, el desgaste y mantenimiento de tuberías, puertos, acoplamientos y tuberías Ender (H16-F3), y pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
       "depende_de": [
         "H2"
       ],
@@ -2120,7 +2380,7 @@
           "id": "H16-F1",
           "orden": 1,
           "nombre": "Esquema: fases por detallar",
-          "logro": "pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
+          "logro": "El add-on aparte conecta los puertos de las estructuras con LinePipes mediante capabilities de Forge y solo actúa cuando ambos mods están instalados.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -2132,7 +2392,22 @@
             {
               "id": "H16-F1-C2",
               "orden": 2,
-              "texto": "Las tuberías de cobre de LinePipes, tanto de ítems como de líquidos (tier de cobre), se desbloquean en la Edad del Cobre (Calcolítico), identificada como H18, y no antes. Nota histórica: hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C."
+              "texto": "En esta era se desbloquean las tuberías de cobre de LinePipes para ítems y líquidos (tier de cobre); antes de esta era no están disponibles. Este desbloqueo lo aplica el add-on aparte «LinePipes × ErosionFlow», no el mod base de LinePipes ni el núcleo de ErosionFlow. Nota histórica: hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C."
+            },
+            {
+              "id": "H16-F1-C3",
+              "orden": 3,
+              "texto": "Al detallar este hito, el add-on aparte da a las tuberías de LinePipes mantenimiento por corrosión u oxidación y por taponamiento, con avisos antes de fallar, según H16-F3 y el motor de mantenimiento (H19)."
+            },
+            {
+              "id": "H16-F1-C4",
+              "orden": 4,
+              "texto": "El add-on se distribuye como un jar propio, requiere LinePipes y ErosionFlow y solo hace algo cuando ambos están instalados; con uno solo de los dos no agrega bloques, recetas ni comportamiento."
+            },
+            {
+              "id": "H16-F1-C5",
+              "orden": 5,
+              "texto": "Ni el mod base de LinePipes ni el núcleo de ErosionFlow contienen código del add-on: LinePipes sigue siendo solo tuberías, puertos y tuberías Ender, y ErosionFlow funciona igual sin el add-on. Hay prueba de que ninguno de los dos mods base depende del add-on."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -2141,7 +2416,7 @@
           "id": "H16-F2",
           "orden": 2,
           "nombre": "Tuberías de LinePipes del tier refractario",
-          "logro": "LinePipes transporta metal fundido con tuberías de líquidos del tier refractario, que se pueden tapar si el metal se solidifica.",
+          "logro": "El add-on aparte transporta metal fundido con tuberías de líquidos de LinePipes del tier refractario, que se pueden tapar si el metal se solidifica.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [
             "H3-F11",
@@ -2182,6 +2457,74 @@
               "id": "H16-F2-C7",
               "orden": 7,
               "texto": "Las tuberías del tier refractario llevan revestimiento de ladrillo de sílice de nivel 2 (H11-F2) para el metal fundido, como el acero del convertidor Bessemer, y revestimiento de ladrillo de magnesita o dolomita de nivel 3 (H12-F3) para los metales más calientes y los procesos básicos de acero. Ninguna tubería refractaria se puede fabricar antes de desbloquear el ladrillo de su revestimiento; el ladrillo de nivel 1 no basta para este tier."
+            },
+            {
+              "id": "H16-F2-C8",
+              "orden": 8,
+              "texto": "Además del taponamiento por solidificación, las tuberías del tier refractario del add-on pierden revestimiento con los ciclos de calor y se revisten de nuevo; Jade muestra su condición (H19, H16-F3)."
+            },
+            {
+              "id": "H16-F2-C9",
+              "orden": 9,
+              "texto": "Las tuberías de líquidos del tier refractario las agrega el add-on aparte «LinePipes × ErosionFlow»; no se agregan al mod base de LinePipes ni al núcleo de ErosionFlow."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H16-F3",
+          "orden": 3,
+          "nombre": "Desgaste y mantenimiento de LinePipes en el add-on",
+          "logro": "Solo el add-on aparte hace que tuberías, puertos, acoplamientos y tuberías Ender de LinePipes pierdan condición con el uso real y necesiten reparación.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H19-F4"
+          ],
+          "criterios": [
+            {
+              "id": "H16-F3-C1",
+              "orden": 1,
+              "texto": "El desgaste y mantenimiento de LinePipes vive solo en el add-on aparte «LinePipes × ErosionFlow» (H16), nunca en el mod base de LinePipes, que sigue siendo solo tuberías, puertos y tuberías Ender, ni en el núcleo de ErosionFlow."
+            },
+            {
+              "id": "H16-F3-C2",
+              "orden": 2,
+              "texto": "Los puertos, los acoplamientos y las tuberías Ender pierden condición solo con transferencias reales; nunca al azar ni sin uso."
+            },
+            {
+              "id": "H16-F3-C3",
+              "orden": 3,
+              "texto": "Al 25 % de condición avisan con humo y un chirrido."
+            },
+            {
+              "id": "H16-F3-C4",
+              "orden": 4,
+              "texto": "Al 0 % de condición se detiene la transferencia, sin perder el contenido ni los filtros."
+            },
+            {
+              "id": "H16-F3-C5",
+              "orden": 5,
+              "texto": "Se reparan con un lingote de hierro."
+            },
+            {
+              "id": "H16-F3-C6",
+              "orden": 6,
+              "texto": "El desgaste se configura por tier."
+            },
+            {
+              "id": "H16-F3-C7",
+              "orden": 7,
+              "texto": "Los datos NBT antiguos cargan al 100 % de condición."
+            },
+            {
+              "id": "H16-F3-C8",
+              "orden": 8,
+              "texto": "Sin el add-on, LinePipes funciona igual que siempre, sin desgaste."
+            },
+            {
+              "id": "H16-F3-C9",
+              "orden": 9,
+              "texto": "Hay pruebas de cada regla, con y sin el add-on, y capturas del aviso al 25 %, de la transferencia detenida al 0 % y de la reparación con lingote de hierro."
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
@@ -2190,7 +2533,7 @@
     },
     {
       "id": "H17",
-      "orden": 18,
+      "orden": 19,
       "nombre": "Conceptos futuros: por definir con Angel",
       "objetivo": "Espacio reservado para otros conceptos que Angel tiene en mente; no se define nada todavía.",
       "depende_de": [],
@@ -2216,9 +2559,9 @@
     },
     {
       "id": "H18",
-      "orden": 8,
+      "orden": 9,
       "nombre": "Edad del Cobre (Calcolítico)",
-      "objetivo": "Segunda era, entre la Edad de Piedra (H7) y la Edad del Bronce (H8): fundición de cobre nativo y malaquita a unos 1,085 °C en el horno de arcilla con fuelle, colada de cobre en moldes abiertos y herramientas de cobre, más blandas que las de bronce. En esta era se desbloquean las tuberías de cobre de LinePipes (H16).",
+      "objetivo": "Segunda era, entre la Edad de Piedra (H7) y la Edad del Bronce (H8): fundición de cobre nativo y malaquita a unos 1,085 °C en el horno de arcilla con fuelle, colada de cobre en moldes abiertos y herramientas de cobre, más blandas que las de bronce. En esta era se desbloquean las tuberías de cobre de LinePipes (H16). Incluye la minería de cobre guiada por las manchas de malaquita (H18-F4).",
       "depende_de": [
         "H7"
       ],
@@ -2263,6 +2606,11 @@
               "id": "H18-F1-C6",
               "orden": 6,
               "texto": "El estilo visual de esta era usa arcilla, piedra, madera y cuero; se verifica con capturas en el juego."
+            },
+            {
+              "id": "H18-F1-C7",
+              "orden": 7,
+              "texto": "El horno de arcilla tiene vida de campaña: su revestimiento se erosiona con los ciclos de calor, avisa con grietas y humo, y se reviste de nuevo con arcilla (H19)."
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
@@ -2291,6 +2639,11 @@
               "id": "H18-F2-C3",
               "orden": 3,
               "texto": "Hay captura de la colada en moldes abiertos y prueba que compara las herramientas de cobre con las de bronce."
+            },
+            {
+              "id": "H18-F2-C4",
+              "orden": 4,
+              "texto": "Las herramientas de cobre se desafilan con el uso y se vuelven a afilar (H19)."
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
@@ -2324,6 +2677,312 @@
               "id": "H18-F3-C4",
               "orden": 4,
               "texto": "Nota histórica: hay tuberías de cobre documentadas en el antiguo Egipto, en el templo de Sahure, hacia 2500 a. C."
+            },
+            {
+              "id": "H18-F3-C5",
+              "orden": 5,
+              "texto": "Las tuberías de cobre de LinePipes se oxidan con el tiempo de uso y se limpian o reparan como parte del mantenimiento (H19).",
+              "cancelado": true,
+              "motivo_cancelacion": "Angel precisó el 31 dic 2026 por la noche que el desgaste y mantenimiento de LinePipes vive solo en la integración, y que la integración con LinePipes es un add-on aparte"
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H18-F4",
+          "orden": 4,
+          "nombre": "Minería de cobre",
+          "logro": "Las manchas de malaquita guían a vetas poco profundas que se trabajan con pico de cobre.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H18-F2"
+          ],
+          "criterios": [
+            {
+              "id": "H18-F4-C1",
+              "orden": 1,
+              "texto": "Las manchas verdes de malaquita en la superficie llevan a vetas poco profundas de cobre."
+            },
+            {
+              "id": "H18-F4-C2",
+              "orden": 2,
+              "texto": "El pico de cobre es lento y sirve para abrir pozos y zanjas poco profundos."
+            },
+            {
+              "id": "H18-F4-C3",
+              "orden": 3,
+              "texto": "El cuaderno de rocas dice qué minerales puede contener cada roca, por ejemplo malaquita en caliza o cobre nativo en basalto."
+            },
+            {
+              "id": "H18-F4-C4",
+              "orden": 4,
+              "texto": "Hay prueba de las manchas de malaquita y del cuaderno de rocas, y capturas de un pozo o zanja de cobre."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        }
+      ]
+    },
+    {
+      "id": "H19",
+      "orden": 7,
+      "nombre": "Motor de mantenimiento",
+      "objetivo": "Motor base, como H3 Temperatura: el mantenimiento real es el pilar central y diferenciador del mod (decisión 17). Máquinas, hornos, tuberías y estructuras tienen una condición de 0 a 100 % que baja solo con la operación real, avisan antes de fallar y se mantienen con materiales reales de cada era. Las eras posteriores alargan los intervalos, pero nunca eliminan el mantenimiento. Dificultad moderada y configurable.",
+      "depende_de": [
+        "H3",
+        "H5"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H19-F1",
+          "orden": 1,
+          "nombre": "Estado de condición",
+          "logro": "Cada máquina y estructura tiene una condición de 0 a 100 % que baja solo con el uso real.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H19-F1-C1",
+              "orden": 1,
+              "texto": "Cada máquina, horno, tubería y estructura que requiere mantenimiento tiene una condición de 0 a 100 %, guardada por partes o piezas cuando la estructura tiene varias (por ejemplo, ejes, engranes, revestimiento o caldera)."
+            },
+            {
+              "id": "H19-F1-C2",
+              "orden": 2,
+              "texto": "La condición baja solo con la operación real: horas trabajadas, ciclos de calentamiento y enfriamiento, carga y sobre-torque. Nunca baja al azar ni por el simple paso del tiempo sin uso."
+            },
+            {
+              "id": "H19-F1-C3",
+              "orden": 3,
+              "texto": "Una máquina detenida o sin uso no pierde condición; hay prueba de ello."
+            },
+            {
+              "id": "H19-F1-C4",
+              "orden": 4,
+              "texto": "El desgaste depende del material y de la era: los materiales mejores de eras posteriores se desgastan más lento."
+            },
+            {
+              "id": "H19-F1-C5",
+              "orden": 5,
+              "texto": "Hay prueba unitaria de que el uso baja la condición según horas, ciclos de calor, carga y sobre-torque."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H19-F2",
+          "orden": 2,
+          "nombre": "Modos de falla por tipo",
+          "logro": "Cada tipo de equipo se desgasta de una forma realista.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H19-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H19-F2-C1",
+              "orden": 1,
+              "texto": "Desgaste mecánico y falta de lubricación en ejes, engranes, manivelas, ruedas de agua y molinos de viento; sin lubricación el desgaste se acelera y aumenta la fricción (H5-F3)."
+            },
+            {
+              "id": "H19-F2-C2",
+              "orden": 2,
+              "texto": "Erosión del revestimiento refractario con vida de campaña en el horno de arcilla, el bajo horno, el alto horno, el convertidor Bessemer y los hornos de cocción; cada campaña consume parte del revestimiento según la temperatura y los ciclos de calor."
+            },
+            {
+              "id": "H19-F2-C3",
+              "orden": 3,
+              "texto": "Incrustaciones y presión en las calderas de vapor: el agua con minerales deja sarro que baja la eficiencia y sube el riesgo de sobrepresión."
+            },
+            {
+              "id": "H19-F2-C4",
+              "orden": 4,
+              "texto": "Corrosión u oxidación y taponamiento en los canales de colada de ErosionFlow donde el metal se solidifica (H3-F11). El desgaste de las tuberías de LinePipes no va en el núcleo de ErosionFlow: vive solo en el add-on aparte «LinePipes × ErosionFlow» (H16-F3)."
+            },
+            {
+              "id": "H19-F2-C5",
+              "orden": 5,
+              "texto": "Desafilado de herramientas con el uso; se vuelven a afilar en la piedra de afilar o la fragua."
+            },
+            {
+              "id": "H19-F2-C6",
+              "orden": 6,
+              "texto": "Pudrición de los puntales y vigas de madera en las minas con el tiempo y la humedad (H9-F3)."
+            },
+            {
+              "id": "H19-F2-C7",
+              "orden": 7,
+              "texto": "En la Electrificación (H13), deterioro del aislamiento eléctrico."
+            },
+            {
+              "id": "H19-F2-C8",
+              "orden": 8,
+              "texto": "Hay prueba unitaria de cada modo de falla."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H19-F3",
+          "orden": 3,
+          "nombre": "Avisos antes de fallar",
+          "logro": "El jugador siempre recibe avisos antes de que algo falle.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H19-F2"
+          ],
+          "criterios": [
+            {
+              "id": "H19-F3-C1",
+              "orden": 1,
+              "texto": "Antes de fallar hay avisos visibles y audibles: sonidos (chirridos, golpeteos, silbidos), partículas o humo, cambios de textura como óxido, grietas o sarro, lectura en Jade y pérdida de rendimiento (más lento, menos eficiente o más consumo)."
+            },
+            {
+              "id": "H19-F3-C2",
+              "orden": 2,
+              "texto": "Jade muestra la condición en porcentaje y la parte más desgastada; sin Jade, la herramienta o el cuaderno de inspección muestran lo mismo."
+            },
+            {
+              "id": "H19-F3-C3",
+              "orden": 3,
+              "texto": "Los avisos aparecen en umbrales configurables, por ejemplo al 50 % y al 25 % de condición."
+            },
+            {
+              "id": "H19-F3-C4",
+              "orden": 4,
+              "texto": "Cuando algo falla, falla primero la pieza más débil, con la misma lógica del diseño de torque de la rueda de agua."
+            },
+            {
+              "id": "H19-F3-C5",
+              "orden": 5,
+              "texto": "Una falla detiene esa máquina o estructura hasta repararla; no destruye el mundo ni borra el contenido de inventarios."
+            },
+            {
+              "id": "H19-F3-C6",
+              "orden": 6,
+              "texto": "Hay capturas de cada tipo de aviso y de la falla de la pieza más débil."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H19-F4",
+          "orden": 4,
+          "nombre": "Acciones de mantenimiento y materiales",
+          "logro": "El jugador mantiene y repara con materiales reales de su era.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H19-F3"
+          ],
+          "criterios": [
+            {
+              "id": "H19-F4-C1",
+              "orden": 1,
+              "texto": "Lubricar ejes, engranes y mecanismos con grasa animal o aceite vegetal y, más adelante, con aceite mineral (H14)."
+            },
+            {
+              "id": "H19-F4-C2",
+              "orden": 2,
+              "texto": "Revestir de nuevo los hornos con el ladrillo refractario del nivel correcto: arcilla o arcilla refractaria de nivel 1 (H9-F2), sílice de nivel 2 (H11-F2) o magnesita o dolomita de nivel 3 (H12-F3)."
+            },
+            {
+              "id": "H19-F4-C3",
+              "orden": 3,
+              "texto": "Desincrustar calderas y revisar válvulas de presión."
+            },
+            {
+              "id": "H19-F4-C4",
+              "orden": 4,
+              "texto": "Limpiar o destapar tuberías y canales de colada, y tratar la corrosión u oxidación."
+            },
+            {
+              "id": "H19-F4-C5",
+              "orden": 5,
+              "texto": "Cambiar piezas desgastadas (ejes, engranes, cojinetes) y puntales podridos."
+            },
+            {
+              "id": "H19-F4-C6",
+              "orden": 6,
+              "texto": "Afilar herramientas desafiladas."
+            },
+            {
+              "id": "H19-F4-C7",
+              "orden": 7,
+              "texto": "Inspeccionar con una herramienta o un cuaderno de mantenimiento que registra la condición y la última revisión."
+            },
+            {
+              "id": "H19-F4-C8",
+              "orden": 8,
+              "texto": "Hay mantenimiento preventivo, antes de la falla, y correctivo, después de fallar; el correctivo cuesta más materiales y detiene la producción. Hay prueba de que el correctivo cuesta más que el preventivo."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H19-F5",
+          "orden": 5,
+          "nombre": "Progresión, dificultad y configuración",
+          "logro": "Las eras posteriores facilitan el mantenimiento sin eliminarlo.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H19-F4"
+          ],
+          "criterios": [
+            {
+              "id": "H19-F5-C1",
+              "orden": 1,
+              "texto": "Las eras posteriores traen mejores materiales y herramientas que alargan los intervalos entre mantenimientos: cojinetes y piezas de mejor metal, lubricadores, manómetros y medidores, y, en la era Moderna, mantenimiento automatizado o predictivo."
+            },
+            {
+              "id": "H19-F5-C2",
+              "orden": 2,
+              "texto": "Ninguna era ni mejora elimina la necesidad de mantener."
+            },
+            {
+              "id": "H19-F5-C3",
+              "orden": 3,
+              "texto": "La dificultad es moderada: mantener a tiempo es parte del juego, pero no castiga con fallas repentinas sin aviso."
+            },
+            {
+              "id": "H19-F5-C4",
+              "orden": 4,
+              "texto": "La configuración permite ajustar la velocidad de desgaste, los umbrales de aviso, el costo del mantenimiento correctivo y desactivar el desgaste si se desea; hay prueba con distintos valores."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H19-F6",
+          "orden": 6,
+          "nombre": "Rendimiento",
+          "logro": "El mantenimiento no baja el rendimiento del servidor.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H19-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H19-F6-C1",
+              "orden": 1,
+              "texto": "La condición se guarda por bloque y solo en bloques activos, de acuerdo con la regla de rendimiento de la decisión 16 (H3-F10-C5)."
+            },
+            {
+              "id": "H19-F6-C2",
+              "orden": 2,
+              "texto": "La condición se evalúa en eventos de operación (ciclos de trabajo, ciclos de calor, roturas de bloque) o de forma perezosa al consultar o cargar el bloque, calculando el desgaste acumulado desde la última evaluación; no hay escaneos globales por tick."
+            },
+            {
+              "id": "H19-F6-C3",
+              "orden": 3,
+              "texto": "La pudrición de puntales y otros cambios lentos se calculan por tiempo transcurrido al revisar el bloque, sin tick por bloque."
+            },
+            {
+              "id": "H19-F6-C4",
+              "orden": 4,
+              "texto": "Hay prueba de rendimiento con muchas máquinas activas y prueba de que no hay recorridos globales por tick."
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
