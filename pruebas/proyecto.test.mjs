@@ -14,7 +14,7 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   const html = fs.readFileSync(path.join(salida, "index.html"), "utf8");
   assert.match(html, /<title>Hoja de ruta — Multibloques modulares \(ErosionFlow\)<\/title>/);
   for (const n of ["Motor de materiales y aleaciones", "Motor de estructuras modulares", "Motor de temperatura real", "Motor de potencia mecánica y transmisión", "Edad de Piedra", "Conceptos futuros: por definir con Angel"]) assert.ok(html.includes(n), n);
-  assert.match(html, /22 de 85 fases hechas/);
+  assert.match(html, /24 de 85 fases hechas/);
   assert.match(html, /data-estado="hecha"/);
   const i = html.indexOf('id="decisiones"');
   assert.ok(i > 0 && i < html.indexOf('class="hitos"'), "las decisiones van antes de los hitos");
@@ -24,7 +24,7 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel \(31-dic-2026\)</g) || []).length, 11);
   assert.ok(html.includes("potencia mecánica y la energía"));
   const vals = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "validaciones.json"), "utf8"));
-  assert.equal(vals.validaciones.length, 22);
+  assert.equal(vals.validaciones.length, 24);
   fs.rmSync(salida, { recursive: true, force: true });
 });
 

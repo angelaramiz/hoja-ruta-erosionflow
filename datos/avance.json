@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:16:59-06:00",
+  "actualizado": "2027-01-01T16:16:53-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -418,6 +418,49 @@
         "pruebas": "497/497; limites cobre altura 10, carga 64, 300 C"
       },
       "fecha": "2027-01-01T14:16:59-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F11": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F11-C1",
+        "H3-F11-C2",
+        "H3-F11-C3",
+        "H3-F11-C4"
+      ],
+      "nota": "Canales de colada con ladrillo refractario (1,000 mB/bloque), gravedad exclusiva para líquidos, taponamiento recuperable al enfriarse y cucharón de colada.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "8f86c1c",
+        "pruebas": "88 suites, 517 tests (0 fallos); E2E en vivo jar ErosionFlow-0.2.0.187.jar"
+      },
+      "fecha": "2027-01-01T16:16:53-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H12-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H12-F2-C1",
+        "H12-F2-C2",
+        "H12-F2-C3",
+        "H12-F2-C4",
+        "H12-F2-C5",
+        "H12-F2-C6",
+        "H12-F2-C7",
+        "H12-F2-C8",
+        "H12-F2-C9",
+        "H12-F2-C10",
+        "H12-F2-C11"
+      ],
+      "nota": "Convertidor Bessemer fijo 5x5x4 con 31 ladrillos de sílice obligatorios, soplador a vapor, válvula lateral de acero, salida superior de escoria, desgaste real de 12 coladas y emisiones vía ApiEmisiones.emitirTasa. Incluye ajuste visual puro e78b596 en BessemerRenderer.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "e78b596",
+        "pruebas": "88 suites, 517 tests (0 fallos); E2E en vivo jar final + benchmark 65s (20 Bessemer + 100 canales: 20.00 TPS, 2.63 ms MSPT prom, máx 15 ms)"
+      },
+      "fecha": "2027-01-01T16:16:53-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
@@ -1070,6 +1113,18 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H18-F5",
       "texto": "H18-F5: criterio cumplido H18-F5-C7."
+    },
+    {
+      "fecha": "2027-01-01T16:16:53-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F11",
+      "texto": "H3-F11: criterio cumplido H3-F11-C1; criterio cumplido H3-F11-C2; criterio cumplido H3-F11-C3; criterio cumplido H3-F11-C4; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T16:16:53-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H12-F2",
+      "texto": "H12-F2: criterio cumplido H12-F2-C1; criterio cumplido H12-F2-C2; criterio cumplido H12-F2-C3; criterio cumplido H12-F2-C4; criterio cumplido H12-F2-C5; criterio cumplido H12-F2-C6; criterio cumplido H12-F2-C7; criterio cumplido H12-F2-C8; criterio cumplido H12-F2-C9; criterio cumplido H12-F2-C10; criterio cumplido H12-F2-C11; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
     }
   ]
 }

@@ -723,6 +723,89 @@
         "fecha": "2027-01-01T14:16:59-06:00"
       },
       "firma": "1mRykQhyFJkaiXl3QGPRJYF63j6r1Bb3isoZPjDfLljUDV4iU6q+759hN2hI5LbWEcOokIaW9flTR3arpFfYCg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F11",
+      "resultado": "validada",
+      "motivo": "APROBADA: gravedad exclusiva de líquidos en canales de colada, tapón recuperable y 517/517 pruebas en verde",
+      "fecha": "2027-01-01T16:16:53-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "192f56ef951fc649444a20948fd856eb159a72403a22549bd1d6a13dd11135b1",
+      "definicion_sha256": "0511829301583f1f71bec5db0650d7b7315c1a79d412c57821fcda8bb1f7d17b",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F11-1.png",
+          "descripcion": "H3-F11: canal de colada de ladrillo refractario en escalón con flujo cuesta abajo hacia molde de lingotes",
+          "fecha": "2027-01-01T16:16:53-06:00",
+          "commit": "e78b59606e291fd9d60dfea56b3b8ac4e3cb75e4",
+          "sha256": "e8848c1ec713c54866b4807b54c00f7427942bc26fda92c7914be8a0f3b78e3b",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F11-2.png",
+          "descripcion": "H3-F11: metal enfriado formando tapón sólido agrietado en canal de colada, recuperado íntegro (400 mB -> 2 lingotes + gota 112 mB)",
+          "fecha": "2027-01-01T16:16:53-06:00",
+          "commit": "e78b59606e291fd9d60dfea56b3b8ac4e3cb75e4",
+          "sha256": "2ba5657bf00da222b523019f53cb766454809623e4083a6383e5de97bcc9e77f",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "E2E en servidor dedicado con jar final (tiempo normal 1x): vertido en canales cuesta abajo, flujo solo descendente/frontal sin gravedad general, enfriamiento a tapón sólido y recuperación exacta con pico",
+        "resultado": "APROBADA: flujo por gravedad solo en canales de colada, tapón recuperable y NBT solo en bloques activos",
+        "commit": "e78b59606e291fd9d60dfea56b3b8ac4e3cb75e4",
+        "fecha": "2027-01-01T16:16:53-06:00"
+      },
+      "firma": "bVKOFBR5kWFSktLc/1x3g2jBJtJiKtztHX/5/F5KUc0d/w7Zo3TTwhueUqPACYIRRSClHUFEaTITwu96rEwGCg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H12-F2",
+      "resultado": "validada",
+      "motivo": "APROBADA: Bessemer fijo con 31 sílices obligatorias, soplado a vapor, sangrado lateral, escoria superior, vida de 12 coladas y 20.00 TPS bajo carga",
+      "fecha": "2027-01-01T16:16:53-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "42a7f51e6942dfebb458f36700f5a034a09ad7bd08256d6ac9d5394ad05ccd85",
+      "definicion_sha256": "4704471a8bcc7b65ed43673e2873b9cb6add93b38126cdcda1392c319d71d11c",
+      "capturas": [
+        {
+          "archivo": "capturas/H12-F2-1.png",
+          "descripcion": "H12-F2: convertidor Bessemer fijo 5x5x4 soplando con vapor (~1,591 C), soplador activo y animación de recipiente en la boca",
+          "fecha": "2027-01-01T16:16:53-06:00",
+          "commit": "e78b59606e291fd9d60dfea56b3b8ac4e3cb75e4",
+          "sha256": "2e95bb7751b2b1acb845aa4812de5a1c218e7cfdba37b71f4efb31add5f43079",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H12-F2-2.png",
+          "descripcion": "H12-F2: sangrado de acero por válvula lateral hacia canal de colada y molde de lingotes con lingote de acero caliente",
+          "fecha": "2027-01-01T16:16:53-06:00",
+          "commit": "e78b59606e291fd9d60dfea56b3b8ac4e3cb75e4",
+          "sha256": "ec7833431d7fa0a115701bc78f1ac93149a91b0e8fc33cbe01ba86b778b12ea0",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H12-F2-3.png",
+          "descripcion": "H12-F2: estructura marcada INVÁLIDA (sílice 30/31) al retirar un ladrillo de sílice obligatorio",
+          "fecha": "2027-01-01T16:16:53-06:00",
+          "commit": "e78b59606e291fd9d60dfea56b3b8ac4e3cb75e4",
+          "sha256": "39cb4ae9bcd995f48c67f13b93e393954e811c0fbf0b683b5d3eb2b9558d38b0",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "E2E en servidor dedicado con jar final (tiempo normal 1x): Bessemer fijo 5x5x4 válido, carga de arrabio, soplado con vapor hasta 1,591 C con emisiones ApiEmisiones, salida de acero por válvula lateral y escoria por salida superior, desgaste 1/12 y revestimiento con sílice, rechazo sin sílice (30/31) y benchmark 65s bajo carga (20 Bessemer + 100 canales)",
+        "resultado": "APROBADA: 20.00 TPS, MSPT prom 2.63 ms (máx 15 ms bajo carga, 0 picos >50 ms de código del mod), 12 coladas de vida real y estructura fija",
+        "commit": "e78b59606e291fd9d60dfea56b3b8ac4e3cb75e4",
+        "fecha": "2027-01-01T16:16:53-06:00"
+      },
+      "firma": "tmJqVQG8sgmb661fXQDsgC4q2O0c0tjomAvyKJjPZQFtDBJjfV2ev/r7ybx5h9CAyryKDrSyvvRhH+4j/xwZBg=="
     }
   ]
 }
