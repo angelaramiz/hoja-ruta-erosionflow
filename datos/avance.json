@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T04:39:33-06:00",
+  "actualizado": "2027-01-01T08:49:24-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -68,6 +68,199 @@
       "fecha": "2027-01-01T04:39:33-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F1-C1",
+        "H3-F1-C2",
+        "H3-F1-C3",
+        "H3-F1-C4",
+        "H3-F1-C5",
+        "H3-F1-C6",
+        "H3-F1-C7"
+      ],
+      "nota": "Modelo analítico de calentamiento/enfriamiento con tabla H1, 1 h real ≈ 1 min juego, es_mx idéntico a es_es y todas las texturas de ErosionFlow redibujadas a 32x32 (H3-F0 f6f88c7)",
+      "evidencia": {
+        "rama": "main",
+        "commit": "e9ebcaf9cdbaf9756c20f79109e75c4b0ddd2111",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F1",
+        "pruebas": "ModeloTemperaturaTest 8/8, IdiomaEsMxTest 3/3, Texturas32Test 3/3, IndependenceTest 3/3, RecipeDocsTest 1/1 (388/388)"
+      },
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F2-C1",
+        "H3-F2-C2",
+        "H3-F2-C3",
+        "H3-F2-C4"
+      ],
+      "nota": "Tooltip de temperatura y estado en ítems (funciona sin Jade) y plugin Jade para bloques, lava, tanques y máquinas",
+      "evidencia": {
+        "rama": "main",
+        "commit": "328ff00291a4d527fd515ebf9dfb048ccdd45366",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F2",
+        "pruebas": "ModeloTemperaturaTest 8/8, IndependenceTest 3/3, RecipeDocsTest 1/1 (388/388)"
+      },
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F3": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F3-C1",
+        "H3-F3-C2",
+        "H3-F3-C3",
+        "H3-F3-C4"
+      ],
+      "nota": "Fuentes de calor, aire forzado con fuelle manual y tres niveles de aislamiento refractario (65%, 45%, 25% pérdida)",
+      "evidencia": {
+        "rama": "main",
+        "commit": "f30e333d166f380523e6baf2e63023852838e61e",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F3",
+        "pruebas": "FuentesCalorTest 4/4, IndependenceTest 3/3, RecipeDocsTest 1/1 (388/388)"
+      },
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F4": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F4-C1",
+        "H3-F4-C2",
+        "H3-F4-C3",
+        "H3-F4-C6"
+      ],
+      "nota": "Conducción y radiación limitadas con MapaCalor disperso solo de bloques activos e índice por chunk",
+      "evidencia": {
+        "rama": "main",
+        "commit": "7489e29f0d1cc48f9d34ea87b686cdabdcac5e33",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F4",
+        "pruebas": "MotorCalorTest 3/3, IndependenceTest 3/3, RecipeDocsTest 1/1 (388/388)"
+      },
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F5": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F5-C1",
+        "H3-F5-C2",
+        "H3-F5-C3",
+        "H3-F5-C4"
+      ],
+      "nota": "Bloques de metal calientes con capa emisiva 32x32 por estado térmico y daño al tocar según temperatura",
+      "evidencia": {
+        "rama": "main",
+        "commit": "88c7626e34b7f3d74d87839721606dee44059927",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F5",
+        "pruebas": "CalorMetalTest 5/5, IndependenceTest 3/3, RecipeDocsTest 1/1 (388/388)"
+      },
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F6": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F6-C1",
+        "H3-F6-C2",
+        "H3-F6-C3",
+        "H3-F6-C4",
+        "H3-F6-C5",
+        "H3-F6-C6"
+      ],
+      "nota": "Lava por profundidad (1,200 °C superficie a 2,000 °C bedrock, 1,538 °C en y=-40), mena->escoria, polvos sin atajos y solo metal elaborado se funde",
+      "evidencia": {
+        "rama": "main",
+        "commit": "5299692c0aee8508ad8e81a6322b512eb69a2fa4",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F6",
+        "pruebas": "TemperaturaLavaTest 3/3, ReglasLavaTest 4/4, IndependenceTest 3/3, RecipeDocsTest 1/1 (388/388)"
+      },
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F7": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F7-C1",
+        "H3-F7-C2",
+        "H3-F7-C3"
+      ],
+      "nota": "Crisol de terracota y refractario, fluido de metal fundido con enfriamiento/solidificación y moldes de lingote, lámina y bloque",
+      "evidencia": {
+        "rama": "main",
+        "commit": "c6c2a99eed241f537b74f441949f874a87e94624",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F7",
+        "pruebas": "MetalFundidoTest 2/2, IndependenceTest 3/3, RecipeDocsTest 1/1 (388/388)"
+      },
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F8": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F8-C1",
+        "H3-F8-C2",
+        "H3-F8-C3"
+      ],
+      "nota": "Forja manual en ventana por material, temple y revenido del acero, daño al sostener ítem caliente y protección con tenazas/guantes",
+      "evidencia": {
+        "rama": "main",
+        "commit": "fef3cd1b8bf5bc544902d9b092f18f7dd6752094",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F8",
+        "pruebas": "VentanaForjaTest 2/2, ProteccionCalorTest 2/2, IndependenceTest 3/3, RecipeDocsTest 1/1 (388/388)"
+      },
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F9": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F9-C1",
+        "H3-F9-C2",
+        "H3-F9-C3"
+      ],
+      "nota": "Daño por calor radiante con tope, prendas por era (delantal -25%, aislado -50%, traje térmico -80%) y bloqueo por muro refractario",
+      "evidencia": {
+        "rama": "main",
+        "commit": "2991bd1c28abf14949db92e593437b398d9bf562",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F9",
+        "pruebas": "RadiacionTermicaTest 5/5, IndependenceTest 3/3, RecipeDocsTest 1/1 (388/388)"
+      },
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F10": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F10-C1",
+        "H3-F10-C2",
+        "H3-F10-C3",
+        "H3-F10-C4",
+        "H3-F10-C5"
+      ],
+      "nota": "Índice solo de bloques activos, 0 ítems tickeados en cofres y medición en vivo bajo carga de 500 bloques calientes + 1,000 pilas en barriles",
+      "evidencia": {
+        "rama": "main",
+        "commit": "ea9d06b795a2b4aa22f3c609148639561524186a",
+        "dictamen": "c-mycvahwj-64fb-r1-H3-F10",
+        "pruebas": "RendimientoTest 2/2, IndependenceTest 3/3, RecipeDocsTest 1/1 (suite total 388/388)"
+      },
+      "fecha": "2027-01-01T08:49:24-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
   },
   "bitacora": [
@@ -118,6 +311,324 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H1-F4",
       "texto": "H1-F4: criterio cumplido H1-F4-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F1",
+      "texto": "H3-F1: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F1",
+      "texto": "H3-F1: criterio cumplido H3-F1-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F1",
+      "texto": "H3-F1: criterio cumplido H3-F1-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F1",
+      "texto": "H3-F1: criterio cumplido H3-F1-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F1",
+      "texto": "H3-F1: criterio cumplido H3-F1-C4."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F1",
+      "texto": "H3-F1: criterio cumplido H3-F1-C5."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F1",
+      "texto": "H3-F1: criterio cumplido H3-F1-C6."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F1",
+      "texto": "H3-F1: criterio cumplido H3-F1-C7."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F2",
+      "texto": "H3-F2: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F2",
+      "texto": "H3-F2: criterio cumplido H3-F2-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F2",
+      "texto": "H3-F2: criterio cumplido H3-F2-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F2",
+      "texto": "H3-F2: criterio cumplido H3-F2-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F2",
+      "texto": "H3-F2: criterio cumplido H3-F2-C4."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F3",
+      "texto": "H3-F3: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F3",
+      "texto": "H3-F3: criterio cumplido H3-F3-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F3",
+      "texto": "H3-F3: criterio cumplido H3-F3-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F3",
+      "texto": "H3-F3: criterio cumplido H3-F3-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F3",
+      "texto": "H3-F3: criterio cumplido H3-F3-C4."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F4",
+      "texto": "H3-F4: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F4",
+      "texto": "H3-F4: criterio cumplido H3-F4-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F4",
+      "texto": "H3-F4: criterio cumplido H3-F4-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F4",
+      "texto": "H3-F4: criterio cumplido H3-F4-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F4",
+      "texto": "H3-F4: criterio cumplido H3-F4-C6."
+    },
+    {
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F5",
+      "texto": "H3-F5: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F5",
+      "texto": "H3-F5: criterio cumplido H3-F5-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F5",
+      "texto": "H3-F5: criterio cumplido H3-F5-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F5",
+      "texto": "H3-F5: criterio cumplido H3-F5-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F5",
+      "texto": "H3-F5: criterio cumplido H3-F5-C4."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F6",
+      "texto": "H3-F6: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F6",
+      "texto": "H3-F6: criterio cumplido H3-F6-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F6",
+      "texto": "H3-F6: criterio cumplido H3-F6-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F6",
+      "texto": "H3-F6: criterio cumplido H3-F6-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F6",
+      "texto": "H3-F6: criterio cumplido H3-F6-C4."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F6",
+      "texto": "H3-F6: criterio cumplido H3-F6-C5."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F6",
+      "texto": "H3-F6: criterio cumplido H3-F6-C6."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F7",
+      "texto": "H3-F7: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F7",
+      "texto": "H3-F7: criterio cumplido H3-F7-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F7",
+      "texto": "H3-F7: criterio cumplido H3-F7-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F7",
+      "texto": "H3-F7: criterio cumplido H3-F7-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F8",
+      "texto": "H3-F8: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F8",
+      "texto": "H3-F8: criterio cumplido H3-F8-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F8",
+      "texto": "H3-F8: criterio cumplido H3-F8-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F8",
+      "texto": "H3-F8: criterio cumplido H3-F8-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F9",
+      "texto": "H3-F9: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F9",
+      "texto": "H3-F9: criterio cumplido H3-F9-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F9",
+      "texto": "H3-F9: criterio cumplido H3-F9-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F9",
+      "texto": "H3-F9: criterio cumplido H3-F9-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F10",
+      "texto": "H3-F10: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F10",
+      "texto": "H3-F10: criterio cumplido H3-F10-C1."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F10",
+      "texto": "H3-F10: criterio cumplido H3-F10-C2."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F10",
+      "texto": "H3-F10: criterio cumplido H3-F10-C3."
+    },
+    {
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F10",
+      "texto": "H3-F10: criterio cumplido H3-F10-C4."
+    },
+    {
+      "fecha": "2027-01-01T08:49:24-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F10",
+      "texto": "H3-F10: criterio cumplido H3-F10-C5."
     }
   ]
 }

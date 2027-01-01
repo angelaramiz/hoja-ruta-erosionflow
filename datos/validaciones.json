@@ -138,6 +138,313 @@
         "fecha": "2027-01-01T04:40:11-06:00"
       },
       "firma": "UacrT5sewfTdANNG1My+Vn2hU58HDSMAeJJUeME9fPIct14C/1Z0Uh5t33uwNUA69UJXyZ0LxCAlbezfCLL1Bw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F1",
+      "resultado": "validada",
+      "motivo": "APROBADA: modelo analítico validado, es_mx idéntico a es_es verificado en vivo y 140/140 texturas de ítems/bloques en pixel art 32x32 real",
+      "fecha": "2027-01-01T08:49:20-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "492b49bd93cb10ace25ea168dba5182f07c98f47eaed7a3c17aa9209264cc7e1",
+      "definicion_sha256": "fdcbcf20c090e70f2b8a5e04101f1e65587cbb1e50c924c822fbc128ec51b186",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F1-1.png",
+          "descripcion": "H3-F0: bloques de ErosionFlow redibujados en pixel art real 32x32 en Forge 1.20.1 (0 upscales nearest-neighbor, 0 texturas faltantes)",
+          "fecha": "2027-01-01T08:49:20-06:00",
+          "commit": "e9ebcaf9cdbaf9756c20f79109e75c4b0ddd2111",
+          "sha256": "8fe82c7f636d61a5e1b34a43ce0be0bd17be2595cd8c6444c01e73115c90a0c3",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F1-2.png",
+          "descripcion": "H3-F1: cliente en es_mx mostrando nombres en español (Lingote de latón, Martillo, Tenazas, Guantes, Traje térmico)",
+          "fecha": "2027-01-01T08:49:20-06:00",
+          "commit": "e9ebcaf9cdbaf9756c20f79109e75c4b0ddd2111",
+          "sha256": "befd36bac0069a7862e8b7e04a222df39b6cc7ddc6f330c63b5ba288fe97a6af",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de H3-F0 (49 ítems y 91 bloques 32x32) y H3-F1 (ModeloTemperaturaTest 8/8, IdiomaEsMxTest 3/3), build 388/388 y prueba en vivo en cliente Forge 1.20.1 en es_mx",
+        "resultado": "APROBADA: modelo analítico validado, es_mx idéntico a es_es verificado en vivo y 140/140 texturas de ítems/bloques en pixel art 32x32 real",
+        "commit": "e9ebcaf9cdbaf9756c20f79109e75c4b0ddd2111",
+        "fecha": "2027-01-01T08:49:20-06:00"
+      },
+      "firma": "Ir+jUC0ljnU/kEunzsiUhckyGP2lABJzmIwyC1AT4YIWZ8exvNDSZHWF2vEPjqJkX8uD1kO+M3irLGw4lFaTCw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F2",
+      "resultado": "validada",
+      "motivo": "APROBADA: tooltip con temperatura y estado térmico funcionando y plugin Jade operativo en bloques, lava y máquinas",
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "f55a58715db1ebcb574c30be7624da60caa8e17a81e2d64342f872b255d88e6e",
+      "definicion_sha256": "9c5ee3dc67c59c2c541909de2a87070e1045c4a5aacfdf1284cf72f786c17464",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F2-1.png",
+          "descripcion": "Tooltip en vivo de lingote de hierro caliente mostrando Temperatura: 971 °C · al rojo",
+          "fecha": "2027-01-01T08:49:21-06:00",
+          "commit": "328ff00291a4d527fd515ebf9dfb048ccdd45366",
+          "sha256": "c8de6c2e10e2184b90b398826eb79cd833f377e72f7d5d005e3cfc5f219e9221",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F2-2.png",
+          "descripcion": "Jade en vivo mostrando Bloque de hierro a 956 °C · al rojo",
+          "fecha": "2027-01-01T08:49:21-06:00",
+          "commit": "328ff00291a4d527fd515ebf9dfb048ccdd45366",
+          "sha256": "df09f5361709061258ad8ae182722a9ec0c2c54bb33c9d3b7008536999fbe19f",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de TemperaturaTooltip/ErosionFlowJadePlugin, build 388/388 y verificación en vivo de tooltips en inventario y HUD de Jade en bloque, lava y crisol",
+        "resultado": "APROBADA: tooltip con temperatura y estado térmico funcionando y plugin Jade operativo en bloques, lava y máquinas",
+        "commit": "328ff00291a4d527fd515ebf9dfb048ccdd45366",
+        "fecha": "2027-01-01T08:49:21-06:00"
+      },
+      "firma": "92xhxNpQB7FYSQfNuOlxcjGPP62Tcxi44wbl8O7rxZOd9NQz+SzV/fKgwaHSJbgT1gaWK717e5FCK4twjR+wBg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F3",
+      "resultado": "validada",
+      "motivo": "APROBADA: fuentes, fuelle y 3 niveles refractarios con límites de uso y retención verificados",
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "349c093da8f94df3590fd1690e05abdbd8ae5edbaeeb0931d179dc1a412c9480",
+      "definicion_sha256": "38c50bcba4081112f6804e6d37d3ed7878a4244d18488e74b9aaa7d59a1602a3",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F3-1.png",
+          "descripcion": "Ladrillos refractarios, fuelle y consulta en vivo /erosionflow aislamiento mostrando los 3 niveles (65%/45%/25%)",
+          "fecha": "2027-01-01T08:49:21-06:00",
+          "commit": "f30e333d166f380523e6baf2e63023852838e61e",
+          "sha256": "9a0d1493c0c4b34bf4b78814ea203f22f67fa6886bf839ec58ab9a0ee6d1ad9a",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de FuentesCalor/AireForzado/Aislamiento, FuentesCalorTest 4/4 y prueba en vivo de /erosionflow fuentes y /erosionflow aislamiento",
+        "resultado": "APROBADA: fuentes, fuelle y 3 niveles refractarios con límites de uso y retención verificados",
+        "commit": "f30e333d166f380523e6baf2e63023852838e61e",
+        "fecha": "2027-01-01T08:49:21-06:00"
+      },
+      "firma": "WExCTv8vxfRjhzaziq9NPiqmMIkndrVbztR3xWlCFAzdtQZnov6cSPCjZ2x1cZng/q6LM4JQgPuTvnaaJHWaAA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F4",
+      "resultado": "validada",
+      "motivo": "APROBADA: datos solo por bloque activo, limpieza al enfriar y conducción/radiación acotadas",
+      "fecha": "2027-01-01T08:49:21-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "f3b0cdd4090702c419abb1c363500d82730f61c85262543b18bc7423acca856e",
+      "definicion_sha256": "3f9264a14e685360726e1fc616bbeaea59f0e246d54e4c45c712876f52b0752a",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F4-1.png",
+          "descripcion": "Conducción térmica en vivo entre bloques de hierro vecinos (bloque de 450 °C elevado a 598 °C por vecino caliente) con índice disperso activo",
+          "fecha": "2027-01-01T08:49:21-06:00",
+          "commit": "7489e29f0d1cc48f9d34ea87b686cdabdcac5e33",
+          "sha256": "e4d5d10e7527324f807f7eca65cf420c09565441e2755ec3b0f912a614c6a371",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de MapaCalor/MotorCalor, MotorCalorTest 3/3 y prueba en vivo de conducción limitada sin escaneo del mundo",
+        "resultado": "APROBADA: datos solo por bloque activo, limpieza al enfriar y conducción/radiación acotadas",
+        "commit": "7489e29f0d1cc48f9d34ea87b686cdabdcac5e33",
+        "fecha": "2027-01-01T08:49:21-06:00"
+      },
+      "firma": "UXdCarvcT9rsyRQdHB5CG4Ph2SFvTlKg4KQt5wevFsVAjYtGUfrMy7V9LphrnCUamVPNN2GF/V1BonvtkH0DBA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F5",
+      "resultado": "validada",
+      "motivo": "APROBADA: bloques de metal cambian de aspecto por estado con capa emisiva 32x32 y dañan al contacto respetando creativo/inmunes",
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "873de8b40bbc7a5134ad9c0f9b9751598c94c6f0c7c99c7bebad2ee896f82e15",
+      "definicion_sha256": "fae8a922de931e77ebb01d10059c9803ad88ab7029e36cdf088ce5022597e0e0",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F5-1.png",
+          "descripcion": "Estados visuales en vivo de bloques de hierro (frío, tibio, caliente, al rojo y fundido) con capa emisiva 32x32",
+          "fecha": "2027-01-01T08:49:22-06:00",
+          "commit": "88c7626e34b7f3d74d87839721606dee44059927",
+          "sha256": "e4d5d10e7527324f807f7eca65cf420c09565441e2755ec3b0f912a614c6a371",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de CalorMetal/RenderCalorMetal, CalorMetalTest 5/5 y verificación visual en vivo de estados y capa emisiva 32x32",
+        "resultado": "APROBADA: bloques de metal cambian de aspecto por estado con capa emisiva 32x32 y dañan al contacto respetando creativo/inmunes",
+        "commit": "88c7626e34b7f3d74d87839721606dee44059927",
+        "fecha": "2027-01-01T08:49:22-06:00"
+      },
+      "firma": "KlVD+qhxlNav0rkUFKvjJxgebhu806fQwbhsAKbqwDj3Y8/pY7Y1qxQJ4rsGT8nKqYDzublR6vv4GR0TUeO0Dg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F6",
+      "resultado": "validada",
+      "motivo": "APROBADA: curva configurable exacta (1,538 °C en y=-40), mena convertida en escoria en vivo y solo metal elaborado se funde",
+      "fecha": "2027-01-01T08:49:22-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "af42810fb452e60ae5bb60da88f7c8d659b4c2d462eb20e6f4467692c2c2a623",
+      "definicion_sha256": "eb35fb11e3256bee1efa4e33514d5d2072d89ef6acb1e4e449b00f56ff1cc088",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F6-1.png",
+          "descripcion": "Consulta en vivo /erosionflow lava (y=63: 1,200 °C, y=-39: 1,525 °C, y=-40: 1,538 °C, y=-64: 2,000 °C) y Jade en lava profunda a 1,878 °C",
+          "fecha": "2027-01-01T08:49:22-06:00",
+          "commit": "5299692c0aee8508ad8e81a6322b512eb69a2fa4",
+          "sha256": "4fbad74f8ee5f313a5d121b649fee3b823fcf8a6fff32237b72195a4891518f6",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de TemperaturaLava/ReglasLava, pruebas 7/7 y prueba en vivo arrojando minecraft:raw_iron en lava (convertido a erosionflow:slag)",
+        "resultado": "APROBADA: curva configurable exacta (1,538 °C en y=-40), mena convertida en escoria en vivo y solo metal elaborado se funde",
+        "commit": "5299692c0aee8508ad8e81a6322b512eb69a2fa4",
+        "fecha": "2027-01-01T08:49:22-06:00"
+      },
+      "firma": "pmG+rXfTGHBZrmFLGpTC6lHuU0EhN/807WmprWWCW9c0Ks8/s3GXPObmTogEFivk1A9EYDYUKJWWNEGUR456DA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F7",
+      "resultado": "validada",
+      "motivo": "APROBADA: crisoles, metal fundido y moldes registrados, traducidos y operativos sin errores",
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "8110c635398f7b6a8706f8b2f70159a29211b2762d39a4740634486c067632ef",
+      "definicion_sha256": "ea5e44d0e4029b2c64511db91ecffddb0eb0af9b7828be360cb6f6b285cf01f9",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F7-1.png",
+          "descripcion": "Crisol refractario calentándose sobre lava en vivo (Jade: 80 °C · tibio) junto a moldes de colada",
+          "fecha": "2027-01-01T08:49:23-06:00",
+          "commit": "c6c2a99eed241f537b74f441949f874a87e94624",
+          "sha256": "ce46989344cf031f2075836da353c1999fa195555e1a131947bf03acfd5241fa",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de CrucibleBlockEntity/MoldBlockEntity/MetalFundido, MetalFundidoTest 2/2 y prueba en vivo en Forge 1.20.1",
+        "resultado": "APROBADA: crisoles, metal fundido y moldes registrados, traducidos y operativos sin errores",
+        "commit": "c6c2a99eed241f537b74f441949f874a87e94624",
+        "fecha": "2027-01-01T08:49:23-06:00"
+      },
+      "firma": "w1LP1iFfgeDpFD37MiQXMJO5tLbUfE/362JwAW9XMgXNIrcgqjM++86Q3Hj6jLLDv+I4Alqd5Y5/4grMdlHQCA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F8",
+      "resultado": "validada",
+      "motivo": "APROBADA: ventana de forja, temple/revenido y protección con tenazas y guantes verificados",
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "101fa943a38efa2284d278c033444662e47354488718dafa41d2bc72839e9e94",
+      "definicion_sha256": "8f999f5041040ab6de3ddde804a8ac32fbe3858f1a74d5e21741c54957978359",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F8-1.png",
+          "descripcion": "Prueba en vivo de forja manual dentro de ventana térmica con martillo, tenazas y guantes",
+          "fecha": "2027-01-01T08:49:23-06:00",
+          "commit": "fef3cd1b8bf5bc544902d9b092f18f7dd6752094",
+          "sha256": "ffb643a340d7a6fb1238d435826cf03f1583064e2ca81c19c96fee98e48bae0b",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de VentanaForja/TratamientoAcero/ProteccionCalor, pruebas 4/4 y verificación en vivo de herramientas e ítems térmicos",
+        "resultado": "APROBADA: ventana de forja, temple/revenido y protección con tenazas y guantes verificados",
+        "commit": "fef3cd1b8bf5bc544902d9b092f18f7dd6752094",
+        "fecha": "2027-01-01T08:49:23-06:00"
+      },
+      "firma": "CLPmNNksBOV7c8GK049Ht+syz3IhtqgnIs18GZkb+RxGI1trIXkzvh3LEcKJxoiAGZ6zJus4u4LN8OG+nP7XDg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F9",
+      "resultado": "validada",
+      "motivo": "APROBADA: daño radiante real en vivo (letal sin protección junto a lava profunda) y mitigación por prendas y muro refractario",
+      "fecha": "2027-01-01T08:49:23-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "22caa9b574a16a7f7ffb08ef244ba9fa642e86d4571ede47cb0deab4f5667c7a",
+      "definicion_sha256": "cf966fc7db3291ca06a52ac35e47134cec049bd9f1784e1e25ea763bb1c728f8",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F9-1.png",
+          "descripcion": "Calor radiante junto a lava sin protección mostrando reducción de vida",
+          "fecha": "2027-01-01T08:49:23-06:00",
+          "commit": "2991bd1c28abf14949db92e593437b398d9bf562",
+          "sha256": "f7c82a01927dd11a70bb6eb151391d5b39b0031477c780290d7a3116110145f3",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F9-2.png",
+          "descripcion": "Misma fuente de lava con traje térmico (-80% daño radiante) mostrando protección efectiva",
+          "fecha": "2027-01-01T08:49:23-06:00",
+          "commit": "2991bd1c28abf14949db92e593437b398d9bf562",
+          "sha256": "30d796c677a84d7f37416792dcf66ba13139966a0b869f707ba5882613a132f4",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de RadiacionTermica/RadiacionEventos, RadiacionTermicaTest 5/5 y prueba en vivo en supervivencia junto a lava a 1,878 °C",
+        "resultado": "APROBADA: daño radiante real en vivo (letal sin protección junto a lava profunda) y mitigación por prendas y muro refractario",
+        "commit": "2991bd1c28abf14949db92e593437b398d9bf562",
+        "fecha": "2027-01-01T08:49:23-06:00"
+      },
+      "firma": "l2Yecu0ZinrEirZhQSU9EGsR3Hljo3tjji7K5KJINl575dpyNkdPZnnyoqVoxcScR8cZMd+2GBxcFMKfwzzODw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F10",
+      "resultado": "validada",
+      "motivo": "APROBADA: 20.00 TPS prom (mín 19.98), MSPT 7.52 ms prom (máx 20 ms), motor térmico 0.258 ms/paso, limpieza 514->14 activos",
+      "fecha": "2027-01-01T08:49:24-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "1e4bd583c169443c37243146044297fdfda99a593396a267a23d503ae7311673",
+      "definicion_sha256": "939c7cce7e3d3d77e86751bbd6d46b9ca66f52bbbb838432009d919a483c0ff1",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F10-1.png",
+          "descripcion": "Medición en vivo bajo carga (514 bloques activos + 1,000 pilas en barriles): 20.00 TPS, 6.91 ms MSPT, motor 0.270 ms/paso, 0 ítems tickeados en cofres",
+          "fecha": "2027-01-01T08:49:24-06:00",
+          "commit": "ea9d06b795a2b4aa22f3c609148639561524186a",
+          "sha256": "8f12848520f625524ebd4fb1e9c2cd4da49b1649330778e7587d409ecc6bf11c",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Medición propia en servidor dedicado Forge 1.20.1 durante 20 s con 500 bloques calientes + 1,000 pilas en barriles y limpieza posterior",
+        "resultado": "APROBADA: 20.00 TPS prom (mín 19.98), MSPT 7.52 ms prom (máx 20 ms), motor térmico 0.258 ms/paso, limpieza 514->14 activos",
+        "commit": "ea9d06b795a2b4aa22f3c609148639561524186a",
+        "fecha": "2027-01-01T08:49:24-06:00"
+      },
+      "firma": "Qz9lsc79pnbPej8irRL1RVsyQ6kDia6FgS5VHuBab+auK2XwlAI7/GB3Yezz+f673swz6Q62SuJAwjlAK4RzAQ=="
     }
   ]
 }

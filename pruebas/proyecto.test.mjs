@@ -24,7 +24,7 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel \(31-dic-2026\)</g) || []).length, 11);
   assert.ok(html.includes("potencia mecánica y la energía"));
   const vals = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "validaciones.json"), "utf8"));
-  assert.equal(vals.validaciones.length, 4);
+  assert.equal(vals.validaciones.length, 14);
   fs.rmSync(salida, { recursive: true, force: true });
 });
 
