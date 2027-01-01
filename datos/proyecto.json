@@ -25,7 +25,7 @@
   "pie": "Avance registrado por dev_mine (openbot-pm_vm); validación de mine (PM de los mods de Angel). Una fase solo cuenta como hecha cuando mine (PM de los mods de Angel) la verifica de principio a fin.",
   "repositorio": "https://github.com/angelaramiz/Mods",
   "titulo_decisiones": "Decisiones de Angel",
-  "leyenda_decisiones": "Las nueve primeras decisiones de diseño que Angel tomó el 31 de diciembre de 2026, entre las 8:25 y las 8:31 PM, y las tres decisiones sobre el convertidor Bessemer y el transporte de metal fundido que tomó ese mismo día a las 8:46 PM (hora de México). A las 8:49 PM del mismo día decidió agregar la Edad del Cobre (Calcolítico). A las 8:54 PM del mismo día tomó la decisión sobre la minería.",
+  "leyenda_decisiones": "Las nueve primeras decisiones de diseño que Angel tomó el 31 de diciembre de 2026, entre las 8:25 y las 8:31 PM, y las tres decisiones sobre el convertidor Bessemer y el transporte de metal fundido que tomó ese mismo día a las 8:46 PM (hora de México). A las 8:49 PM del mismo día decidió agregar la Edad del Cobre (Calcolítico). A las 8:54 PM del mismo día tomó la decisión sobre la minería. A las 9:06 PM del mismo día decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base.",
   "decisiones": [
     {
       "pregunta": "¿Mod aparte o dentro de ErosionFlow?",
@@ -109,6 +109,18 @@
       "pregunta": "¿Cómo se mina?",
       "recomendacion": "Minería con bloques normales de Minecraft: se descartan por completo los mini-bloques o voxels, tanto en mena como en roca, con cualquier herramienta.",
       "recomendado": "Bloques normales de Minecraft",
+      "estado": "Decidido por Angel (31-dic-2026)"
+    },
+    {
+      "pregunta": "¿Qué niveles de ladrillo refractario hay y cómo se desbloquean?",
+      "recomendacion": "Hay tres niveles. Nivel 1, ladrillo de arcilla refractaria (H9-F2): arcilla refractaria y chamota (ladrillo cocido triturado) en proporción 70/30, más agua; se moldea en un molde de madera, se seca durante aproximadamente 1 día de Minecraft y se cuece en un horno de ladrillos a unos 1,200 °C. Resiste unos 1,500 °C. Se usa en el bajo horno, el alto horno de ladrillo y los canales de colada. Llega en la Edad del Hierro y la era preindustrial (H9/H10). Nivel 2, ladrillo de sílice (H11-F2): cuarzo o arenisca molidos con alrededor de 2 % de cal, cocido a unos 1,450 °C en un horno más grande revestido con ladrillo de nivel 1. Resiste más de unos 1,600 °C. Se usa en los hornos de coque, el convertidor Bessemer y el techo del horno Siemens-Martin. Llega en la Revolución Industrial (H11) y se usa en el Acero (H12). Nivel 3, ladrillo de magnesita o dolomita (H12-F3): cocido a unos 1,600 °C en un horno industrial. Se usa en los revestimientos básicos para acero y en las fundiciones más calientes. Llega al final de la era del Acero y en la era Moderna. Bloqueos: el convertidor Bessemer (H12-F2) no se puede construir sin ladrillo de sílice, y el ladrillo de sílice no se puede fabricar sin un horno construido con ladrillo de nivel 1. Cada nivel requiere un horno hecho con el nivel anterior.",
+      "recomendado": "Tres niveles con desbloqueo progresivo",
+      "estado": "Decidido por Angel (31-dic-2026)"
+    },
+    {
+      "pregunta": "¿Cómo guardan sus datos los motores base para mantener el rendimiento?",
+      "recomendacion": "En todos los motores base, los datos se guardan por bloque y solo para bloques activos: la temperatura únicamente en los bloques calientes, el nivel de líquido en mB por cada bloque de canal o de tubería, y la contaminación por chunk. No hay voxels ni mini-bloques, de acuerdo con la decisión 14, de minar con bloques normales de Minecraft.",
+      "recomendado": "Datos solo de bloques activos",
       "estado": "Decidido por Angel (31-dic-2026)"
     }
   ]

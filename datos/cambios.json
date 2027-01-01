@@ -4252,6 +4252,267 @@
         "H16-F1-C2",
         "H16-F1"
       ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "agregar",
+      "id": "H9-F2",
+      "resumen": "Se añadió la fase H9-F2: Ladrillo refractario nivel 1: arcilla refractaria",
+      "detalle": [],
+      "afecta": [
+        "H9-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "agregar",
+      "id": "H11-F2",
+      "resumen": "Se añadió la fase H11-F2: Ladrillo refractario nivel 2: sílice",
+      "detalle": [],
+      "afecta": [
+        "H11-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "agregar",
+      "id": "H12-F3",
+      "resumen": "Se añadió la fase H12-F3: Ladrillo refractario nivel 3: magnesita o dolomita",
+      "detalle": [],
+      "afecta": [
+        "H12-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "editar",
+      "id": "H1-F5-C2",
+      "resumen": "Se modificó el criterio H1-F5-C2 (si H1-F5 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "El ladrillo refractario se hace desde arcilla y arena.",
+          "despues": "El ladrillo refractario tiene tres niveles, definidos en H9-F2 (arcilla refractaria), H11-F2 (sílice) y H12-F3 (magnesita o dolomita); H1 solo define sus datos comunes y no agrega una receta anterior a esas eras."
+        }
+      ],
+      "afecta": [
+        "H1-F5-C2",
+        "H1-F5"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "editar",
+      "id": "H3-F11-C3",
+      "resumen": "Se modificó el criterio H3-F11-C3 (si H3-F11 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Hay canales de colada: canales abiertos revestidos de ladrillo refractario, con pendiente hacia abajo, que llevan el metal de las salidas de los hornos y convertidores a los moldes o a los cucharones.",
+          "despues": "Hay canales de colada: canales abiertos revestidos de ladrillo de arcilla refractaria de nivel 1 (H9-F2), con pendiente hacia abajo, que llevan el metal de las salidas de los hornos y convertidores a los moldes o a los cucharones."
+        }
+      ],
+      "afecta": [
+        "H3-F11-C3",
+        "H3-F11"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "agregar",
+      "id": "H10-F1-C3",
+      "resumen": "Se añadió el criterio H10-F1-C3 a H10-F1",
+      "detalle": [],
+      "afecta": [
+        "H10-F1-C3",
+        "H10-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "editar",
+      "id": "H12-F2-C1",
+      "resumen": "Se modificó el criterio H12-F2-C1 (si H12-F2 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "El convertidor es un multibloque fijo de placas de acero remachadas con revestimiento refractario.",
+          "despues": "El convertidor es un multibloque fijo de placas de acero remachadas con revestimiento refractario de ladrillo de sílice de nivel 2 (H11-F2)."
+        }
+      ],
+      "afecta": [
+        "H12-F2-C1",
+        "H12-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "agregar",
+      "id": "H12-F2-C10",
+      "resumen": "Se añadió el criterio H12-F2-C10 a H12-F2",
+      "detalle": [],
+      "afecta": [
+        "H12-F2-C10",
+        "H12-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "editar",
+      "id": "H12-F2",
+      "resumen": "Se modificó la fase H12-F2 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "depende_de",
+          "antes": [
+            "H3-F11",
+            "H2-F3"
+          ],
+          "despues": [
+            "H3-F11",
+            "H2-F3",
+            "H11-F2"
+          ]
+        }
+      ],
+      "afecta": [
+        "H12-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "agregar",
+      "id": "H12-F1-C4",
+      "resumen": "Se añadió el criterio H12-F1-C4 a H12-F1",
+      "detalle": [],
+      "afecta": [
+        "H12-F1-C4",
+        "H12-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "agregar",
+      "id": "H15-F1-C3",
+      "resumen": "Se añadió el criterio H15-F1-C3 a H15-F1",
+      "detalle": [],
+      "afecta": [
+        "H15-F1-C3",
+        "H15-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "agregar",
+      "id": "H16-F2-C7",
+      "resumen": "Se añadió el criterio H16-F2-C7 a H16-F2",
+      "detalle": [],
+      "afecta": [
+        "H16-F2-C7",
+        "H16-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "editar",
+      "id": "H16-F2",
+      "resumen": "Se modificó la fase H16-F2 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "depende_de",
+          "antes": [
+            "H3-F11"
+          ],
+          "despues": [
+            "H3-F11",
+            "H11-F2"
+          ]
+        }
+      ],
+      "afecta": [
+        "H16-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:07-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "agregar",
+      "id": "H3-F10-C5",
+      "resumen": "Se añadió el criterio H3-F10-C5 a H3-F10",
+      "detalle": [],
+      "afecta": [
+        "H3-F10-C5",
+        "H3-F10"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:43-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "editar",
+      "id": "H1-F5-C2",
+      "resumen": "Se modificó el criterio H1-F5-C2 (si H1-F5 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "El ladrillo refractario tiene tres niveles, definidos en H9-F2 (arcilla refractaria), H11-F2 (sílice) y H12-F3 (magnesita o dolomita); H1 solo define sus datos comunes y no agrega una receta anterior a esas eras.",
+          "despues": "El ladrillo refractario se hace desde arcilla y arena."
+        }
+      ],
+      "afecta": [
+        "H1-F5-C2",
+        "H1-F5"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:07:43-06:00",
+      "quien": "Angel",
+      "motivo": "Angel decidió los tres niveles de ladrillo refractario y la regla de rendimiento de los motores base en la llamada del 31 dic 2026, 9:06 PM",
+      "accion": "editar",
+      "id": "H9-F2",
+      "resumen": "Se modificó la fase H9-F2 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "depende_de",
+          "antes": [
+            "H1-F5",
+            "H7-F5"
+          ],
+          "despues": [
+            "H7-F5"
+          ]
+        }
+      ],
+      "afecta": [
+        "H9-F2"
+      ]
     }
   ]
 }

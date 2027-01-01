@@ -14,14 +14,14 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   const html = fs.readFileSync(path.join(salida, "index.html"), "utf8");
   assert.match(html, /<title>Hoja de ruta — Multibloques modulares \(ErosionFlow\)<\/title>/);
   for (const n of ["Motor de materiales y aleaciones", "Motor de estructuras modulares", "Motor de temperatura real", "Motor de potencia mecánica y transmisión", "Edad de Piedra", "Conceptos futuros: por definir con Angel"]) assert.ok(html.includes(n), n);
-  assert.match(html, /0 de 61 fases hechas/);
+  assert.match(html, /0 de 64 fases hechas/);
   assert.doesNotMatch(html, /data-estado="hecha"/);
   const i = html.indexOf('id="decisiones"');
   assert.ok(i > 0 && i < html.indexOf('class="hitos"'), "las decisiones van antes de los hitos");
   assert.ok(html.slice(i, html.indexOf('class="hitos"')).includes("<h2 id=\"t-decisiones\">Decisiones de Angel</h2>"));
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Provisional</g) || []).length, 0);
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel</g) || []).length, 9);
-  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel \(31-dic-2026\)</g) || []).length, 5);
+  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel \(31-dic-2026\)</g) || []).length, 7);
   assert.ok(html.includes("potencia mecánica y la energía"));
   const vals = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "validaciones.json"), "utf8"));
   assert.equal(vals.validaciones.length, 0);
@@ -65,12 +65,12 @@ test("la hoja de ruta refleja las nueve decisiones de Angel", () => {
 
 test("la hoja de ruta refleja el convertidor Bessemer y el transporte de metal fundido", () => {
   const proyecto = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "proyecto.json"), "utf8"));
-  assert.equal(proyecto.decisiones.length, 14);
+  assert.equal(proyecto.decisiones.length, 16);
   for (const d of proyecto.decisiones.slice(9)) assert.equal(d.estado, "Decidido por Angel (31-dic-2026)", d.pregunta);
   assert.equal(proyecto.decisiones[13].recomendacion, "Minería con bloques normales de Minecraft: se descartan por completo los mini-bloques o voxels, tanto en mena como en roca, con cualquier herramienta.");
   const plan = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "ruta.json"), "utf8"));
   const casos = [
-    ["H3", "H3-F11", [/gravedad solo aplica a líquidos/i, /más altos a los más bajos/, /No hay un motor general de gravedad/, /canales de colada/i, /ladrillo refractario/]],
+    ["H3", "H3-F11", [/gravedad solo aplica a líquidos/i, /más altos a los más bajos/, /No hay un motor general de gravedad/, /canales de colada/i, /ladrillo.*refractari/]],
     ["H12", "H12-F2", [/multibloque fijo/, /boca superior/, /toberas/, /soplador movido a vapor/, /1,600 °C/, /frágil/, /válvula de sangrado lateral/, /redstone/, /escoria/, /ningún bloque real se mueve/]],
     ["H16", "H16-F2", [/tier refractario/, /tuberías metálicas normales se funden/, /tapa la tubería/, /aislamiento/, /romper el tapón/]]
   ];
@@ -111,4 +111,30 @@ test("la Edad del Cobre va entre Piedra y Bronce y desbloquea las tuberías de c
   } finally {
     fs.rmSync(salida, { recursive: true, force: true });
   }
+});
+
+test("la hoja de ruta refleja los tres niveles de ladrillo refractario y la regla de rendimiento", () => {
+  const proyecto = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "proyecto.json"), "utf8"));
+  const [ref, rend] = proyecto.decisiones.slice(14);
+  for (const d of [ref, rend]) assert.equal(d.estado, "Decidido por Angel (31-dic-2026)", d.pregunta);
+  assert.ok(ref.recomendacion.includes("70/30"));
+  assert.match(rend.recomendacion, /solo para bloques activos/);
+  const plan = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "ruta.json"), "utf8"));
+  const fase = id => {
+    for (const h of plan.hitos) for (const f of h.fases) if (f.id === id && !f.cancelada && !h.cancelado) return f;
+    throw new Error(id);
+  };
+  const texto = id => [fase(id).nombre, fase(id).logro, ...fase(id).criterios.filter(c => !c.cancelado).map(c => c.texto)].join(" ");
+  for (const [id, reglas] of [
+    ["H9-F2", [/70 %/, /chamota/, /molde de madera/, /1,200 °C/, /1,500 °C/, /bajo horno/, /canales de colada/]],
+    ["H11-F2", [/2 % de cal/, /1,450 °C/, /1,600 °C/, /hornos de coque/, /Bessemer/, /Siemens-Martin/]],
+    ["H12-F3", [/magnesita/, /dolomita/, /1,600 °C/, /horno industrial/, /H15/]],
+    ["H12-F2", [/no se puede construir sin ladrillo de sílice/]],
+    ["H16-F2", [/H11-F2/, /H12-F3/, /sílice/, /magnesita o dolomita/]],
+    ["H3-F10", [/bloques calientes/, /mB/, /por chunk/, /No hay voxels ni mini-bloques/]]
+  ]) for (const re of reglas) assert.match(texto(id), re, id);
+  assert.ok(fase("H11-F2").depende_de.includes("H9-F2"));
+  assert.ok(fase("H12-F3").depende_de.includes("H11-F2"));
+  assert.ok(fase("H12-F2").depende_de.includes("H11-F2"));
+  assert.ok(fase("H16-F2").depende_de.includes("H11-F2"));
 });

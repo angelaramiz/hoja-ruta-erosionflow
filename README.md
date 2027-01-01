@@ -39,7 +39,7 @@ La guía completa está en `COMO-USAR.md`.
 
 - Hitos 1 a 6 detallados: motores base de materiales y aleaciones, estructuras modulares, temperatura real (con gravedad solo para líquidos y canales de colada), procesos y recetas, potencia mecánica y transmisión, y contaminación.
 - Hitos 7, 18 y 8 detallados, en ese orden: Edad de Piedra (H7), Edad del Cobre o Calcolítico (H18) y Edad del Bronce (H8). El orden visible depende del campo orden; los ids no se renumeran.
-- Hitos 9 a 17 en esquema: eras restantes hasta la era moderna, integración opcional mediante capabilities y conceptos futuros. Ya están definidas las fases del convertidor Bessemer fijo (H12-F2) y de las tuberías de LinePipes del tier refractario (H16-F2).
+- Hitos 9 a 17 en esquema: eras restantes hasta la era moderna, integración opcional mediante capabilities y conceptos futuros. Ya están definidas las fases del convertidor Bessemer fijo (H12-F2) y de las tuberías de LinePipes del tier refractario (H16-F2). También están definidos los tres niveles de ladrillo refractario (H9-F2, H11-F2 y H12-F3).
 
 ## Parches menores
 

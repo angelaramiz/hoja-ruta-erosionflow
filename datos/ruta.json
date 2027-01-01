@@ -11,10 +11,10 @@
       "H6": 5,
       "H7": 6,
       "H8": 7,
-      "H9": 2,
+      "H9": 3,
       "H10": 2,
-      "H11": 2,
-      "H12": 3,
+      "H11": 3,
+      "H12": 4,
       "H13": 2,
       "H14": 2,
       "H15": 2,
@@ -49,8 +49,8 @@
       "H7-F1": 3,
       "H8-F1": 4,
       "H9-F1": 4,
-      "H10-F1": 3,
-      "H3-F10": 5,
+      "H10-F1": 4,
+      "H3-F10": 6,
       "H4-F2": 4,
       "H4-F3": 6,
       "H4-F4": 3,
@@ -71,20 +71,23 @@
       "H8-F4": 3,
       "H8-F5": 4,
       "H11-F1": 3,
-      "H12-F1": 4,
+      "H12-F1": 5,
       "H13-F1": 4,
       "H14-F1": 4,
-      "H15-F1": 3,
+      "H15-F1": 4,
       "H16-F1": 3,
       "H17-F1": 2,
       "H5-F7": 5,
       "H8-F6": 5,
       "H3-F11": 5,
-      "H12-F2": 10,
-      "H16-F2": 7,
+      "H12-F2": 11,
+      "H16-F2": 8,
       "H18-F1": 7,
       "H18-F2": 4,
-      "H18-F3": 5
+      "H18-F3": 5,
+      "H9-F2": 7,
+      "H11-F2": 8,
+      "H12-F3": 6
     }
   },
   "hitos": [
@@ -803,6 +806,11 @@
               "id": "H3-F10-C4",
               "orden": 4,
               "texto": "No hay una simulación física completa de la temperatura; se usan las fórmulas simples de calentamiento y enfriamiento."
+            },
+            {
+              "id": "H3-F10-C5",
+              "orden": 5,
+              "texto": "Regla de rendimiento de todos los motores base: los datos se guardan por bloque y solo para bloques activos. La temperatura de los bloques del mundo se guarda únicamente en los bloques calientes; el nivel de líquido se guarda en mB por cada bloque de canal o de tubería, y la contaminación por chunk (H6). No hay voxels ni mini-bloques, de acuerdo con la decisión de minería con bloques normales de Minecraft."
             }
           ],
           "origen": "Propuesta de diseño de mine para Angel"
@@ -831,7 +839,7 @@
             {
               "id": "H3-F11-C3",
               "orden": 3,
-              "texto": "Hay canales de colada: canales abiertos revestidos de ladrillo refractario, con pendiente hacia abajo, que llevan el metal de las salidas de los hornos y convertidores a los moldes o a los cucharones."
+              "texto": "Hay canales de colada: canales abiertos revestidos de ladrillo de arcilla refractaria de nivel 1 (H9-F2), con pendiente hacia abajo, que llevan el metal de las salidas de los hornos y convertidores a los moldes o a los cucharones."
             },
             {
               "id": "H3-F11-C4",
@@ -1673,6 +1681,49 @@
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
+        },
+        {
+          "id": "H9-F2",
+          "orden": 2,
+          "nombre": "Ladrillo refractario nivel 1: arcilla refractaria",
+          "logro": "El ladrillo de arcilla refractaria es el primer revestimiento refractario y resiste unos 1,500 °C.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H7-F5"
+          ],
+          "criterios": [
+            {
+              "id": "H9-F2-C1",
+              "orden": 1,
+              "texto": "El ladrillo de arcilla refractaria se desbloquea en la Edad del Hierro (H9) y se sigue usando en la era preindustrial (H10)."
+            },
+            {
+              "id": "H9-F2-C2",
+              "orden": 2,
+              "texto": "Se fabrica con 70 % de arcilla refractaria y 30 % de chamota (ladrillo cocido triturado), más agua."
+            },
+            {
+              "id": "H9-F2-C3",
+              "orden": 3,
+              "texto": "Se moldea en un molde de madera, se seca durante aproximadamente 1 día de Minecraft (20 minutos) y se cuece en un horno de ladrillos a unos 1,200 °C. Este primer horno se construye con ladrillos comunes de arcilla cocida."
+            },
+            {
+              "id": "H9-F2-C4",
+              "orden": 4,
+              "texto": "Resiste unos 1,500 °C."
+            },
+            {
+              "id": "H9-F2-C5",
+              "orden": 5,
+              "texto": "Se usa en el bajo horno (H9), el alto horno de ladrillo (H10) y los canales de colada (H3-F11)."
+            },
+            {
+              "id": "H9-F2-C6",
+              "orden": 6,
+              "texto": "Hay pruebas de la mezcla, el secado, la cocción, la resistencia al calor y el desbloqueo, y capturas del ladrillo y de su horno."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
@@ -1703,6 +1754,11 @@
               "id": "H10-F1-C2",
               "orden": 2,
               "texto": "El estilo visual de esta era usa madera con herrajes de hierro y ladrillo; se verifica con capturas en el juego."
+            },
+            {
+              "id": "H10-F1-C3",
+              "orden": 3,
+              "texto": "Al detallar este hito, la era preindustrial sigue usando el ladrillo de arcilla refractaria de nivel 1 (H9-F2), incluido el alto horno de ladrillo."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1739,6 +1795,54 @@
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
+        },
+        {
+          "id": "H11-F2",
+          "orden": 2,
+          "nombre": "Ladrillo refractario nivel 2: sílice",
+          "logro": "El ladrillo de sílice resiste más de unos 1,600 °C y solo se fabrica en un horno de ladrillo refractario de nivel 1.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H9-F2"
+          ],
+          "criterios": [
+            {
+              "id": "H11-F2-C1",
+              "orden": 1,
+              "texto": "El ladrillo de sílice se desbloquea en la Primera Revolución Industrial (H11) y se usa también en la era del Acero (H12)."
+            },
+            {
+              "id": "H11-F2-C2",
+              "orden": 2,
+              "texto": "Se fabrica con cuarzo o arenisca molidos y alrededor de 2 % de cal."
+            },
+            {
+              "id": "H11-F2-C3",
+              "orden": 3,
+              "texto": "Se cuece a unos 1,450 °C en un horno más grande revestido con ladrillo de arcilla refractaria de nivel 1 (H9-F2)."
+            },
+            {
+              "id": "H11-F2-C4",
+              "orden": 4,
+              "texto": "No se puede fabricar ladrillo de sílice sin ese horno de nivel 1; hay prueba del bloqueo."
+            },
+            {
+              "id": "H11-F2-C5",
+              "orden": 5,
+              "texto": "Resiste temperaturas mayores a unos 1,600 °C."
+            },
+            {
+              "id": "H11-F2-C6",
+              "orden": 6,
+              "texto": "Se usa en los hornos de coque (H11), el convertidor Bessemer (H12-F2) y el techo del horno Siemens-Martin (H12)."
+            },
+            {
+              "id": "H11-F2-C7",
+              "orden": 7,
+              "texto": "Hay pruebas de la receta, la cocción y la resistencia al calor, y capturas del ladrillo y de su horno."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
@@ -1774,6 +1878,11 @@
               "id": "H12-F1-C3",
               "orden": 3,
               "texto": "El estilo visual de esta era usa placas metálicas remachadas como las de LinePipes; se verifica con capturas en el juego."
+            },
+            {
+              "id": "H12-F1-C4",
+              "orden": 4,
+              "texto": "Al detallar este hito, el techo del horno Siemens-Martin usa ladrillo de sílice de nivel 2 (H11-F2), y los revestimientos básicos del final de la era usan ladrillo de magnesita o dolomita de nivel 3 (H12-F3)."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1786,13 +1895,14 @@
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [
             "H3-F11",
-            "H2-F3"
+            "H2-F3",
+            "H11-F2"
           ],
           "criterios": [
             {
               "id": "H12-F2-C1",
               "orden": 1,
-              "texto": "El convertidor es un multibloque fijo de placas de acero remachadas con revestimiento refractario."
+              "texto": "El convertidor es un multibloque fijo de placas de acero remachadas con revestimiento refractario de ladrillo de sílice de nivel 2 (H11-F2)."
             },
             {
               "id": "H12-F2-C2",
@@ -1833,6 +1943,49 @@
               "id": "H12-F2-C9",
               "orden": 9,
               "texto": "Hay pruebas del acero en su punto, del soplado excesivo y del soplado detenido antes de tiempo, y capturas del convertidor soplando y sacando el acero y la escoria."
+            },
+            {
+              "id": "H12-F2-C10",
+              "orden": 10,
+              "texto": "El convertidor Bessemer no se puede construir sin ladrillo de sílice; sin ese revestimiento el controlador no valida la estructura. Hay prueba del bloqueo."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H12-F3",
+          "orden": 3,
+          "nombre": "Ladrillo refractario nivel 3: magnesita o dolomita",
+          "logro": "El ladrillo de magnesita o dolomita reviste las instalaciones más calientes del final de la era del Acero y de la era Moderna.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H11-F2"
+          ],
+          "criterios": [
+            {
+              "id": "H12-F3-C1",
+              "orden": 1,
+              "texto": "El ladrillo de magnesita o dolomita se desbloquea al final de la era del Acero (H12) y se sigue usando en la era Moderna (H15)."
+            },
+            {
+              "id": "H12-F3-C2",
+              "orden": 2,
+              "texto": "Se cuece a unos 1,600 °C en un horno industrial construido con ladrillo de sílice de nivel 2 (H11-F2)."
+            },
+            {
+              "id": "H12-F3-C3",
+              "orden": 3,
+              "texto": "No se puede fabricar sin ese horno industrial de nivel 2; hay prueba del bloqueo."
+            },
+            {
+              "id": "H12-F3-C4",
+              "orden": 4,
+              "texto": "Se usa en los revestimientos básicos para acero y en las fundiciones más calientes."
+            },
+            {
+              "id": "H12-F3-C5",
+              "orden": 5,
+              "texto": "Hay pruebas de la cocción y del desbloqueo, y capturas del ladrillo y de su horno."
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
@@ -1942,6 +2095,11 @@
               "id": "H15-F1-C2",
               "orden": 2,
               "texto": "El estilo visual de esta era usa acabados más limpios y modernos que las placas metálicas industriales anteriores; se verifica con capturas en el juego."
+            },
+            {
+              "id": "H15-F1-C3",
+              "orden": 3,
+              "texto": "Al detallar este hito, la era Moderna sigue usando el ladrillo de magnesita o dolomita de nivel 3 (H12-F3) para los revestimientos básicos y las fundiciones más calientes."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1986,7 +2144,8 @@
           "logro": "LinePipes transporta metal fundido con tuberías de líquidos del tier refractario, que se pueden tapar si el metal se solidifica.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [
-            "H3-F11"
+            "H3-F11",
+            "H11-F2"
           ],
           "criterios": [
             {
@@ -2018,6 +2177,11 @@
               "id": "H16-F2-C6",
               "orden": 6,
               "texto": "Hay pruebas con y sin LinePipes, y pruebas de que una tubería normal se funde, de que la tubería refractaria transporta metal fundido, de que se tapa si se enfría y de que el tapón se puede romper."
+            },
+            {
+              "id": "H16-F2-C7",
+              "orden": 7,
+              "texto": "Las tuberías del tier refractario llevan revestimiento de ladrillo de sílice de nivel 2 (H11-F2) para el metal fundido, como el acero del convertidor Bessemer, y revestimiento de ladrillo de magnesita o dolomita de nivel 3 (H12-F3) para los metales más calientes y los procesos básicos de acero. Ninguna tubería refractaria se puede fabricar antes de desbloquear el ladrillo de su revestimiento; el ladrillo de nivel 1 no basta para este tier."
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
