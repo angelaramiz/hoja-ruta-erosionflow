@@ -445,6 +445,145 @@
         "fecha": "2027-01-01T08:49:24-06:00"
       },
       "firma": "Qz9lsc79pnbPej8irRL1RVsyQ6kDia6FgS5VHuBab+auK2XwlAI7/GB3Yezz+f673swz6Q62SuJAwjlAK4RzAQ=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H6-F1",
+      "resultado": "validada",
+      "motivo": "APROBADA: emisiones por combustible/proceso sin duplicación, migración H3->H6 intacta, es_mx sincronizado y ajustes F0 verificados",
+      "fecha": "2027-01-01T10:28:00-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "e9dbbc2eb210996fcbdcc6b5617def7cb6b5a11b9071f611dcc590192d168a06",
+      "definicion_sha256": "080a347a1b3e778123f3c8850747345aa883470c18c370329cfc8acd8b5c0058",
+      "capturas": [
+        {
+          "archivo": "capturas/H6-F1-1.png",
+          "descripcion": "H6-F0: BellowsBlock con noOcclusion sin parche de cielo bajo el bloque en Forge 1.20.1 (es_mx)",
+          "fecha": "2027-01-01T10:28:00-06:00",
+          "commit": "ef8b5e1d2ba7f24f908267c8e3b65cf7e62ca29a",
+          "sha256": "4bd9f25dd49dae467f9ad8d9e7397f7d0b5cd4e3711559ee2852bd338d31ef63",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H6-F1-2.png",
+          "descripcion": "H6-F1: horno encendido emitiendo y consulta /erosionflow contaminacion mostrando emisores activos y desglose por gas",
+          "fecha": "2027-01-01T10:28:00-06:00",
+          "commit": "ef8b5e1d2ba7f24f908267c8e3b65cf7e62ca29a",
+          "sha256": "281a60ba6f0645fda85b64b4efc712e0a62cdb0d52a99ecc23191e9c4cde8a03",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de H6-F0 (de7f491) y H6-F1 (ef8b5e1), migración en vivo de mundo guardado con H3 (39 bloques activos preservados, 0 errores), EmisionesTest 9/9 y prueba en vivo",
+        "resultado": "APROBADA: emisiones por combustible/proceso sin duplicación, migración H3->H6 intacta, es_mx sincronizado y ajustes F0 verificados",
+        "commit": "ef8b5e1d2ba7f24f908267c8e3b65cf7e62ca29a",
+        "fecha": "2027-01-01T10:28:00-06:00"
+      },
+      "firma": "fjiu5ouq27MOO/FsDtFXplM04EXRz1vCYGCewC5nQy1o1emh1w4sxNwG+kdTBkklA8und36SILoakf4FK3daAA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H6-F2",
+      "resultado": "validada",
+      "motivo": "APROBADA: datos solo por chunk contaminado (sin escaneo del mundo), dispersión por viento y recuperación natural verificadas",
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "7e2dd0dc369e314ee557ca19a9c490168d71058899cb89a04b6c4099d14f25dc",
+      "definicion_sha256": "b98a0c23ea484c9db91b3b7f77c2e3e58ee3ebe142b51c4118fa3fab20430c56",
+      "capturas": [
+        {
+          "archivo": "capturas/H6-F2-1.png",
+          "descripcion": "H6-F2: acumulación por chunk y viento activo (0° E, fuerza 0.90) con dispersión verificada hacia chunk vecino [8,7] y limpieza natural",
+          "fecha": "2027-01-01T10:28:01-06:00",
+          "commit": "d9844de2d4f777772ba97a8ab17b71f2d23de40f",
+          "sha256": "281a60ba6f0645fda85b64b4efc712e0a62cdb0d52a99ecc23191e9c4cde8a03",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de DispersionViento/Viento/Recuperacion, pruebas 452/452 y prueba en vivo de dispersión por viento hacia chunk vecino [8,7] (CO2 0->1)",
+        "resultado": "APROBADA: datos solo por chunk contaminado (sin escaneo del mundo), dispersión por viento y recuperación natural verificadas",
+        "commit": "d9844de2d4f777772ba97a8ab17b71f2d23de40f",
+        "fecha": "2027-01-01T10:28:01-06:00"
+      },
+      "firma": "7fQlgwSLib87SyMlUmxvTvfsDufB/TSV8RwkJR2B8CSs6YbJj9pKQ+K/mq8bGhOxqpeWe/Emu/DhyHGmGq5ZCA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H6-F3",
+      "resultado": "validada",
+      "motivo": "APROBADA: chimeneas dispersan sin destruir contaminación, filtros remueven con subproductos y se detienen al llenarse, texturas 32x32 limpias",
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "ea429bf771d3ead5e813288f6d4266491a43a93a6d1acb148bc79d308b19b20a",
+      "definicion_sha256": "eb8f3a212b0bf731a878ccfba6110e8ed91f853402d66be935b7230d22750aaf",
+      "capturas": [
+        {
+          "archivo": "capturas/H6-F3-1.png",
+          "descripcion": "H6-F3: chimeneas de ladrillo/refractarios y filtros de ceniza y azufre en pixel art 32x32 con lectura Jade en vivo",
+          "fecha": "2027-01-01T10:28:01-06:00",
+          "commit": "126e2ea5dc922c029ec845b72d18fda48859b334",
+          "sha256": "281a60ba6f0645fda85b64b4efc712e0a62cdb0d52a99ecc23191e9c4cde8a03",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de chimeneas y filtros (FiltrosTest 6/6, RecursosH6F3Test), auditoría 32x32 (51 ítems y 97 bloques, 0 upscales) y verificación visual en vivo",
+        "resultado": "APROBADA: chimeneas dispersan sin destruir contaminación, filtros remueven con subproductos y se detienen al llenarse, texturas 32x32 limpias",
+        "commit": "126e2ea5dc922c029ec845b72d18fda48859b334",
+        "fecha": "2027-01-01T10:28:01-06:00"
+      },
+      "firma": "FNEygLokGVQrC5x/Y4nlrdJ+QOXP/Cy0XnoaVX6nEC30zXfpU18yrFMNCpBqzVXUQOwpySuf60Yhb0343s2ABw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H6-F4",
+      "resultado": "validada",
+      "motivo": "APROBADA: efectos configurables verificados y rendimiento en vivo 20.00 TPS prom (mín 19.98), 5.66 ms MSPT prom (máx 18 ms), motor contaminación 0.0342 ms/paso",
+      "fecha": "2027-01-01T10:28:02-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "5ddf21e5f3d342a99110a2a6606ff605106901c2d3d992c1fddff1f342179b7e",
+      "definicion_sha256": "4e120158b5f1a2984396666aa215b84c0e692d83ddb75a63720aaa5b88feba9f",
+      "capturas": [
+        {
+          "archivo": "capturas/H6-F4-1.png",
+          "descripcion": "H6-F4: neblina y hojas pardas con contaminación baja (reversible al limpiar)",
+          "fecha": "2027-01-01T10:28:02-06:00",
+          "commit": "a46365f3f2ea7bdfca87d5bd1ca491571f4f3262",
+          "sha256": "b23bce5946c7f289fa72eafecf4589d52748419d59155f1f75d6505f53532e8c",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H6-F4-2.png",
+          "descripcion": "H6-F4: lluvia ácida a alta contaminación (tier 2) dañando cultivos y bloques",
+          "fecha": "2027-01-01T10:28:02-06:00",
+          "commit": "a46365f3f2ea7bdfca87d5bd1ca491571f4f3262",
+          "sha256": "4ed05683154b9079a2f5698e8cf625156489a025a392c89a4118c43c2bf08e45",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H6-F4-3.png",
+          "descripcion": "H6-F4: jugador en aire muy contaminado (tier 2) protegido con máscara de respiración",
+          "fecha": "2027-01-01T10:28:02-06:00",
+          "commit": "a46365f3f2ea7bdfca87d5bd1ca491571f4f3262",
+          "sha256": "139775d71399131491555f3f5453358277cf6dd66f2e2f46c03787a0a77a53bc",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de efectos configurables en EFConfig, EfectosTest 8/8 y medición propia en vivo (20 s, 101 emisores + 232 chunks contaminados + 539 bloques calientes + 1,000 pilas)",
+        "resultado": "APROBADA: efectos configurables verificados y rendimiento en vivo 20.00 TPS prom (mín 19.98), 5.66 ms MSPT prom (máx 18 ms), motor contaminación 0.0342 ms/paso",
+        "commit": "a46365f3f2ea7bdfca87d5bd1ca491571f4f3262",
+        "fecha": "2027-01-01T10:28:02-06:00"
+      },
+      "firma": "L4CmVm0CCVJGrqvdpULmy+VYb9qnuDPzkdsnAbgpV5MD3yeDE+MncgWiR+jrRufkIx5okIoSez4mUuMhFz+fCQ=="
     }
   ]
 }

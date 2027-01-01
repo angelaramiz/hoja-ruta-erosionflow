@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T08:49:24-06:00",
+  "actualizado": "2027-01-01T10:28:02-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -259,6 +259,82 @@
         "pruebas": "RendimientoTest 2/2, IndependenceTest 3/3, RecipeDocsTest 1/1 (suite total 388/388)"
       },
       "fecha": "2027-01-01T08:49:24-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H6-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H6-F1-C1",
+        "H6-F1-C2"
+      ],
+      "nota": "Emisión por proceso y combustible (hornos, calderas, crisoles, fogatas), migración de atmósfera guardada sin pérdida de datos, API emitir() para hitos futuros, Jade y /erosionflow contaminacion; incluye ajustes H6-F0 (de7f491: BellowsBlock noOcclusion y etiquetas es_mx en /erosionflow lava y temperatura mano)",
+      "evidencia": {
+        "rama": "main",
+        "commit": "ef8b5e1d2ba7f24f908267c8e3b65cf7e62ca29a",
+        "dictamen": "c-myd4517z-4bd2-r1-H6-F1",
+        "pruebas": "EmisionesTest 9/9, AtmosphereStorageTest 10/10, H6F0Test, IndependenceTest 3/3, RecipeDocsTest 1/1 (suite total 452/452)"
+      },
+      "fecha": "2027-01-01T10:28:00-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H6-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H6-F2-C1",
+        "H6-F2-C2",
+        "H6-F2-C3",
+        "H6-F2-C4",
+        "H6-F2-C5"
+      ],
+      "nota": "Acumulación por chunk solo en chunks con contaminación, viento por dimensión con dispersión a chunks vecinos y recuperación natural lenta",
+      "evidencia": {
+        "rama": "main",
+        "commit": "d9844de2d4f777772ba97a8ab17b71f2d23de40f",
+        "dictamen": "c-myd4517z-4bd2-r1-H6-F2",
+        "pruebas": "DispersionVientoTest 6/6, VientoTest 3/3, RecuperacionTest, SincronizacionAireTest, IndependenceTest 3/3, RecipeDocsTest 1/1 (452/452)"
+      },
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H6-F3": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H6-F3-C1",
+        "H6-F3-C2",
+        "H6-F3-C3",
+        "H6-F3-C4",
+        "H6-F3-C5"
+      ],
+      "nota": "Chimeneas (ladrillo, arcilla refractaria, sílice, magnesita) que solo dispersan a mayor altura y filtros de ceniza/azufre que retienen contaminantes, dejan subproductos y dejan de filtrar al llenarse; texturas 32x32",
+      "evidencia": {
+        "rama": "main",
+        "commit": "126e2ea5dc922c029ec845b72d18fda48859b334",
+        "dictamen": "c-myd4517z-4bd2-r1-H6-F3",
+        "pruebas": "FiltrosTest 6/6, HumosTest, RecursosH6F3Test, Texturas32Test 3/3, IndependenceTest 3/3, RecipeDocsTest 1/1 (452/452)"
+      },
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H6-F4": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H6-F4-C1",
+        "H6-F4-C2",
+        "H6-F4-C3",
+        "H6-F4-C4"
+      ],
+      "nota": "Efectos configurables (neblina, hojas pardas reversibles, lluvia ácida solo a alta contaminación, daño al jugador y máscara protectora) y rendimiento bajo carga (101 emisores activos + 232 chunks contaminados + 539 bloques calientes)",
+      "evidencia": {
+        "rama": "main",
+        "commit": "a46365f3f2ea7bdfca87d5bd1ca491571f4f3262",
+        "dictamen": "c-myd4517z-4bd2-r1-H6-F4",
+        "pruebas": "EfectosTest 8/8, RecursosH6F4Test, IndependenceTest 3/3, RecipeDocsTest 1/1 (suite total 452/452)"
+      },
+      "fecha": "2027-01-01T10:28:02-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
@@ -629,6 +705,126 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H3-F10",
       "texto": "H3-F10: criterio cumplido H3-F10-C5."
+    },
+    {
+      "fecha": "2027-01-01T10:28:00-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F1",
+      "texto": "H6-F1: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T10:28:00-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F1",
+      "texto": "H6-F1: criterio cumplido H6-F1-C1."
+    },
+    {
+      "fecha": "2027-01-01T10:28:00-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F1",
+      "texto": "H6-F1: criterio cumplido H6-F1-C2."
+    },
+    {
+      "fecha": "2027-01-01T10:28:00-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F2",
+      "texto": "H6-F2: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T10:28:00-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F2",
+      "texto": "H6-F2: criterio cumplido H6-F2-C1."
+    },
+    {
+      "fecha": "2027-01-01T10:28:00-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F2",
+      "texto": "H6-F2: criterio cumplido H6-F2-C2."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F2",
+      "texto": "H6-F2: criterio cumplido H6-F2-C3."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F2",
+      "texto": "H6-F2: criterio cumplido H6-F2-C4."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F2",
+      "texto": "H6-F2: criterio cumplido H6-F2-C5."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F3",
+      "texto": "H6-F3: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F3",
+      "texto": "H6-F3: criterio cumplido H6-F3-C1."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F3",
+      "texto": "H6-F3: criterio cumplido H6-F3-C2."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F3",
+      "texto": "H6-F3: criterio cumplido H6-F3-C3."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F3",
+      "texto": "H6-F3: criterio cumplido H6-F3-C4."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F3",
+      "texto": "H6-F3: criterio cumplido H6-F3-C5."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F4",
+      "texto": "H6-F4: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F4",
+      "texto": "H6-F4: criterio cumplido H6-F4-C1."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F4",
+      "texto": "H6-F4: criterio cumplido H6-F4-C2."
+    },
+    {
+      "fecha": "2027-01-01T10:28:01-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F4",
+      "texto": "H6-F4: criterio cumplido H6-F4-C3."
+    },
+    {
+      "fecha": "2027-01-01T10:28:02-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H6-F4",
+      "texto": "H6-F4: criterio cumplido H6-F4-C4."
     }
   ]
 }
