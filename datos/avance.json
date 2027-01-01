@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T10:28:02-06:00",
+  "actualizado": "2027-01-01T14:16:59-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -335,6 +335,89 @@
         "pruebas": "EfectosTest 8/8, RecursosH6F4Test, IndependenceTest 3/3, RecipeDocsTest 1/1 (suite total 452/452)"
       },
       "fecha": "2027-01-01T10:28:02-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H18-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H18-F1-C1",
+        "H18-F1-C2",
+        "H18-F1-C3",
+        "H18-F1-C4",
+        "H18-F1-C5",
+        "H18-F1-C6",
+        "H18-F1-C7"
+      ],
+      "nota": "Pila de carbonizacion produce 4 carbones a multiplicadorTiempo=1; horno de arcilla con fuelle llega a 1083-1085 C y produce cobre fundido; revestimiento se desgasta (10/16, agrietado=1) y se reviste con arcilla (desgaste 0). Pila sobrevive recarga de chunk y reinicio.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "8be6e2113e2a8242b758133b4429e1f9e2b7fb5f",
+        "dictamen": "c-myd7obo7-f126-r2-H18-F1",
+        "pruebas": "497/497 pruebas, 85 suites; fix StackOverflow en CarbonizationPileBlockEntity (onLoad + TickTask)"
+      },
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H18-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H18-F2-C1",
+        "H18-F2-C2",
+        "H18-F2-C3",
+        "H18-F2-C4",
+        "H18-F2-C5"
+      ],
+      "nota": "Colada en moldes abiertos, piedra de afilar y herramientas de cobre verificadas en vivo en ronda 1 y sin cambios en ronda 2",
+      "evidencia": {
+        "rama": "main",
+        "commit": "5ea3855d7bdbb722f34805e99e69127aed24f174",
+        "dictamen": "c-myd7obo7-f126-r2-H18-F2",
+        "pruebas": "497/497; AtributosHerramientas cobre mas blando que bronce"
+      },
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H18-F4": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H18-F4-C1",
+        "H18-F4-C2",
+        "H18-F4-C3",
+        "H18-F4-C4"
+      ],
+      "nota": "Mineria de cobre, malaquita, cobre nativo, mancha superficial, roca fracturada y cuaderno de rocas verificados en vivo; sin voxels ni derrumbes",
+      "evidencia": {
+        "rama": "main",
+        "commit": "c5086b21657de96902ac0e4bf9160df8c5772dc0",
+        "dictamen": "c-myd7obo7-f126-r2-H18-F4",
+        "pruebas": "497/497; menas ligadas a roca anfitriona, grados e indicadores"
+      },
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H18-F5": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H18-F5-C1",
+        "H18-F5-C2",
+        "H18-F5-C3",
+        "H18-F5-C4",
+        "H18-F5-C5",
+        "H18-F5-C6",
+        "H18-F5-C7"
+      ],
+      "nota": "Estructura valida altura 5/10 carga 5/64; altura 11 invalida por altura; carga 72 invalida por carga; 360 C invalida por temperatura. cargar_h18 sin crash. 60 s: 20.00 TPS / 5.95 ms MSPT.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "95d167f4647eb47e4f1143c360c8d74bff6a86d2",
+        "dictamen": "c-myd7obo7-f126-r2-H18-F5",
+        "pruebas": "497/497; limites cobre altura 10, carga 64, 300 C"
+      },
+      "fecha": "2027-01-01T14:16:59-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
@@ -825,6 +908,168 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H6-F4",
       "texto": "H6-F4: criterio cumplido H6-F4-C4."
+    },
+    {
+      "fecha": "2027-01-01T14:16:57-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F1",
+      "texto": "H18-F1: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T14:16:57-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F1",
+      "texto": "H18-F1: criterio cumplido H18-F1-C1."
+    },
+    {
+      "fecha": "2027-01-01T14:16:57-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F1",
+      "texto": "H18-F1: criterio cumplido H18-F1-C2."
+    },
+    {
+      "fecha": "2027-01-01T14:16:57-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F1",
+      "texto": "H18-F1: criterio cumplido H18-F1-C3."
+    },
+    {
+      "fecha": "2027-01-01T14:16:57-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F1",
+      "texto": "H18-F1: criterio cumplido H18-F1-C4."
+    },
+    {
+      "fecha": "2027-01-01T14:16:57-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F1",
+      "texto": "H18-F1: criterio cumplido H18-F1-C5."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F1",
+      "texto": "H18-F1: criterio cumplido H18-F1-C6."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F1",
+      "texto": "H18-F1: criterio cumplido H18-F1-C7."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F2",
+      "texto": "H18-F2: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F2",
+      "texto": "H18-F2: criterio cumplido H18-F2-C1."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F2",
+      "texto": "H18-F2: criterio cumplido H18-F2-C2."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F2",
+      "texto": "H18-F2: criterio cumplido H18-F2-C3."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F2",
+      "texto": "H18-F2: criterio cumplido H18-F2-C4."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F2",
+      "texto": "H18-F2: criterio cumplido H18-F2-C5."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F4",
+      "texto": "H18-F4: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F4",
+      "texto": "H18-F4: criterio cumplido H18-F4-C1."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F4",
+      "texto": "H18-F4: criterio cumplido H18-F4-C2."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F4",
+      "texto": "H18-F4: criterio cumplido H18-F4-C3."
+    },
+    {
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F4",
+      "texto": "H18-F4: criterio cumplido H18-F4-C4."
+    },
+    {
+      "fecha": "2027-01-01T14:16:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F5",
+      "texto": "H18-F5: nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T14:16:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F5",
+      "texto": "H18-F5: criterio cumplido H18-F5-C1."
+    },
+    {
+      "fecha": "2027-01-01T14:16:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F5",
+      "texto": "H18-F5: criterio cumplido H18-F5-C2."
+    },
+    {
+      "fecha": "2027-01-01T14:16:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F5",
+      "texto": "H18-F5: criterio cumplido H18-F5-C3."
+    },
+    {
+      "fecha": "2027-01-01T14:16:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F5",
+      "texto": "H18-F5: criterio cumplido H18-F5-C4."
+    },
+    {
+      "fecha": "2027-01-01T14:16:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F5",
+      "texto": "H18-F5: criterio cumplido H18-F5-C5."
+    },
+    {
+      "fecha": "2027-01-01T14:16:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F5",
+      "texto": "H18-F5: criterio cumplido H18-F5-C6."
+    },
+    {
+      "fecha": "2027-01-01T14:16:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H18-F5",
+      "texto": "H18-F5: criterio cumplido H18-F5-C7."
     }
   ]
 }

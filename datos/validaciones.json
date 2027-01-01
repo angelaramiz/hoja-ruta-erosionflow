@@ -584,6 +584,145 @@
         "fecha": "2027-01-01T10:28:02-06:00"
       },
       "firma": "L4CmVm0CCVJGrqvdpULmy+VYb9qnuDPzkdsnAbgpV5MD3yeDE+MncgWiR+jrRufkIx5okIoSez4mUuMhFz+fCQ=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H18-F1",
+      "resultado": "validada",
+      "motivo": "APROBADA: crash de la pila corregido, carbonizacion, 1085 C, desgaste y revestimiento verificados en vivo",
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "df82a5646135b5c2903a1600007322a02dc9d2f57c2c428ea6cf339e2604d03a",
+      "definicion_sha256": "a5348e527bd3c312d765a3e73b32ad10311a2774651dadd7e12edef93603e301",
+      "capturas": [
+        {
+          "archivo": "capturas/H18-F1-1.png",
+          "descripcion": "H18-F1: horno de arcilla con fuelle, Jade 1,079 C, objetivo 1,085 C, max 1,085 C",
+          "fecha": "2027-01-01T14:16:58-06:00",
+          "commit": "8be6e2113e2a8242b758133b4429e1f9e2b7fb5f",
+          "sha256": "0c9cfa9df6698864de64a479258af99dcf3e34d4070ecce57d0faca491de7204",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H18-F1-2.png",
+          "descripcion": "H18-F1: pila de carbonizacion tras completar a tiempo normal; 4 carbones recogidos",
+          "fecha": "2027-01-01T14:16:58-06:00",
+          "commit": "8be6e2113e2a8242b758133b4429e1f9e2b7fb5f",
+          "sha256": "dabfd9fd75fa40bf0d0d9061e53401921eebbe6b523ff5b115e726a200c32cef",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H18-F1-3.png",
+          "descripcion": "H18-F1: horno revestido de nuevo con arcilla, 0 ciclos de desgaste",
+          "fecha": "2027-01-01T14:16:58-06:00",
+          "commit": "8be6e2113e2a8242b758133b4429e1f9e2b7fb5f",
+          "sha256": "8d9ea1ce289e05eca1c49df5c7c6f91d40d9eeaf21d999cbca111beaa4d69524",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "E2E en servidor dedicado Forge 1.20.1 con jar final 0.2.0.177, multiplicadorTiempo=1",
+        "resultado": "APROBADA: crash de la pila corregido, carbonizacion, 1085 C, desgaste y revestimiento verificados en vivo",
+        "commit": "8be6e2113e2a8242b758133b4429e1f9e2b7fb5f",
+        "fecha": "2027-01-01T14:16:58-06:00"
+      },
+      "firma": "OzbJ1jP6xaijifH3AlUrSOpjPdPo+dLirUmkL9gAHi0bbWudlFfFa0TsHVW8Y8/4+zvVYPaAmYTsfcjJ8ZTaAA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H18-F2",
+      "resultado": "validada",
+      "motivo": "APROBADA: colada y herramientas de cobre, mas blandas que bronce",
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "ed484fee9293307bebb10ff73d359245a5c607955e4e2b310e196899ad2ff66f",
+      "definicion_sha256": "c1b71954701e2fd1df9f249b73e7d415dff86e1515baa7e90d5128d8e7442aaf",
+      "capturas": [
+        {
+          "archivo": "capturas/H18-F2-1.png",
+          "descripcion": "H18-F2: molde abierto para barras, piedra de afilar y herramientas de cobre 32x32",
+          "fecha": "2027-01-01T14:16:58-06:00",
+          "commit": "5ea3855d7bdbb722f34805e99e69127aed24f174",
+          "sha256": "cfdc881178af6ec203dfacb7dde1a65ec476bb551eff376906ad3a8d428317ff",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Revision de codigo y captura en vivo es_mx",
+        "resultado": "APROBADA: colada y herramientas de cobre, mas blandas que bronce",
+        "commit": "5ea3855d7bdbb722f34805e99e69127aed24f174",
+        "fecha": "2027-01-01T14:16:58-06:00"
+      },
+      "firma": "8Jatodqh8vIoP2Ca4CfABw3Xa1EhAVpNSHu5/uwZgdXb6qZZ8v2TdSWd3/6Om6nr2rvvDWXpFqcaz2M838ZgCA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H18-F4",
+      "resultado": "validada",
+      "motivo": "APROBADA: mineria de cobre con grados, indicadores y fractura por fuego acotada",
+      "fecha": "2027-01-01T14:16:58-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "6547532bce1e418b2dd1682f085d05967a78f7e8cf670c56be9aa7288aa5efe7",
+      "definicion_sha256": "c13ee968ade73e3810c53775b38deaadfafaddd40d00ef80ddae3c49b1f9db3e",
+      "capturas": [
+        {
+          "archivo": "capturas/H18-F4-1.png",
+          "descripcion": "H18-F4: menas de cobre, mancha de malaquita, roca fracturada y cuaderno de rocas",
+          "fecha": "2027-01-01T14:16:58-06:00",
+          "commit": "c5086b21657de96902ac0e4bf9160df8c5772dc0",
+          "sha256": "ecf73512968fe791bc319c313db65ebe280073b0b8f7b942acbe0ee40147a524",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Revision de codigo y captura en vivo",
+        "resultado": "APROBADA: mineria de cobre con grados, indicadores y fractura por fuego acotada",
+        "commit": "c5086b21657de96902ac0e4bf9160df8c5772dc0",
+        "fecha": "2027-01-01T14:16:58-06:00"
+      },
+      "firma": "R1WMCNGbY9kzsxPxUkYv0TUGl9UvAtDuC3TwEhqdPjIu69l5R2vdpy2U1Ta/bh2lbV5lzrvNDTw51M24qJ0eDw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H18-F5",
+      "resultado": "validada",
+      "motivo": "APROBADA: limites de marcos de cobre aplicados en vivo y rendimiento 20 TPS",
+      "fecha": "2027-01-01T14:16:59-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "cb26a24a064781663da2831023fb7563e1ad203cef50540c8b89a011aef01a46",
+      "definicion_sha256": "0938cc368cb1a3267f88f75b1bbc021a31b466c22e24d82e38a3ab76ef1b894a",
+      "capturas": [
+        {
+          "archivo": "capturas/H18-F5-1.png",
+          "descripcion": "H18-F5: estructura valida, altura 5/10, carga 5/64, temp 273/300 C",
+          "fecha": "2027-01-01T14:16:59-06:00",
+          "commit": "95d167f4647eb47e4f1143c360c8d74bff6a86d2",
+          "sha256": "96e3f02e991ac000a929d7feecae81f2b40f7e806bfa9ddf423fc849541cea98",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H18-F5-2.png",
+          "descripcion": "H18-F5: carga de rendimiento H18 con hornos, pilas y torres de marcos de cobre, sin crash",
+          "fecha": "2027-01-01T14:16:59-06:00",
+          "commit": "95d167f4647eb47e4f1143c360c8d74bff6a86d2",
+          "sha256": "a70667f3be054193cbd7e5d6d1440cf3a9fad354e48b9f7f82dd31cbb45a05c6",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "E2E dedicado con jar final y medicion propia de 60 s bajo carga",
+        "resultado": "APROBADA: limites de marcos de cobre aplicados en vivo y rendimiento 20 TPS",
+        "commit": "95d167f4647eb47e4f1143c360c8d74bff6a86d2",
+        "fecha": "2027-01-01T14:16:59-06:00"
+      },
+      "firma": "1mRykQhyFJkaiXl3QGPRJYF63j6r1Bb3isoZPjDfLljUDV4iU6q+759hN2hI5LbWEcOokIaW9flTR3arpFfYCg=="
     }
   ]
 }
