@@ -5153,6 +5153,117 @@
         "H16-F2-C8",
         "H16-F2"
       ]
+    },
+    {
+      "fecha": "2026-12-31T21:44:58-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó el 31 dic 2026 a las 9:43 PM el autocrafteo físico por estaciones y por era",
+      "accion": "agregar",
+      "id": "H7-F1-C4",
+      "resumen": "Se añadió el criterio H7-F1-C4 a H7-F1",
+      "detalle": [],
+      "afecta": [
+        "H7-F1-C4",
+        "H7-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:44:58-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó el 31 dic 2026 a las 9:43 PM el autocrafteo físico por estaciones y por era",
+      "accion": "agregar",
+      "id": "H18-F2-C5",
+      "resumen": "Se añadió el criterio H18-F2-C5 a H18-F2",
+      "detalle": [],
+      "afecta": [
+        "H18-F2-C5",
+        "H18-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:44:58-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó el 31 dic 2026 a las 9:43 PM el autocrafteo físico por estaciones y por era",
+      "accion": "agregar",
+      "id": "H8-F8",
+      "resumen": "Se añadió la fase H8-F8: Martinete y estampado de bronce",
+      "detalle": [],
+      "afecta": [
+        "H8-F8"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:44:59-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó el 31 dic 2026 a las 9:43 PM el autocrafteo físico por estaciones y por era",
+      "accion": "agregar",
+      "id": "H9-F4",
+      "resumen": "Se añadió la fase H9-F4: Martinete y estampado de hierro",
+      "detalle": [],
+      "afecta": [
+        "H9-F4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:44:59-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó el 31 dic 2026 a las 9:43 PM el autocrafteo físico por estaciones y por era",
+      "accion": "agregar",
+      "id": "H10-F2",
+      "resumen": "Se añadió la fase H10-F2: Estaciones sobre eje de transmisión",
+      "detalle": [],
+      "afecta": [
+        "H10-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:44:59-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó el 31 dic 2026 a las 9:43 PM el autocrafteo físico por estaciones y por era",
+      "accion": "agregar",
+      "id": "H11-F3",
+      "resumen": "Se añadió la fase H11-F3: Prensa de moldes a vapor",
+      "detalle": [],
+      "afecta": [
+        "H11-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:44:59-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó el 31 dic 2026 a las 9:43 PM el autocrafteo físico por estaciones y por era",
+      "accion": "agregar",
+      "id": "H12-F4",
+      "resumen": "Se añadió la fase H12-F4: Línea de transferencia con tarjetas perforadas",
+      "detalle": [],
+      "afecta": [
+        "H12-F4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:44:59-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó el 31 dic 2026 a las 9:43 PM el autocrafteo físico por estaciones y por era",
+      "accion": "agregar",
+      "id": "H13-F2",
+      "resumen": "Se añadió la fase H13-F2: Línea de ensamblaje eléctrica",
+      "detalle": [],
+      "afecta": [
+        "H13-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:44:59-06:00",
+      "quien": "Angel",
+      "motivo": "Angel aprobó el 31 dic 2026 a las 9:43 PM el autocrafteo físico por estaciones y por era",
+      "accion": "agregar",
+      "id": "H16-F1-C6",
+      "resumen": "Se añadió el criterio H16-F1-C6 a H16-F1",
+      "detalle": [],
+      "afecta": [
+        "H16-F1-C6",
+        "H16-F1"
+      ]
     }
   ]
 }

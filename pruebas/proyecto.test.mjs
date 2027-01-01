@@ -14,14 +14,14 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   const html = fs.readFileSync(path.join(salida, "index.html"), "utf8");
   assert.match(html, /<title>Hoja de ruta — Multibloques modulares \(ErosionFlow\)<\/title>/);
   for (const n of ["Motor de materiales y aleaciones", "Motor de estructuras modulares", "Motor de temperatura real", "Motor de potencia mecánica y transmisión", "Edad de Piedra", "Conceptos futuros: por definir con Angel"]) assert.ok(html.includes(n), n);
-  assert.match(html, /0 de 76 fases hechas/);
+  assert.match(html, /0 de 82 fases hechas/);
   assert.doesNotMatch(html, /data-estado="hecha"/);
   const i = html.indexOf('id="decisiones"');
   assert.ok(i > 0 && i < html.indexOf('class="hitos"'), "las decisiones van antes de los hitos");
   assert.ok(html.slice(i, html.indexOf('class="hitos"')).includes("<h2 id=\"t-decisiones\">Decisiones de Angel</h2>"));
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Provisional</g) || []).length, 0);
   assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel</g) || []).length, 9);
-  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel \(31-dic-2026\)</g) || []).length, 10);
+  assert.equal((html.slice(i, html.indexOf('class="hitos"')).match(/>Decidido por Angel \(31-dic-2026\)</g) || []).length, 11);
   assert.ok(html.includes("potencia mecánica y la energía"));
   const vals = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "validaciones.json"), "utf8"));
   assert.equal(vals.validaciones.length, 0);
@@ -29,7 +29,7 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
 });
 
 test("no quedan referencias ajenas al proyecto fuera de la integración con LinePipes", () => {
-  const permitidas = [/Sin LinePipes instalado, el avance a la Edad del Bronce/, /tuberías de cobre de LinePipes/, /tuberías de líquidos de LinePipes tienen un tier refractario/, /tier refractario de LinePipes/, /LinePipes transporta metal fundido con tuberías de líquidos del tier refractario/, /Sin LinePipes, el metal fundido/, /tubería de líquidos de LinePipes del tier refractario/, /tuberías de LinePipes del tier refractario/i, /¿Cómo transporta LinePipes el metal fundido\?/, /placas metálicas remachadas como las de LinePipes/, /Integración opcional con LinePipes/, /estilo de placas industriales de LinePipes/, /con y sin LinePipes/, /pruebas con y sin LinePipes/, /las tuberías de LinePipes tienen mantenimiento por corrosión/, /el add-on aparte da a las tuberías de LinePipes mantenimiento/, /las tuberías de LinePipes del tier refractario/i, /desgaste y mantenimiento de LinePipes/i, /tier refractario de LinePipes|LinePipes del tier refractario/i, /Cómo transporta LinePipes/, /Add-on aparte: integración LinePipes × ErosionFlow/, /El add-on aparte conecta los puertos de las estructuras con LinePipes/, /Corrosión u oxidación y taponamiento en las tuberías de LinePipes y en los canales/, /El desgaste de las tuberías de LinePipes no va en el núcleo de ErosionFlow/, /¿Dónde vive la integración con LinePipes\?/, /requiere LinePipes y ErosionFlow/, /Ni el mod base de LinePipes ni el núcleo de ErosionFlow/, /no se agregan al mod base de LinePipes/, /tuberías Ender de LinePipes pierdan condición/, /Sin el add-on, LinePipes funciona igual/];
+  const permitidas = [/Sin LinePipes instalado, el avance a la Edad del Bronce/, /tuberías de cobre de LinePipes/, /tuberías de líquidos de LinePipes tienen un tier refractario/, /tier refractario de LinePipes/, /LinePipes transporta metal fundido con tuberías de líquidos del tier refractario/, /Sin LinePipes, el metal fundido/, /tubería de líquidos de LinePipes del tier refractario/, /tuberías de LinePipes del tier refractario/i, /¿Cómo transporta LinePipes el metal fundido\?/, /placas metálicas remachadas como las de LinePipes/, /Integración opcional con LinePipes/, /estilo de placas industriales de LinePipes/, /con y sin LinePipes/, /pruebas con y sin LinePipes/, /las tuberías de LinePipes tienen mantenimiento por corrosión/, /el add-on aparte da a las tuberías de LinePipes mantenimiento/, /las tuberías de LinePipes del tier refractario/i, /desgaste y mantenimiento de LinePipes/i, /tier refractario de LinePipes|LinePipes del tier refractario/i, /Cómo transporta LinePipes/, /Add-on aparte: integración LinePipes × ErosionFlow/, /El add-on aparte conecta los puertos de las estructuras con LinePipes/, /Corrosión u oxidación y taponamiento en las tuberías de LinePipes y en los canales/, /El desgaste de las tuberías de LinePipes no va en el núcleo de ErosionFlow/, /¿Dónde vive la integración con LinePipes\?/, /requiere LinePipes y ErosionFlow/, /Ni el mod base de LinePipes ni el núcleo de ErosionFlow/, /no se agregan al mod base de LinePipes/, /tuberías Ender de LinePipes pierdan condición/, /Sin el add-on, LinePipes funciona igual/, /El mod base de LinePipes tiene su propia «banca automática»/, /Las líneas de autocrafteo de ErosionFlow pueden usar tuberías de LinePipes mediante el add-on aparte/];
   const archivos = [];
   const rec = d => { for (const n of fs.readdirSync(d)) { const f = path.join(d, n); if (n === ".git" || n === "public" || n === "node_modules" || n === "proyecto.test.mjs") continue; if (fs.statSync(f).isDirectory()) rec(f); else archivos.push(f); } };
   rec(MOTOR);
@@ -65,7 +65,7 @@ test("la hoja de ruta refleja las nueve decisiones de Angel", () => {
 
 test("la hoja de ruta refleja el convertidor Bessemer y el transporte de metal fundido", () => {
   const proyecto = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "proyecto.json"), "utf8"));
-  assert.equal(proyecto.decisiones.length, 19);
+  assert.equal(proyecto.decisiones.length, 20);
   for (const d of proyecto.decisiones.slice(9)) assert.equal(d.estado, "Decidido por Angel (31-dic-2026)", d.pregunta);
   assert.equal(proyecto.decisiones[13].recomendacion, "Minería con bloques normales de Minecraft: se descartan por completo los mini-bloques o voxels, tanto en mena como en roca, con cualquier herramienta.");
   const plan = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "ruta.json"), "utf8"));
@@ -173,4 +173,29 @@ test("la hoja de ruta refleja el motor de mantenimiento, la minería temprana y 
   ]) for (const re of reglas) assert.match(texto(id), re, id);
   assert.match(h("H16").nombre, /Add-on aparte/);
   assert.ok(fase("H18-F3").criterios.find(c => c.id === "H18-F3-C5").cancelado);
+});
+
+test("la hoja de ruta refleja el autocrafteo físico por estaciones", () => {
+  const proyecto = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "proyecto.json"), "utf8"));
+  const plan = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "ruta.json"), "utf8"));
+  const d = proyecto.decisiones[19];
+  assert.equal(d.estado, "Decidido por Angel (31-dic-2026)");
+  for (const re of [/físico y por estaciones/, /AE2/, /Create/, /banca automática/, /decisión 14/, /decisión 16/]) assert.match(d.recomendacion, re);
+  const fase = id => { for (const h of plan.hitos) for (const f of h.fases) if (f.id === id && !f.cancelada) return f; throw new Error(id); };
+  const texto = id => [fase(id).nombre, fase(id).logro, ...fase(id).criterios.filter(c => !c.cancelado).map(c => c.texto)].join(" ");
+  for (const h of ["H7","H18"]) assert.match(JSON.stringify(plan.hitos.find(x => x.id === h)), /todavía no existe ninguna automatización/, h);
+  for (const [id, reglas] of [
+    ["H8-F8", [/martinete/i, /rueda de agua/, /torque/, /plantillas/]],
+    ["H9-F4", [/hierro/, /rueda de agua/, /plantillas/]],
+    ["H10-F2", [/eje de transmisión/, /troqueles/, /bandas/]],
+    ["H11-F3", [/prensa de moldes/, /vapor/, /moldes/]],
+    ["H12-F4", [/rieles o transportadores/, /tarjetas perforadas/]],
+    ["H13-F2", [/motores eléctricos/, /compuertas lógicas/i, /contactores/]]
+  ]) {
+    for (const re of [...reglas, /H19/, /sin voxels ni mini-bloques/, /solo mientras está activa/]) assert.match(texto(id), re, id);
+    const deps = fase(id).depende_de;
+    assert.ok(deps.some(x => x.startsWith("H5-")), id + " H5");
+    assert.ok(deps.some(x => x.startsWith("H19-")), id + " H19");
+  }
+  assert.match(texto("H16-F1"), /banca automática/);
 });

@@ -10,12 +10,12 @@
       "H5": 8,
       "H6": 5,
       "H7": 7,
-      "H8": 8,
-      "H9": 4,
-      "H10": 2,
-      "H11": 3,
-      "H12": 4,
-      "H13": 2,
+      "H8": 9,
+      "H9": 5,
+      "H10": 3,
+      "H11": 4,
+      "H12": 5,
+      "H13": 3,
       "H14": 2,
       "H15": 2,
       "H16": 4,
@@ -47,7 +47,7 @@
       "H4-F1": 3,
       "H5-F1": 3,
       "H6-F1": 3,
-      "H7-F1": 4,
+      "H7-F1": 5,
       "H8-F1": 4,
       "H9-F1": 5,
       "H10-F1": 5,
@@ -76,7 +76,7 @@
       "H13-F1": 5,
       "H14-F1": 4,
       "H15-F1": 4,
-      "H16-F1": 6,
+      "H16-F1": 7,
       "H17-F1": 2,
       "H5-F7": 5,
       "H8-F6": 7,
@@ -84,7 +84,7 @@
       "H12-F2": 12,
       "H16-F2": 10,
       "H18-F1": 8,
-      "H18-F2": 5,
+      "H18-F2": 6,
       "H18-F3": 6,
       "H9-F2": 7,
       "H11-F2": 8,
@@ -100,7 +100,13 @@
       "H18-F4": 5,
       "H8-F7": 5,
       "H9-F3": 9,
-      "H16-F3": 10
+      "H16-F3": 10,
+      "H8-F8": 6,
+      "H9-F4": 5,
+      "H10-F2": 6,
+      "H11-F3": 6,
+      "H12-F4": 6,
+      "H13-F2": 6
     }
   },
   "hitos": [
@@ -1439,6 +1445,11 @@
               "id": "H7-F1-C3",
               "orden": 3,
               "texto": "Las herramientas de piedra se desafilan con el uso y se pueden volver a afilar; desafiladas trabajan más lento (H19)."
+            },
+            {
+              "id": "H7-F1-C4",
+              "orden": 4,
+              "texto": "En la Edad de Piedra la fabricación es solo manual: todavía no existe ninguna automatización (decisión 20)."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -1825,6 +1836,46 @@
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H8-F8",
+          "orden": 8,
+          "nombre": "Martinete y estampado de bronce",
+          "logro": "Un martinete y una estampadora de bronce movidos por rueda de agua repiten piezas con plantillas.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H5-F4",
+            "H19-F4",
+            "H8-F5"
+          ],
+          "criterios": [
+            {
+              "id": "H8-F8-C1",
+              "orden": 1,
+              "texto": "Hay un martinete (martillo de agua) y una estampadora de bronce, movidos por una rueda de agua y con plantillas (guías) que fijan la pieza para repetir el mismo trabajo."
+            },
+            {
+              "id": "H8-F8-C2",
+              "orden": 2,
+              "texto": "La rueda de agua tiene el torque bajo y limitado de H5; si el martinete o la estampadora piden más torque del disponible, se frenan o se detienen."
+            },
+            {
+              "id": "H8-F8-C3",
+              "orden": 3,
+              "texto": "Las plantillas y la cabeza del martinete se desgastan con cada golpe según el motor de mantenimiento (H19), avisan antes de fallar y se reparan o se cambian."
+            },
+            {
+              "id": "H8-F8-C4",
+              "orden": 4,
+              "texto": "Hay pruebas de que sin potencia no trabaja, del límite de torque y del desgaste, y capturas del martinete y de la estampadora funcionando."
+            },
+            {
+              "id": "H8-F8-C5",
+              "orden": 5,
+              "texto": "Los materiales viajan físicamente hasta la máquina, y cada paso consume tiempo y potencia (H5). La estación usa bloques normales de Minecraft, sin voxels ni mini-bloques (decisión 14), y guarda datos solo mientras está activa (decisión 16 y H19-F6)."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
@@ -1964,6 +2015,41 @@
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H9-F4",
+          "orden": 4,
+          "nombre": "Martinete y estampado de hierro",
+          "logro": "El hierro permite martinetes y estampadoras con plantillas y cabezas más duraderas.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H5-F4",
+            "H19-F4",
+            "H8-F8"
+          ],
+          "criterios": [
+            {
+              "id": "H9-F4-C1",
+              "orden": 1,
+              "texto": "Hay plantillas y una cabeza de martinete de hierro, además de estampado de piezas de hierro; siguen movidos por una rueda de agua con el torque limitado de H5."
+            },
+            {
+              "id": "H9-F4-C2",
+              "orden": 2,
+              "texto": "Las plantillas y la cabeza de hierro duran más que las de bronce, pero también se desgastan con cada golpe (H19) y se reparan o se cambian."
+            },
+            {
+              "id": "H9-F4-C3",
+              "orden": 3,
+              "texto": "Hay prueba que compara el desgaste del bronce y del hierro, y capturas del martinete de hierro funcionando."
+            },
+            {
+              "id": "H9-F4-C4",
+              "orden": 4,
+              "texto": "Los materiales viajan físicamente hasta la máquina, y cada paso consume tiempo y potencia (H5). La estación usa bloques normales de Minecraft, sin voxels ni mini-bloques (decisión 14), y guarda datos solo mientras está activa (decisión 16 y H19-F6)."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
@@ -2007,6 +2093,46 @@
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
+        },
+        {
+          "id": "H10-F2",
+          "orden": 2,
+          "nombre": "Estaciones sobre eje de transmisión",
+          "logro": "Varias estaciones de trabajo comparten un mismo eje de transmisión.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H5-F2",
+            "H19-F4",
+            "H9-F4"
+          ],
+          "criterios": [
+            {
+              "id": "H10-F2-C1",
+              "orden": 1,
+              "texto": "Varias estaciones se conectan a un eje de transmisión (línea de ejes) con bandas y poleas, movido por una fuente disponible en esta era, con el torque limitado de H5."
+            },
+            {
+              "id": "H10-F2-C2",
+              "orden": 2,
+              "texto": "Cada estación hace un paso distinto; el jugador o un canal físico lleva las piezas de una estación a la siguiente."
+            },
+            {
+              "id": "H10-F2-C3",
+              "orden": 3,
+              "texto": "Los troqueles, los moldes y las bandas se desgastan con el uso (H19), avisan antes de fallar y se reparan o se cambian."
+            },
+            {
+              "id": "H10-F2-C4",
+              "orden": 4,
+              "texto": "Hay pruebas de varias estaciones compartiendo el eje y del desgaste, y capturas de las estaciones sobre el eje."
+            },
+            {
+              "id": "H10-F2-C5",
+              "orden": 5,
+              "texto": "Los materiales viajan físicamente hasta la máquina, y cada paso consume tiempo y potencia (H5). La estación usa bloques normales de Minecraft, sin voxels ni mini-bloques (decisión 14), y guarda datos solo mientras está activa (decisión 16 y H19-F6)."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
@@ -2090,6 +2216,46 @@
               "id": "H11-F2-C7",
               "orden": 7,
               "texto": "Hay pruebas de la receta, la cocción y la resistencia al calor, y capturas del ladrillo y de su horno."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H11-F3",
+          "orden": 3,
+          "nombre": "Prensa de moldes a vapor",
+          "logro": "Una prensa movida por vapor da forma a piezas con moldes y troqueles.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H5-F5",
+            "H19-F4",
+            "H10-F2"
+          ],
+          "criterios": [
+            {
+              "id": "H11-F3-C1",
+              "orden": 1,
+              "texto": "Hay una prensa de moldes movida por vapor, que consume vapor y tarda un tiempo por cada pieza."
+            },
+            {
+              "id": "H11-F3-C2",
+              "orden": 2,
+              "texto": "El vapor también puede mover el eje de transmisión con varias estaciones (H10-F2)."
+            },
+            {
+              "id": "H11-F3-C3",
+              "orden": 3,
+              "texto": "Los troqueles, los moldes y las bandas se desgastan con el uso (H19), avisan antes de fallar y se reparan o se cambian; una prensa con el molde roto se detiene."
+            },
+            {
+              "id": "H11-F3-C4",
+              "orden": 4,
+              "texto": "Hay pruebas del consumo de vapor, del tiempo por pieza y del desgaste, y capturas de la prensa trabajando."
+            },
+            {
+              "id": "H11-F3-C5",
+              "orden": 5,
+              "texto": "Los materiales viajan físicamente hasta la máquina, y cada paso consume tiempo y potencia (H5). La estación usa bloques normales de Minecraft, sin voxels ni mini-bloques (decisión 14), y guarda datos solo mientras está activa (decisión 16 y H19-F6)."
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
@@ -2244,6 +2410,46 @@
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H12-F4",
+          "orden": 4,
+          "nombre": "Línea de transferencia con tarjetas perforadas",
+          "logro": "Las piezas pasan entre estaciones por rieles o transportadores, y tarjetas perforadas programan cada estación.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H5-F5",
+            "H19-F4",
+            "H11-F3"
+          ],
+          "criterios": [
+            {
+              "id": "H12-F4-C1",
+              "orden": 1,
+              "texto": "Hay una línea de transferencia en la que las piezas se mueven entre estaciones por rieles o transportadores."
+            },
+            {
+              "id": "H12-F4-C2",
+              "orden": 2,
+              "texto": "Cada estación se programa con tarjetas perforadas físicas, que indican qué operación hacer; cambiar la tarjeta cambia el trabajo de la estación."
+            },
+            {
+              "id": "H12-F4-C3",
+              "orden": 3,
+              "texto": "Los troqueles y las tarjetas perforadas se desgastan con el uso (H19), avisan antes de fallar y se reparan o se cambian."
+            },
+            {
+              "id": "H12-F4-C4",
+              "orden": 4,
+              "texto": "Hay pruebas de que las piezas recorren la línea, de que la tarjeta define la operación y del desgaste, y capturas de la línea funcionando."
+            },
+            {
+              "id": "H12-F4-C5",
+              "orden": 5,
+              "texto": "Los materiales viajan físicamente hasta la máquina, y cada paso consume tiempo y potencia (H5). La estación usa bloques normales de Minecraft, sin voxels ni mini-bloques (decisión 14), y guarda datos solo mientras está activa (decisión 16 y H19-F6)."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
@@ -2287,6 +2493,46 @@
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
+        },
+        {
+          "id": "H13-F2",
+          "orden": 2,
+          "nombre": "Línea de ensamblaje eléctrica",
+          "logro": "Motores eléctricos mueven la línea de ensamblaje y compuertas lógicas controlan cada estación.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H5-F5",
+            "H19-F4",
+            "H12-F4"
+          ],
+          "criterios": [
+            {
+              "id": "H13-F2-C1",
+              "orden": 1,
+              "texto": "Hay una línea de ensamblaje movida por motores eléctricos, con electricidad generada según H5-F5."
+            },
+            {
+              "id": "H13-F2-C2",
+              "orden": 2,
+              "texto": "Compuertas lógicas físicas controlan cada estación: cuándo arranca, cuándo espera y cuándo entrega la pieza."
+            },
+            {
+              "id": "H13-F2-C3",
+              "orden": 3,
+              "texto": "Los motores y los contactores se desgastan con el uso (H19), avisan antes de fallar y se reparan o se cambian."
+            },
+            {
+              "id": "H13-F2-C4",
+              "orden": 4,
+              "texto": "Hay pruebas de los motores, de las compuertas lógicas y del desgaste, y capturas de la línea de ensamblaje funcionando."
+            },
+            {
+              "id": "H13-F2-C5",
+              "orden": 5,
+              "texto": "Los materiales viajan físicamente hasta la máquina, y cada paso consume tiempo y potencia (H5). La estación usa bloques normales de Minecraft, sin voxels ni mini-bloques (decisión 14), y guarda datos solo mientras está activa (decisión 16 y H19-F6)."
+            }
+          ],
+          "origen": "Decidido por Angel (31-dic-2026)"
         }
       ]
     },
@@ -2408,6 +2654,11 @@
               "id": "H16-F1-C5",
               "orden": 5,
               "texto": "Ni el mod base de LinePipes ni el núcleo de ErosionFlow contienen código del add-on: LinePipes sigue siendo solo tuberías, puertos y tuberías Ender, y ErosionFlow funciona igual sin el add-on. Hay prueba de que ninguno de los dos mods base depende del add-on."
+            },
+            {
+              "id": "H16-F1-C6",
+              "orden": 6,
+              "texto": "El mod base de LinePipes tiene su propia «banca automática», registrada en su hoja de ruta aparte. Las líneas de autocrafteo de ErosionFlow pueden usar tuberías de LinePipes mediante el add-on aparte (H16) cuando ambos mods están instalados; es opcional, y las líneas funcionan sin el add-on."
             }
           ],
           "origen": "Esquema de la propuesta de diseño"
@@ -2644,6 +2895,11 @@
               "id": "H18-F2-C4",
               "orden": 4,
               "texto": "Las herramientas de cobre se desafilan con el uso y se vuelven a afilar (H19)."
+            },
+            {
+              "id": "H18-F2-C5",
+              "orden": 5,
+              "texto": "En la Edad del Cobre la fabricación sigue siendo solo manual: todavía no existe ninguna automatización (decisión 20)."
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
