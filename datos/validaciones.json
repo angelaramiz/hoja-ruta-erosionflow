@@ -1117,6 +1117,218 @@
         "fecha": "2027-01-01T21:49:50-06:00"
       },
       "firma": "mDSj2+SfjRq5iojYHqXhWgeqZTZBguBjug72l73/wMCGmhawi8nkhdurPFg8u/aq9oxdhFiCdZs0LOnN6kIVAQ=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F15",
+      "resultado": "validada",
+      "motivo": "APROBADA: el reinicio con 36 celdas fundidas guardadas (hierro y cobre) ya no cuelga el servidor; Done en 3.0 s y las 36 siguen líquidas.",
+      "fecha": "2027-01-02T08:27:22-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "definicion_sha256": "a38f78ef93ec491e83ea027a3848752d0f5ed695d0af29f8c07c5b3ab0539b91",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F15-1.png",
+          "descripcion": "Tras el reinicio completo con celdas fundidas de hierro y cobre guardadas: el servidor arrancó y las cubas siguen en su sitio",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "35ad21394bfc2644c9ef8bb82cb87832b761a9cbf7ca43a628599d13812ab51b",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F15-2.png",
+          "descripcion": "Recarga del chunk tras descargarlo: el servidor respondió; esta recarga anterior solidificó por enfriamiento, la recarga posterior con celdas más calientes conservó 18 celdas líquidas",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "9c79d79aeeea2c9dd77b824bd0abc3a11e20d5c706a02aaf3883b63ddbb60dde",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F15-3.png",
+          "descripcion": "Mundo viejo sin Material en el NBT tras cargarlo: sin cuelgue, derrame solidificado de hierro",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "4392ada7ffeb55d0d4c0732e28adac9e4cd554a36c8e3bd4e89f16ffcf5009b1",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "E2E en vivo: guardé 18 celdas de hierro y 18 de cobre fundidas, reinicio completo del servidor, y descarga y recarga real del chunk (jugador a 4000, forceload remove, luego forceload add). También cargué un mundo viejo cuyas celdas fundidas no tienen Material en el NBT.",
+        "resultado": "Sin watchdog. Tras el reinicio: 36 celdas líquidas, 2916 pepitas (hierro 1458, cobre 1458), hierro y cobre a 2003 °C. Tras descargar y recargar el chunk: 18 celdas líquidas, 1458 pepitas. El chunk sí se descarga, no hay ticket permanente. Mundo viejo: cargó sin cuelgue y conservó 89 pepitas de hierro en 45 parciales.",
+        "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+        "fecha": "2027-01-02T08:27:22-06:00"
+      },
+      "firma": "1B4C/Utt9J/TQopHo+LS9hE/Xlp6op0wsil/F76LCN8R6t+LZhhKTK2b1JnEc5Le5amCtbVTiSl7TIon6KS7BQ=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F16",
+      "resultado": "validada",
+      "motivo": "APROBADA: conservación 81/81 pepitas de hierro.",
+      "fecha": "2027-01-02T08:27:22-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "definicion_sha256": "1bab4619ad1c3c9c312037687c139365afe426020a81d59b5ec7ec28089700e8",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F16-1.png",
+          "descripcion": "Hierro fundido contenido, 81 pepitas, vista de frente",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "1e6a64af42919dd7e91e843be28b6dd43e1b038ac9b1c8dbdb525c1eae1cbbc6",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F16-2.png",
+          "descripcion": "Derrame de un bloque de hierro fundido, frente",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "a7ecd3a89d50cfcad8642ce1705702c6e7e831d9ea98e22382ff9635e6971c33",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "E2E en vivo: celda de hierro de 81 pepitas contenida, contada al colocarla y después de solidificar.",
+        "resultado": "Inicio: 81 pepitas (1296 mB), 5 celdas líquidas. Final: 81 pepitas, 9 parciales, 0 líquidas. El derrame libre también terminó en 81 pepitas y 32 parciales.",
+        "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+        "fecha": "2027-01-02T08:27:22-06:00"
+      },
+      "firma": "OShCxpthPDF+2wgoCVBaj1fI8TgHQcii+ULVjwNPiEc2sbADehJqIoDDLaxMdngOJPjpup4/RGNfZVKJ+yR2DA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F17",
+      "resultado": "validada",
+      "motivo": "APROBADA: el derrame se enfría y solidifica en parciales con costra, sin cubo completo, y conserva 81 pepitas.",
+      "fecha": "2027-01-02T08:27:22-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "definicion_sha256": "ae9da9ffadc61761645eb494de5091e76ec0cea6903fee1e74660c5a6d982586",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F17-1.png",
+          "descripcion": "Derrame de hierro fundido, frente",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "a7ecd3a89d50cfcad8642ce1705702c6e7e831d9ea98e22382ff9635e6971c33",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F17-2.png",
+          "descripcion": "Derrame de hierro fundido, lado",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "1da9331c8a781fdc3c727eff69635c7954433cc37936942d1438e655d8375891",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F17-3.png",
+          "descripcion": "Derrame enfriado con costra, frente",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "d9adc0f92f3f9cff72fd372e4ea6c3142b54e9fc950edfc5b520ef32bf06119c",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F17-4.png",
+          "descripcion": "Derrame enfriado con costra, lado",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "a9f3531248aef45ffecec4c4593a678afb4d9c944fb0afa8ca87df7fcd107c94",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "E2E en vivo: derrame de un bloque de hierro a 1720 °C grabado hasta enfriarse, frente y lado.",
+        "resultado": "Solidificó en 32 parciales, 0 bloques completos, 81 pepitas. El centro quedó como parcial elevado con costra, no como cubo completo.",
+        "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+        "fecha": "2027-01-02T08:27:22-06:00"
+      },
+      "firma": "kBphsMY8yS0OsL8XYEwcxDHePsJy/FHJnQgk0uK0DX1STbcX5CDk0eieWCxhzEkGtMsnjxAzO97c3imuwUCrAA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F18",
+      "resultado": "validada",
+      "motivo": "APROBADA: la integración previa de F18 se mantiene; el arreglo solo cambia la carga de chunks y Jade. Conservación 81/81 y solidificación del derrame siguen bien.",
+      "fecha": "2027-01-02T08:27:22-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "definicion_sha256": "6f0eee340be6a9692f35fd5f3caf719cfd9b697cc61598314506010933cdced4",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F18-1.png",
+          "descripcion": "Hierro fundido contenido, lado",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "323479b8a63f872f20e26593b48e3ed2c42451c2ad6c1a0643ba02be75b40b5b",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F18-2.png",
+          "descripcion": "Bloque de hierro limpio con el martillo",
+          "fecha": "2027-01-02T08:27:22-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "46311534b143b51a790b83bf3509dd01f665757ceb1263897e36c2bbc17a48d8",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Regresión en vivo sobre cb0b241: conservación de 81 pepitas, derrame que solidifica y martillo sobre bloque enfriado. El diff desde 71fb39f no toca canales, moldes, cucharón, crisol ni Bessemer.",
+        "resultado": "81 → 81 pepitas. Derrame solidificado en parciales con masa 81. Martillo limpió el bloque y soltó 13 de cascarilla.",
+        "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+        "fecha": "2027-01-02T08:27:22-06:00"
+      },
+      "firma": "FgP3brtcMnBzWm+8HwNeIe9n5RrSFYfB+ectea/b6DpsG5xTV9W3SMS5usf1LeRTshjDQOQSHPp4oSI/jRtEDg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F19",
+      "resultado": "validada",
+      "motivo": "APROBADA: 20.00 TPS y MSPT medio 9.31 ms con 200 bloques calientes oxidándose; caída de FPS 8.3 %.",
+      "fecha": "2027-01-02T08:27:36-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "definicion_sha256": "e3d246b1edd48e829df38fbc64f4c6ed8e91dff522fc45f04f7b6ad42cd0b714",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F19-1.png",
+          "descripcion": "FPS con 200 bloques de hierro calientes oxidándose, misma sesión",
+          "fecha": "2027-01-02T08:27:36-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "371aab653f0f21f4095fcf5edcbbf03f36d3a8468e1076981f6a02e9f1150c3b",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F19-2.png",
+          "descripcion": "FPS de línea base en la misma sesión, sin los bloques calientes",
+          "fecha": "2027-01-02T08:27:36-06:00",
+          "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+          "sha256": "f5410b2dbd0e814abe37801184754a834ca40a52035d0d5af753f16d681d6e27",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Rendimiento en vivo con 200 bloques de hierro calientes oxidándose, y FPS en la misma sesión alternando vacío y carga, con -Xmx4G en servidor y cliente.",
+        "resultado": "TPS 20.00 (mín 19.98), MSPT medio 9.31 ms. FPS medio base 79.1 (12 lecturas), carga 72.5 (18 lecturas), caída 8.3 %, dentro del 10 %.",
+        "commit": "cb0b241e99ca638b630644be8ba9da379e7dc144",
+        "fecha": "2027-01-02T08:27:36-06:00"
+      },
+      "firma": "SAIgIIVRlrJobn1wD3CyEZVZbJjhvxg4cb8hDOWHvc44RNjAWlIFV6phg5OggRnd65Vxr/EVPfvWKToNbExaBA=="
     }
   ]
 }
