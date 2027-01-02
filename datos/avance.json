@@ -481,6 +481,26 @@
       "fecha": "2027-01-01T18:24:22-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F12b": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F12b-C1",
+        "H3-F12b-C2",
+        "H3-F12b-C3",
+        "H3-F12b-C4",
+        "H3-F12b-C5",
+        "H3-F12b-C6"
+      ],
+      "nota": "Rediseño visual del fuelle: tablas en cuña, cuero con 4 pliegues, manija en T y tobera de metal. Orientación horizontal en las 4 direcciones, animación de compresión por blockstate cada 4 ticks solo mientras hay aire forzado, sin entidad de bloque ni NBT. El ítem usa el mismo modelo. Único cambio fuera del render: aviso visual en AireForzado.activar().",
+      "evidencia": {
+        "rama": "main",
+        "commit": "9448d6b",
+        "pruebas": "90 suites, 540 tests (0 fallos); E2E en vivo con jar propio ErosionFlow-0.2.0.190.jar junto al horno de arcilla, 4 orientaciones, activo e inactivo, e ítem"
+      },
+      "fecha": "2027-01-01T19:10:00-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
   },
   "bitacora": [

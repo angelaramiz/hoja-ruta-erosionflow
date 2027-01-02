@@ -958,6 +958,49 @@
             }
           ],
           "origen": "Decidido por Angel (1-ene-2027)"
+        },
+        {
+          "id": "H3-F12b",
+          "orden": 13,
+          "nombre": "Rediseño visual del fuelle",
+          "logro": "El fuelle se lee como un fuelle de forja: dos tablas de madera en cuña, cuero plegado, manija trasera y tobera de metal alineada con el horno de arcilla, en las 4 orientaciones, con animación de compresión al accionarlo y el mismo modelo en el ítem.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F3"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F12b-C1",
+              "orden": 1,
+              "texto": "Modelo que se lee como fuelle de forja: dos tablas de madera en cuña, cuero plegado con 3-4 pliegues, manija atrás y tobera de metal apuntando al horno por la cara FACING."
+            },
+            {
+              "id": "H3-F12b-C2",
+              "orden": 2,
+              "texto": "Texturas 32×32 nuevas de madera, cuero marrón con pliegues sombreados y boquilla de hierro/cobre, sin texturas vanilla estiradas."
+            },
+            {
+              "id": "H3-F12b-C3",
+              "orden": 3,
+              "texto": "Orientación correcta en las 4 direcciones; la boquilla queda pegada y alineada a la cara del horno de arcilla."
+            },
+            {
+              "id": "H3-F12b-C4",
+              "orden": 4,
+              "texto": "Animación simple de compresión mientras el fuelle está activo; en reposo sin ticks ni NBT extra, y se mantiene noOcclusion."
+            },
+            {
+              "id": "H3-F12b-C5",
+              "orden": 5,
+              "texto": "El ítem en inventario y en la mano usa el mismo modelo reconocible."
+            },
+            {
+              "id": "H3-F12b-C6",
+              "orden": 6,
+              "texto": "es_mx = es_es, sin cambios de lógica ni de balance, y las pruebas existentes en verde."
+            }
+          ],
+          "origen": "Pedido por Angel (1-ene-2027): el fuelle se veía como una caja de madera plana"
         }
       ]
     },

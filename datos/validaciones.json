@@ -861,6 +861,115 @@
         "fecha": "2027-01-01T18:24:22-06:00"
       },
       "firma": "Y8U98lGTGE/SqOSnvhaSKwpfC2JjxeB3x3mO7LliiyZ/4/a2H2RnzvSPPUoCeYmYus4+lzvDyaykn0M0pv9pCQ=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F12b",
+      "resultado": "validada",
+      "motivo": "APROBADA: rediseño visual del fuelle, 540/540 pruebas en verde",
+      "fecha": "2027-01-01T19:06:00-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "f02cc56888ffadd0063b5f8ca66e46d6be1b73eb64b3ef3bc5361027419b3c2d",
+      "definicion_sha256": "975db17b0ae51bbd3be2bab9ab59358125d3489c3b8be40226aa1507228e4507",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F12b-1.png",
+          "descripcion": "H3-F12b: fuelle junto al horno de arcilla, vista de frente; la tobera de metal queda pegada a la cara del horno",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "3dde8c4a293e8b801606c13e59dcd583f73142278c587f988da960882cc0856e",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12b-2.png",
+          "descripcion": "H3-F12b: vista de lado del fuelle de forja, con tablas en cuña, cuero plegado, manija en T y tobera alineada con el horno",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "c09cedfb5ff9ae4f14e10f3e897be9c4c194619da051f1042ddccbfa70694e8c",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12b-3.png",
+          "descripcion": "H3-F12b: vista 3/4 del fuelle junto al horno de arcilla",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "1f14cd0b70e0bbd611a345f5375417315c8ab3aed67012cd8d4a6f296999c6b8",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12b-4.png",
+          "descripcion": "H3-F12b: orientación norte, boquilla hacia el horno",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "1cc32af5ee32a0e7744bd5920650f376858f64bde5036fb749c12f89d81441e2",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12b-5.png",
+          "descripcion": "H3-F12b: orientación sur, boquilla hacia el horno",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "df5d0588c85cf8ab22231defb9a682e623d565f0086b54f2bcf62c01ccea0b94",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12b-6.png",
+          "descripcion": "H3-F12b: orientación oeste, boquilla hacia el horno",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "dd4ba2b8993ba0f3c54298b89d8d8f85d8e32b007322efb2c8440baf1ecd12df",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12b-7.png",
+          "descripcion": "H3-F12b: fuelle activo y comprimido junto al horno, con el aviso de aire forzado",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "ad7b74de0b7f1310d7e1cd16c2a60c7097758388e97f7882f2affb083f8a4c08",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12b-8.png",
+          "descripcion": "H3-F12b: fuelle inactivo en reposo, tabla superior abierta en cuña",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "ce68f5b022979b734cdbbccb4c1da87d713dce6d6655db9868b9c5d17908fc9e",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12b-9.png",
+          "descripcion": "H3-F12b: ítem del fuelle en la mano y en la barra rápida, con el mismo modelo",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "4fe6d5a7e63026e25a3cfc99aa71be436d91f4df1dbe8cdd791b8cbd9b171995",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12b-10.png",
+          "descripcion": "H3-F12b: ítem del fuelle en el suelo, reconocible como fuelle de forja",
+          "fecha": "2027-01-01T19:06:00-06:00",
+          "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+          "sha256": "446357cafcec6954d6fcaa49935aedcd7cc5d0cade1cde9c08ef664bedd58fd2",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de código del commit 9448d6b y E2E en servidor dedicado con el jar propio ErosionFlow-0.2.0.190.jar: fuelle junto al horno de arcilla desde frente, lado y 3/4 en las 4 orientaciones, clic para accionarlo y observar compresión y regreso a reposo, e ítem en la mano, barra rápida y suelo. Comparado con la captura de Angel del fuelle anterior.",
+        "resultado": "APROBADA: se lee como fuelle de forja, la tobera toca la cara del horno en las 4 orientaciones, la compresión alterna mientras está activo y vuelve a reposo, el ítem usa el mismo modelo, 90 suites y 540 pruebas en verde, sin cambios de lógica ni de balance.",
+        "commit": "9448d6badfd11fb2346fe03cbc53f9e952bd57f3",
+        "fecha": "2027-01-01T19:06:00-06:00"
+      },
+      "firma": "+gw5KlQVqfziImYY/OFpvt4dr/0T8HLyOFZGl63MzyOba87TUIBvmhcHYVW9MjdaVRJoSEPXpNE6q76Qy6bFDA=="
     }
   ]
 }

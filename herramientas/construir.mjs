@@ -56,7 +56,7 @@ if (plan) {
     if (h.cancelado && !esTexto(h.motivo_cancelacion)) err("ruta.json", `el hito ${h.id} está cancelado sin motivo.`);
     if (!Array.isArray(h.fases)) err("ruta.json", `el hito ${h.id} no tiene lista "fases".`);
     for (const f of lista(h.fases)) {
-      if (!/^H\d+-F\d+$/.test(f.id ?? "")) err("ruta.json", `id de fase inválido: ${JSON.stringify(f.id)}. Debe ser H1-F1, H1-F2…`);
+      if (!/^H\d+-F\d+[a-z]?$/.test(f.id ?? "")) err("ruta.json", `id de fase inválido: ${JSON.stringify(f.id)}. Debe ser H1-F1, H1-F2…`);
       if (idsFase.has(f.id)) err("ruta.json", `id de fase repetido: ${f.id}. Los ids nunca se reutilizan.`);
       idsFase.set(f.id, f);
       if (!String(f.id).startsWith(h.id + "-")) err("ruta.json", `la fase ${f.id} está dentro de ${h.id}; su id debe empezar por ${h.id}-.`);
