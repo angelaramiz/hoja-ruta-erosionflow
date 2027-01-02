@@ -924,6 +924,40 @@
             }
           ],
           "origen": "Decidido por Angel (31-dic-2026)"
+        },
+        {
+          "id": "H3-F12",
+          "orden": 12,
+          "nombre": "Brillo térmico continuo",
+          "logro": "Los metales calientes muestran una capa translúcida emisiva continua sobre su textura base intacta (de rojo incipiente a blanco cerca de la fusión), con nombres de color coherentes en tooltip, Jade y comandos localizados.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F5",
+            "H3-F2"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F12-C1",
+              "orden": 1,
+              "texto": "Capa translúcida emisiva (textura uniforme 32×32 tintada por vértice) dibujada sobre la textura base intacta, con interpolación continua desde 500 °C hasta la fusión sin saltos de 2 estados."
+            },
+            {
+              "id": "H3-F12-C2",
+              "orden": 2,
+              "texto": "Aplica a los 11 metales elaborados y marcos de cobre escalando cada metal a su punto de fusión (hierro y acero con la tabla real hasta 1,538 °C), más tinte en ítems del inventario y luz opcional configurable apagada por defecto."
+            },
+            {
+              "id": "H3-F12-C3",
+              "orden": 3,
+              "texto": "Tooltips, Jade, líquidos y comandos muestran el nombre del tramo de la tabla a cualquier temperatura (lava a 1,200 °C amarillo, 1,878–2,000 °C blanco) y localizados en es_es y es_mx, sin alterar los visuales de la lava."
+            },
+            {
+              "id": "H3-F12-C4",
+              "orden": 4,
+              "texto": "Datos solo en bloques activos (sin NBT ni ticks en frío), 20 TPS y sin caída de FPS con 200 bloques calientes, pruebas unitarias de la escala y capturas de la fila de hierro de día y de noche."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
         }
       ]
     },

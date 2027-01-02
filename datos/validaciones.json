@@ -806,6 +806,61 @@
         "fecha": "2027-01-01T16:16:53-06:00"
       },
       "firma": "tmJqVQG8sgmb661fXQDsgC4q2O0c0tjomAvyKJjPZQFtDBJjfV2ev/r7ybx5h9CAyryKDrSyvvRhH+4j/xwZBg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F12",
+      "resultado": "validada",
+      "motivo": "APROBADA: brillo térmico continuo, escala por metal, textos de lava/comandos localizados y 535/535 pruebas en verde",
+      "fecha": "2027-01-01T18:24:22-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "50ee148638f790421c244ec4b1d4133c606ccf2ad6100486eb6b550f5a22bff5",
+      "definicion_sha256": "ffa600b11fe3d3be68f56756bf7a4c2e59487158f4be919140138fd8149191c0",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F12-1.png",
+          "descripcion": "H3-F12: fila de bloques de hierro a 400-1500 C de día con gradiente continuo sobre la textura base e ítems calientes en la barra rápida",
+          "fecha": "2027-01-01T18:24:22-06:00",
+          "commit": "6f5070169d8618efcc047401e3a21d15e8db6623",
+          "sha256": "999994fcba912d27ed47f109b4fe90e92663b3b95e0ea62b74f82ca97b67b7ad",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12-2.png",
+          "descripcion": "H3-F12: fila de bloques de hierro a 400-1500 C de noche con brillo emisivo continuo full-bright",
+          "fecha": "2027-01-01T18:24:22-06:00",
+          "commit": "6f5070169d8618efcc047401e3a21d15e8db6623",
+          "sha256": "f85723152f81be147f91cbe838ed3f0f8c89187506ca352297ed457c41848477",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12-3.png",
+          "descripcion": "H3-F12: otros metales calientes (cobre, oro, acero, bronce, estaño y marco de cobre) escalados a su punto de fusión",
+          "fecha": "2027-01-01T18:24:22-06:00",
+          "commit": "6f5070169d8618efcc047401e3a21d15e8db6623",
+          "sha256": "5df436189a1f7ee9ab91c32128a7f9bd82899db5dc5f2985814dcef8f24a9b66",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12-4.png",
+          "descripcion": "H3-F12: visuales de lava intactos y Jade en es_mx mostrando Temperatura: 1,901 C · blanco",
+          "fecha": "2027-01-01T18:24:22-06:00",
+          "commit": "6f5070169d8618efcc047401e3a21d15e8db6623",
+          "sha256": "a50b492d1f325c8a19ee2e5d884e2a9430bffe97818660c62f922dddf615a350",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "E2E en servidor dedicado con jar final (tiempo normal 1x): fila de hierro 400/550/650/750/850/950/1050/1200/1350/1500 C de día y de noche, otros metales + copper_frame + ítems en barra rápida, bloque frío sin NBT, lava y comandos localizados, FPS cliente 200 bloques fríos vs calientes y benchmark servidor 65s",
+        "resultado": "APROBADA: gradiente continuo sin saltos de 2 estados, 20.00 TPS, MSPT prom 2.40 ms (máx 14 ms), FPS 46 fríos vs 47 calientes (0% pérdida) y textos localizados",
+        "commit": "6f5070169d8618efcc047401e3a21d15e8db6623",
+        "fecha": "2027-01-01T18:24:22-06:00"
+      },
+      "firma": "Y8U98lGTGE/SqOSnvhaSKwpfC2JjxeB3x3mO7LliiyZ/4/a2H2RnzvSPPUoCeYmYus4+lzvDyaykn0M0pv9pCQ=="
     }
   ]
 }

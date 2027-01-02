@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T16:16:53-06:00",
+  "actualizado": "2027-01-01T18:24:22-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -461,6 +461,24 @@
         "pruebas": "88 suites, 517 tests (0 fallos); E2E en vivo jar final + benchmark 65s (20 Bessemer + 100 canales: 20.00 TPS, 2.63 ms MSPT prom, máx 15 ms)"
       },
       "fecha": "2027-01-01T16:16:53-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F12": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F12-C1",
+        "H3-F12-C2",
+        "H3-F12-C3",
+        "H3-F12-C4"
+      ],
+      "nota": "Capa emisiva continua 32x32 tintada por vértice sobre textura base intacta (400-1538 C), escalada por punto de fusión en 11 metales + copper_frame, tinte en ítems vía ItemColors + BakedModelWrapper, luz opcional apagada por defecto, nombres de color en tooltip/Jade/comandos localizados en es_mx/es_es y visuales de lava intactos.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "6f50701",
+        "pruebas": "89 suites, 535 tests (0 fallos); E2E en vivo jar ErosionFlow-0.2.0.189.jar + benchmark 65s (226 activos: 20.00 TPS, 2.40 ms MSPT prom, máx 14 ms; FPS cliente 46 fríos vs 47 calientes)"
+      },
+      "fecha": "2027-01-01T18:24:22-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
@@ -1125,6 +1143,12 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H12-F2",
       "texto": "H12-F2: criterio cumplido H12-F2-C1; criterio cumplido H12-F2-C2; criterio cumplido H12-F2-C3; criterio cumplido H12-F2-C4; criterio cumplido H12-F2-C5; criterio cumplido H12-F2-C6; criterio cumplido H12-F2-C7; criterio cumplido H12-F2-C8; criterio cumplido H12-F2-C9; criterio cumplido H12-F2-C10; criterio cumplido H12-F2-C11; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T18:24:22-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F12",
+      "texto": "H3-F12: criterio cumplido H3-F12-C1; criterio cumplido H3-F12-C2; criterio cumplido H3-F12-C3; criterio cumplido H3-F12-C4; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
     }
   ]
 }
