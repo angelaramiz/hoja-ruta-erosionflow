@@ -5318,6 +5318,85 @@
       "afecta": [
         "H1-F5"
       ]
+    },
+    {
+      "fecha": "2027-01-01T20:03:11-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Angel aprobó el 2027-01-01 a las 20:01 el metal líquido finito en pepitas y el modelo visual 3×3×9",
+      "accion": "agregar",
+      "id": "H3-F15",
+      "resumen": "Se añadió la fase H3-F15: Unidades y modelo de datos del metal en pepitas",
+      "detalle": [],
+      "afecta": [
+        "H3-F15"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T20:03:11-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Angel aprobó el 2027-01-01 a las 20:01 el metal líquido finito en pepitas y el modelo visual 3×3×9",
+      "accion": "agregar",
+      "id": "H3-F16",
+      "resumen": "Se añadió la fase H3-F16: Flujo finito y conservación del metal en pepitas",
+      "detalle": [],
+      "afecta": [
+        "H3-F16"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T20:03:11-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Angel aprobó el 2027-01-01 a las 20:01 el metal líquido finito en pepitas y el modelo visual 3×3×9",
+      "accion": "agregar",
+      "id": "H3-F17",
+      "resumen": "Se añadió la fase H3-F17: Viscosidad, enfriamiento y solidificación en pepitas",
+      "detalle": [],
+      "afecta": [
+        "H3-F17"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T20:03:11-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Angel aprobó el 2027-01-01 a las 20:01 el metal líquido finito en pepitas y el modelo visual 3×3×9",
+      "accion": "agregar",
+      "id": "H3-F18",
+      "resumen": "Se añadió la fase H3-F18: Integración de la colada en pepitas",
+      "detalle": [],
+      "afecta": [
+        "H3-F18"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T20:03:11-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Angel aprobó el 2027-01-01 a las 20:01 el metal líquido finito en pepitas y el modelo visual 3×3×9",
+      "accion": "agregar",
+      "id": "H3-F19",
+      "resumen": "Se añadió la fase H3-F19: Rendimiento y modelo visual 3×3×9 del metal en pepitas",
+      "detalle": [],
+      "afecta": [
+        "H3-F19"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T20:03:31-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "El texto del criterio no debe nombrar otros mods",
+      "accion": "editar",
+      "id": "H3-F15-C4",
+      "resumen": "Se modificó el criterio H3-F15-C4 (si H3-F15 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "es_mx = es_es y el núcleo no menciona mods ajenos.",
+          "despues": "es_mx = es_es y el núcleo no menciona mods ajenos."
+        }
+      ],
+      "afecta": [
+        "H3-F15-C4",
+        "H3-F15"
+      ]
     }
   ]
 }

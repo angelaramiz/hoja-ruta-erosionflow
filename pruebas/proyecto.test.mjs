@@ -14,7 +14,7 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   const html = fs.readFileSync(path.join(salida, "index.html"), "utf8");
   assert.match(html, /<title>Hoja de ruta — Multibloques modulares \(ErosionFlow\)<\/title>/);
   for (const n of ["Motor de materiales y aleaciones", "Motor de estructuras modulares", "Motor de temperatura real", "Motor de potencia mecánica y transmisión", "Edad de Piedra", "Conceptos futuros: por definir con Angel"]) assert.ok(html.includes(n), n);
-  assert.match(html, /26 de 87 fases hechas/);
+  assert.match(html, /26 de 92 fases hechas/);
   assert.match(html, /data-estado="hecha"/);
   const i = html.indexOf('id="decisiones"');
   assert.ok(i > 0 && i < html.indexOf('class="hitos"'), "las decisiones van antes de los hitos");

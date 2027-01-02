@@ -5,7 +5,7 @@
     "fases": {
       "H1": 7,
       "H2": 7,
-      "H3": 12,
+      "H3": 20,
       "H4": 5,
       "H5": 8,
       "H6": 5,
@@ -109,7 +109,12 @@
       "H13-F2": 6,
       "H7-F7": 8,
       "H18-F5": 8,
-      "H9-F5": 8
+      "H9-F5": 8,
+      "H3-F15": 5,
+      "H3-F16": 5,
+      "H3-F17": 5,
+      "H3-F18": 5,
+      "H3-F19": 5
     }
   },
   "hitos": [
@@ -1001,6 +1006,171 @@
             }
           ],
           "origen": "Pedido por Angel (1-ene-2027): el fuelle se veía como una caja de madera plana"
+        },
+        {
+          "id": "H3-F15",
+          "orden": 14,
+          "nombre": "Unidades y modelo de datos del metal en pepitas",
+          "logro": "El metal líquido se cuenta en pepitas enteras: canal, cucharón y Bessemer pasan de 1,000 a 1,296 mB, y una celda activa guarda de 0 a 81 pepitas y su temperatura.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F11"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F15-C1",
+              "orden": 1,
+              "texto": "Canal, cucharón y Bessemer tienen capacidad 1,296 mB."
+            },
+            {
+              "id": "H3-F15-C2",
+              "orden": 2,
+              "texto": "Una celda activa guarda de 0 a 81 pepitas y la temperatura; una celda fría o vacía no guarda esos datos."
+            },
+            {
+              "id": "H3-F15-C3",
+              "orden": 3,
+              "texto": "Una partida anterior carga sin perder metal, salvo el redondeo a pepita entera, que queda registrado."
+            },
+            {
+              "id": "H3-F15-C4",
+              "orden": 4,
+              "texto": "es_mx = es_es y el núcleo no menciona mods ajenos."
+            }
+          ],
+          "origen": "Aprobado por Angel el 2027-01-01 a las 20:01: metal líquido finito en pepitas, modelo visual 3×3×9"
+        },
+        {
+          "id": "H3-F16",
+          "orden": 15,
+          "nombre": "Flujo finito y conservación del metal en pepitas",
+          "logro": "El metal fundido es finito: baja por gravedad, se iguala con los vecinos en pepitas enteras y la suma de pepitas se conserva, sin fuentes infinitas.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F15"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F16-C1",
+              "orden": 1,
+              "texto": "El metal baja y no sube."
+            },
+            {
+              "id": "H3-F16-C2",
+              "orden": 2,
+              "texto": "La suma de pepitas antes y después de fluir es la misma."
+            },
+            {
+              "id": "H3-F16-C3",
+              "orden": 3,
+              "texto": "No aparece una fuente infinita de molten_*."
+            },
+            {
+              "id": "H3-F16-C4",
+              "orden": 4,
+              "texto": "La igualación lateral no oscila entre dos celdas."
+            }
+          ],
+          "origen": "Aprobado por Angel el 2027-01-01 a las 20:01: metal líquido finito en pepitas"
+        },
+        {
+          "id": "H3-F17",
+          "orden": 16,
+          "nombre": "Viscosidad, enfriamiento y solidificación en pepitas",
+          "logro": "El metal se frena al enfriarse y, al solidificar, forma bloque, lingotes, pepitas o una plancha parcial recuperable según la cuenta.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F16"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F17-C1",
+              "orden": 1,
+              "texto": "El metal se frena al enfriarse y deja de fluir al solidificar."
+            },
+            {
+              "id": "H3-F17-C2",
+              "orden": 2,
+              "texto": "El resultado sólido corresponde a la cuenta: bloque, lingotes, pepitas o plancha."
+            },
+            {
+              "id": "H3-F17-C3",
+              "orden": 3,
+              "texto": "La plancha es un bloque parcial recuperable, de altura pepitas / 81."
+            },
+            {
+              "id": "H3-F17-C4",
+              "orden": 4,
+              "texto": "Dos metales distintos se mezclan solo si hay receta de aleación y ambos siguen líquidos; si no, se separan o se solidifica la interfaz."
+            }
+          ],
+          "origen": "Aprobado por Angel el 2027-01-01 a las 20:01: metal líquido finito en pepitas"
+        },
+        {
+          "id": "H3-F18",
+          "orden": 17,
+          "nombre": "Integración de la colada en pepitas",
+          "logro": "Canales, moldes, cucharón, crisol y Bessemer cuentan en pepitas: el molde de lingote exige 9 y el de bloque 81, y los sobrantes y derrames conservan la cuenta.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F17"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F18-C1",
+              "orden": 1,
+              "texto": "El molde de lingote exige 9 pepitas y el de bloque 81."
+            },
+            {
+              "id": "H3-F18-C2",
+              "orden": 2,
+              "texto": "Cucharón, crisol, canal y Bessemer conservan las pepitas al verter y al recoger."
+            },
+            {
+              "id": "H3-F18-C3",
+              "orden": 3,
+              "texto": "Un derrame al suelo conserva la cuenta."
+            },
+            {
+              "id": "H3-F18-C4",
+              "orden": 4,
+              "texto": "El sangrado del Bessemer mueve pepitas enteras."
+            }
+          ],
+          "origen": "Aprobado por Angel el 2027-01-01 a las 20:01: metal líquido finito en pepitas"
+        },
+        {
+          "id": "H3-F19",
+          "orden": 18,
+          "nombre": "Rendimiento y modelo visual 3×3×9 del metal en pepitas",
+          "logro": "El metal líquido se dibuja con voxels reales 3×3×9 y texturas de 32×32, y 200 celdas activas se mantienen a 20 TPS.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F18"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F19-C1",
+              "orden": 1,
+              "texto": "200 celdas de metal líquido activas se mantienen a 20 TPS."
+            },
+            {
+              "id": "H3-F19-C2",
+              "orden": 2,
+              "texto": "Las celdas quietas duermen y el tope por chunk se respeta."
+            },
+            {
+              "id": "H3-F19-C3",
+              "orden": 3,
+              "texto": "Las texturas nuevas son de 32×32."
+            },
+            {
+              "id": "H3-F19-C4",
+              "orden": 4,
+              "texto": "El modelo en el juego se lee como 3×3×9: 9 capas de lingote y cada capa de 3×3 pepitas."
+            }
+          ],
+          "origen": "Aprobado por Angel el 2027-01-01 a las 20:01: modelo visual real 3×3×9"
         }
       ]
     },
