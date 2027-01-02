@@ -14,7 +14,7 @@ test("la hoja de multibloques modulares muestra título, hitos, decisiones y nin
   const html = fs.readFileSync(path.join(salida, "index.html"), "utf8");
   assert.match(html, /<title>Hoja de ruta — Multibloques modulares \(ErosionFlow\)<\/title>/);
   for (const n of ["Motor de materiales y aleaciones", "Motor de estructuras modulares", "Motor de temperatura real", "Motor de potencia mecánica y transmisión", "Edad de Piedra", "Conceptos futuros: por definir con Angel"]) assert.ok(html.includes(n), n);
-  assert.match(html, /29 de 95 fases hechas/);
+  assert.match(html, /29 de 101 fases hechas/);
   assert.match(html, /data-estado="hecha"/);
   const i = html.indexOf('id="decisiones"');
   assert.ok(i > 0 && i < html.indexOf('class="hitos"'), "las decisiones van antes de los hitos");
@@ -88,7 +88,7 @@ test("la Edad del Cobre va entre Piedra y Bronce y desbloquea las tuberías de c
   const proyecto = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "proyecto.json"), "utf8"));
   const orden = [...plan.hitos].filter(h => !h.cancelado).sort((a, b) => a.orden - b.orden).map(h => h.id);
   assert.deepEqual(orden.slice(orden.indexOf("H7"), orden.indexOf("H7") + 3), ["H7", "H18", "H8"]);
-  assert.deepEqual([...orden].sort(), Array.from({ length: 19 }, (_, i) => "H" + (i + 1)).sort());
+  assert.deepEqual([...orden].sort(), Array.from({ length: 20 }, (_, i) => "H" + (i + 1)).sort());
   const h = id => plan.hitos.find(x => x.id === id);
   const t = id => JSON.stringify(h(id));
   assert.equal(h("H18").nombre, "Edad del Cobre (Calcolítico)");
@@ -154,7 +154,7 @@ test("la hoja de ruta refleja el motor de mantenimiento, la minería temprana y 
   const fase = id => { for (const x of plan.hitos) for (const f of x.fases) if (f.id === id && !f.cancelada) return f; throw new Error(id); };
   const texto = id => [fase(id).nombre, fase(id).logro, ...fase(id).criterios.filter(c => !c.cancelado).map(c => c.texto)].join(" ");
   const orden = [...plan.hitos].filter(x => !x.cancelado).sort((a, b) => a.orden - b.orden).map(x => x.id);
-  assert.deepEqual(orden.slice(5, 8), ["H6", "H19", "H7"]);
+  assert.deepEqual(orden.slice(5, 9), ["H6", "H19", "H20", "H7"]);
   assert.deepEqual(h("H19").depende_de, ["H3", "H5"]);
   assert.equal(h("H19").fases.filter(f => !f.cancelada).length, 6);
   assert.match(texto("H19-F1"), /Nunca baja al azar/);
@@ -198,4 +198,23 @@ test("la hoja de ruta refleja el autocrafteo físico por estaciones", () => {
     assert.ok(deps.some(x => x.startsWith("H19-")), id + " H19");
   }
   assert.match(texto("H16-F1"), /banca automática/);
+});
+
+test("la Era Cero es un hito propio antes de la Edad de Piedra", () => {
+  const plan = JSON.parse(fs.readFileSync(path.join(MOTOR, "datos", "ruta.json"), "utf8"));
+  const h = id => plan.hitos.find(x => x.id === id);
+  const orden = [...plan.hitos].filter(x => !x.cancelado).sort((a, b) => a.orden - b.orden).map(x => x.id);
+  assert.equal(h("H20").nombre, "Era Cero (pedernal y supervivencia a mano)");
+  assert.equal(orden.indexOf("H20") + 1, orden.indexOf("H7"));
+  assert.deepEqual(h("H20").depende_de, ["H1"]);
+  assert.ok(h("H7").depende_de.includes("H20"));
+  assert.ok(h("H7").depende_de.includes("H6"));
+  assert.equal(h("H20").fases.length, 6);
+  for (const f of h("H20").fases) assert.equal(f.origen, "Decidido por Angel (1-ene-2027)");
+  const f2 = h("H20").fases.find(f => f.id === "H20-F2");
+  for (const re of [/piedras sueltas/, /pedernal/, /arcilla/, /cobre nativo/, /a mano/]) assert.match(f2.criterios[0].texto, re);
+  const f6 = h("H7").fases.find(f => f.id === "H7-F6");
+  assert.ok(f6.criterios.find(c => c.id === "H7-F6-C1").cancelado);
+  assert.match(f6.criterios.find(c => c.id === "H7-F6-C1").motivo_cancelacion, /H20-F2-C1/);
+  assert.match(f6.logro, /H20-F2-C1/);
 });

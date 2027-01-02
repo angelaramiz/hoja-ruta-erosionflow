@@ -5397,6 +5397,153 @@
         "H3-F15-C4",
         "H3-F15"
       ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:04-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Decidido por Angel (1-ene-2027): la Era Cero es una era propia antes de la Edad de Piedra",
+      "accion": "agregar",
+      "id": "H20",
+      "resumen": "Se añadió el hito H20: Era Cero (pedernal y supervivencia a mano)",
+      "detalle": [],
+      "afecta": [
+        "H20"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:04-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Decidido por Angel (1-ene-2027): la Era Cero es una era propia antes de la Edad de Piedra",
+      "accion": "agregar",
+      "id": "H20-F1",
+      "resumen": "Se añadió la fase H20-F1: Era Cero inicial por jugador y migración de guardados",
+      "detalle": [],
+      "afecta": [
+        "H20-F1"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:04-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Decidido por Angel (1-ene-2027): la Era Cero es una era propia antes de la Edad de Piedra",
+      "accion": "agregar",
+      "id": "H20-F2",
+      "resumen": "Se añadió la fase H20-F2: Recolección superficial a mano",
+      "detalle": [],
+      "afecta": [
+        "H20-F2"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:04-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Decidido por Angel (1-ene-2027): la Era Cero es una era propia antes de la Edad de Piedra",
+      "accion": "agregar",
+      "id": "H20-F3",
+      "resumen": "Se añadió la fase H20-F3: Tallado de pedernal y herramientas de pedernal",
+      "detalle": [],
+      "afecta": [
+        "H20-F3"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:05-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Decidido por Angel (1-ene-2027): la Era Cero es una era propia antes de la Edad de Piedra",
+      "accion": "agregar",
+      "id": "H20-F4",
+      "resumen": "Se añadió la fase H20-F4: Fuego por fricción con arco y yesca",
+      "detalle": [],
+      "afecta": [
+        "H20-F4"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:05-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Decidido por Angel (1-ene-2027): la Era Cero es una era propia antes de la Edad de Piedra",
+      "accion": "agregar",
+      "id": "H20-F5",
+      "resumen": "Se añadió la fase H20-F5: Fibras, tendedero y refugio opcional",
+      "detalle": [],
+      "afecta": [
+        "H20-F5"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:05-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Decidido por Angel (1-ene-2027): la Era Cero es una era propia antes de la Edad de Piedra",
+      "accion": "agregar",
+      "id": "H20-F6",
+      "resumen": "Se añadió la fase H20-F6: Pozo de río y avance a la Edad de Piedra",
+      "detalle": [],
+      "afecta": [
+        "H20-F6"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:05-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Trasladado a H20-F2-C1 (Era Cero, recolección superficial a mano), por decisión de Angel del 1-ene-2027",
+      "accion": "cancelar",
+      "id": "H7-F6-C1",
+      "resumen": "Se canceló el criterio H7-F6-C1",
+      "detalle": [],
+      "afecta": [
+        "H7-F6-C1"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:05-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Decidido por Angel (1-ene-2027): la Era Cero es una era propia antes de la Edad de Piedra",
+      "accion": "editar",
+      "id": "H7-F6",
+      "resumen": "Se modificó la fase H7-F6 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "nombre",
+          "antes": "Minería temprana: Era Cero y Edad de Piedra",
+          "despues": "Minería temprana de la Edad de Piedra"
+        },
+        {
+          "campo": "logro",
+          "antes": "La minería empieza con herramientas simples, batea y fuego para fracturar la roca.",
+          "despues": "La minería empieza con herramientas simples, batea y fuego para fracturar la roca. La recolección superficial de la Era Cero, antes en H7-F6-C1, pasó a H20-F2-C1 (H20, Era Cero)."
+        }
+      ],
+      "afecta": [
+        "H7-F6"
+      ]
+    },
+    {
+      "fecha": "2027-01-01T22:11:05-06:00",
+      "quien": "mine (PM de ErosionFlow)",
+      "motivo": "Decidido por Angel (1-ene-2027): la Era Cero es una era propia antes de la Edad de Piedra",
+      "accion": "editar",
+      "id": "H7",
+      "resumen": "Se modificó el hito H7",
+      "detalle": [
+        {
+          "campo": "objetivo",
+          "antes": "Primera era, incluida la Era Cero: herramientas de piedra, fogata, arcilla y horno de pozo para cerámica, con energía de las manos; minería temprana con martillo de piedra, pico de asta, batea y fractura por fuego (H7-F6).",
+          "despues": "Era Uno, después de la Era Cero (H20): herramientas de piedra, fogata, arcilla y horno de pozo para cerámica, con energía de las manos; minería temprana con martillo de piedra, pico de asta, batea y fractura por fuego (H7-F6)."
+        },
+        {
+          "campo": "depende_de",
+          "antes": [
+            "H6"
+          ],
+          "despues": [
+            "H20",
+            "H6"
+          ]
+        }
+      ],
+      "afecta": [
+        "H7"
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "siguientes": {
-    "hito": 20,
+    "hito": 21,
     "fases": {
       "H1": 7,
       "H2": 7,
@@ -21,7 +21,8 @@
       "H16": 4,
       "H17": 2,
       "H18": 6,
-      "H19": 7
+      "H19": 7,
+      "H20": 7
     },
     "criterios": {
       "H1-F1": 5,
@@ -114,7 +115,13 @@
       "H3-F16": 5,
       "H3-F17": 5,
       "H3-F18": 5,
-      "H3-F19": 5
+      "H3-F19": 5,
+      "H20-F1": 7,
+      "H20-F2": 7,
+      "H20-F3": 7,
+      "H20-F4": 7,
+      "H20-F5": 8,
+      "H20-F6": 8
     }
   },
   "hitos": [
@@ -1762,11 +1769,292 @@
       ]
     },
     {
-      "id": "H7",
+      "id": "H20",
       "orden": 8,
-      "nombre": "Edad de Piedra",
-      "objetivo": "Primera era, incluida la Era Cero: herramientas de piedra, fogata, arcilla y horno de pozo para cerámica, con energía de las manos; minería temprana con martillo de piedra, pico de asta, batea y fractura por fuego (H7-F6).",
+      "nombre": "Era Cero (pedernal y supervivencia a mano)",
+      "objetivo": "Primera era, antes de la Edad de Piedra (H7): supervivencia a mano sin hornos, sin metal y sin automatización; recolección superficial, tallado de pedernal, fuego por fricción, tendedero y refugio opcional; el pozo de arcilla y grava del río junto con el fuego desbloquea la Edad de Piedra.",
       "depende_de": [
+        "H1"
+      ],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H20-F1",
+          "orden": 1,
+          "nombre": "Era Cero inicial por jugador y migración de guardados",
+          "logro": "Cada jugador nuevo empieza en la Era Cero, antes de la Edad de Piedra, sin alterar el progreso de los jugadores existentes.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H20-F1-C1",
+              "orden": 1,
+              "texto": "La era CERO («cero») es la primera del enum Era y su siguiente era es PIEDRA; se conserva el orden PIEDRA, COBRE, BRONCE, HIERRO y posteriores. RegistroEras, ErasJugador, EraSync y ClientEraCache usan CERO como valor inicial."
+            },
+            {
+              "id": "H20-F1-C2",
+              "orden": 2,
+              "texto": "Un jugador nuevo en supervivencia empieza en CERO y ve «Era Cero» con /erosionflow era, tanto en un mundo nuevo como al entrar por primera vez a un mundo existente. Dos jugadores del mismo mundo pueden estar en eras distintas."
+            },
+            {
+              "id": "H20-F1-C3",
+              "orden": 3,
+              "texto": "Los jugadores existentes conservan su era: los que estaban en PIEDRA siguen en PIEDRA aunque el guardado anterior no almacenara esa entrada, y los de COBRE o posteriores conservan la suya. Esto incluye jugadores desconectados de un mundo anterior al momento de actualizar."
+            },
+            {
+              "id": "H20-F1-C4",
+              "orden": 4,
+              "texto": "La migración es idempotente: la era persiste al guardar, volver a entrar, morir, reaparecer y cambiar de dimensión. Solo un operador puede bajar de era a propósito con /erosionflow era fijar."
+            },
+            {
+              "id": "H20-F1-C5",
+              "orden": 5,
+              "texto": "En la Era Cero la fabricación es solo manual y todavía no existe ninguna automatización. El servidor impide que un jugador en CERO fabrique o use hornos, carboneras, herramientas de metal y la manivela, sin perder los ingredientes; los jugadores desde PIEDRA conservan los accesos que ya tenían y el creativo queda exento."
+            },
+            {
+              "id": "H20-F1-C6",
+              "orden": 6,
+              "texto": "La era y sus mensajes están traducidos en en_us, es_es y es_mx, con es_mx idéntico a es_es. Hay pruebas de jugador nuevo, migración de guardados anteriores y bloqueo por era, y capturas reales de /erosionflow era para un jugador nuevo y uno migrado."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
+        },
+        {
+          "id": "H20-F2",
+          "orden": 2,
+          "nombre": "Recolección superficial a mano",
+          "logro": "El jugador obtiene a mano los materiales básicos para sobrevivir, sin hornos ni metal.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H20-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H20-F2-C1",
+              "orden": 1,
+              "texto": "En la superficie hay piedras sueltas, pedernal, arcilla y algunos fragmentos de cobre nativo que se recogen a mano (criterio trasladado desde H7-F6-C1)."
+            },
+            {
+              "id": "H20-F2-C2",
+              "orden": 2,
+              "texto": "También hay en la superficie palos caídos, pasto con fibras vegetales, pasto seco y arbustos con bayas; se recogen con clic derecho a mano vacía y las bayas se pueden comer para recuperar hambre."
+            },
+            {
+              "id": "H20-F2-C3",
+              "orden": 3,
+              "texto": "Cerca del punto de aparición de un mundo normal se generan todos los recursos necesarios para completar la Era Cero, incluido un depósito de arcilla y grava junto a agua. Los fragmentos de cobre nativo solo aparecen como indicadores cerca de vetas de cobre nativo en basalto (H1-F6), son escasos y se guardan para la Edad del Cobre."
+            },
+            {
+              "id": "H20-F2-C4",
+              "orden": 4,
+              "texto": "Cada recurso se recoge una sola vez, incluso si dos jugadores interactúan a la vez; al quitar el bloque de apoyo se suelta una sola vez. La generación ocurre al crear chunks nuevos, sin reescribir chunks existentes ni regenerar menas. Todo usa bloques normales, sin voxels de minería ni mini-bloques."
+            },
+            {
+              "id": "H20-F2-C5",
+              "orden": 5,
+              "texto": "Las texturas nuevas son pixel art de 32×32 con el estilo de esta era: piedra, madera, cuero y fibra. Todos los objetos y bloques están traducidos en en_us, es_es y es_mx, con es_mx idéntico a es_es."
+            },
+            {
+              "id": "H20-F2-C6",
+              "orden": 6,
+              "texto": "Hay pruebas de generación, drops únicos y vínculo del cobre con el basalto, y capturas reales de la superficie y de la recolección a mano."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
+        },
+        {
+          "id": "H20-F3",
+          "orden": 3,
+          "nombre": "Tallado de pedernal y herramientas de pedernal",
+          "logro": "El jugador talla pedernal sobre una piedra plana para fabricar lascas, un cuchillo y un hacha.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H20-F2"
+          ],
+          "criterios": [
+            {
+              "id": "H20-F3-C1",
+              "orden": 1,
+              "texto": "Una piedra plana se coloca en el mundo con piedras sueltas. Con pedernal en la mano, el jugador talla con clics manuales usando una piedra suelta como percutor, y elige producir lascas, una cabeza de cuchillo o una cabeza de hacha; la opción elegida y el avance se muestran en pantalla."
+            },
+            {
+              "id": "H20-F3-C2",
+              "orden": 2,
+              "texto": "Cada pedernal tallado se consume una vez y da el resultado elegido más lascas. Las lascas sirven para cortar fibras y cueros. Las cabezas se atan a un palo con fibra vegetal para obtener el cuchillo de pedernal y el hacha de pedernal, sin metal ni mesa de crafteo."
+            },
+            {
+              "id": "H20-F3-C3",
+              "orden": 3,
+              "texto": "El cuchillo corta fibras y obtiene cuero crudo de animales de caza que dan cuero; el hacha corta troncos y da ramas y hojas. Ninguna de las dos herramientas extrae menas ni reemplaza un pico."
+            },
+            {
+              "id": "H20-F3-C4",
+              "orden": 4,
+              "texto": "El hacha y el cuchillo se desafilan con el uso real, trabajan más lento cuando están desafilados y se vuelven a afilar sobre la piedra plana con lascas."
+            },
+            {
+              "id": "H20-F3-C5",
+              "orden": 5,
+              "texto": "Las texturas nuevas son pixel art de 32×32 con piedra, madera y fibra. Objetos, bloques y mensajes están traducidos en en_us, es_es y es_mx, con es_mx idéntico a es_es."
+            },
+            {
+              "id": "H20-F3-C6",
+              "orden": 6,
+              "texto": "Hay pruebas de cada opción de tallado, del armado, del desgaste y del afilado, y capturas reales de frente, de lado y del tallado en curso, además de las dos herramientas."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
+        },
+        {
+          "id": "H20-F4",
+          "orden": 4,
+          "nombre": "Fuego por fricción con arco y yesca",
+          "logro": "El jugador enciende fuego a mano con un arco de fricción y yesca de pasto seco.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H20-F3"
+          ],
+          "criterios": [
+            {
+              "id": "H20-F4-C1",
+              "orden": 1,
+              "texto": "El arco de fricción se fabrica a mano con palos y fibra vegetal; la yesca se hace con pasto seco."
+            },
+            {
+              "id": "H20-F4-C2",
+              "orden": 2,
+              "texto": "El jugador coloca la yesca en el suelo y mantiene el clic derecho con el arco de fricción durante 5 segundos (configurable): aparece una brasa con humo y después fuego pequeño. Soltar antes interrumpe el intento sin gastar la yesca."
+            },
+            {
+              "id": "H20-F4-C3",
+              "orden": 3,
+              "texto": "El fuego se apaga al consumirse 2–4 minutos después (configurable, con multiplicador global de tiempo), con agua o a mano, y el jugador puede añadir palos una vez encendido. No se propaga sin control. Bajo la lluvia directa no se enciende un fuego nuevo."
+            },
+            {
+              "id": "H20-F4-C4",
+              "orden": 4,
+              "texto": "El fuego usa el motor de temperatura existente con un máximo de 600–900 °C, visible en tooltip o Jade, y permite cocinar a mano un alimento por vez. No procesa menas, no funde metal ni cuece cerámica."
+            },
+            {
+              "id": "H20-F4-C5",
+              "orden": 5,
+              "texto": "Datos y ticks solo mientras el fuego está encendido. Las texturas nuevas de 32×32 muestran piedra, madera y fibra; todo está traducido en en_us, es_es y es_mx, con es_mx idéntico a es_es."
+            },
+            {
+              "id": "H20-F4-C6",
+              "orden": 6,
+              "texto": "Hay pruebas de encendido, interrupción, lluvia, apagado y límites de cocción, y capturas reales del fuego de frente, de lado y encendido."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
+        },
+        {
+          "id": "H20-F5",
+          "orden": 5,
+          "nombre": "Fibras, tendedero y refugio opcional",
+          "logro": "El jugador tuerce fibra, seca cueros y cuerdas en un tendedero y puede construir un refugio de ramas y hojas.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H20-F3"
+          ],
+          "criterios": [
+            {
+              "id": "H20-F5-C1",
+              "orden": 1,
+              "texto": "El jugador tuerce a mano fibras vegetales para hacer cuerda húmeda de fibra y corta un cuero crudo con el cuchillo de pedernal o una lasca para rasparlo."
+            },
+            {
+              "id": "H20-F5-C2",
+              "orden": 2,
+              "texto": "El tendedero se arma a mano con palos y fibra vegetal y muestra colgados hasta dos cueros o cuerdas. El jugador carga y retira cada pieza a mano."
+            },
+            {
+              "id": "H20-F5-C3",
+              "orden": 3,
+              "texto": "Al aire libre y sin lluvia, la cuerda húmeda se vuelve cuerda de fibra y el cuero raspado se vuelve cuero en 2 minutos (configurable, con multiplicador global de tiempo). La lluvia pausa el secado. Al romper el tendedero caen el tendedero y todo su contenido, sin duplicar."
+            },
+            {
+              "id": "H20-F5-C4",
+              "orden": 4,
+              "texto": "El refugio inclinado de ramas y hojas es opcional: mide 3 bloques de ancho, 3 de profundidad y hasta 3 de alto, se orienta en las cuatro direcciones y no sobrescribe bloques existentes. Protege de la lluvia a quien esté debajo y se desmonta devolviendo los materiales."
+            },
+            {
+              "id": "H20-F5-C5",
+              "orden": 5,
+              "texto": "Nada de esta fase automatiza la carga, la descarga o la fabricación: no hay capabilities de inventario, tolvas ni redstone. No se usa energía animal. Los bloques del refugio son fijos y no hay derrumbes."
+            },
+            {
+              "id": "H20-F5-C6",
+              "orden": 6,
+              "texto": "Datos solo en tendederos activos. Las texturas nuevas son pixel art de 32×32 de piedra, madera, cuero y fibra; todo está traducido en en_us, es_es y es_mx, con es_mx idéntico a es_es."
+            },
+            {
+              "id": "H20-F5-C7",
+              "orden": 7,
+              "texto": "Hay pruebas de secado, lluvia, colocación y desmontaje, y capturas reales del tendedero y del refugio de frente, de lado y en uso."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
+        },
+        {
+          "id": "H20-F6",
+          "orden": 6,
+          "nombre": "Pozo de río y avance a la Edad de Piedra",
+          "logro": "Sacar arcilla y grava del río y dominar el fuego desbloquea la Edad de Piedra.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H20-F2",
+            "H20-F3",
+            "H20-F4"
+          ],
+          "criterios": [
+            {
+              "id": "H20-F6-C1",
+              "orden": 1,
+              "texto": "Junto a ríos o agua hay depósitos de arcilla y grava. El jugador extrae a mano con clic derecho y cada extracción reduce el depósito hasta formar un pozo; al agotarse, el bloque completo desaparece y deja el hueco. La excavación usa bloques y estados normales, sin voxels de minería, y no provoca derrumbes."
+            },
+            {
+              "id": "H20-F6-C2",
+              "orden": 2,
+              "texto": "Los depósitos son finitos y no se regeneran. Cada pozo garantizado cerca del punto de aparición da al menos la arcilla necesaria para avanzar."
+            },
+            {
+              "id": "H20-F6-C3",
+              "orden": 3,
+              "texto": "El jugador en CERO pasa a PIEDRA cuando ha extraído a mano al menos 2 bolas de arcilla de un pozo de río y ha encendido al menos un fuego por fricción con arco y yesca, en cualquier orden. Ambos requisitos se guardan por jugador. Solo la arcilla superficial, solo la grava o solo el fuego no bastan."
+            },
+            {
+              "id": "H20-F6-C4",
+              "orden": 4,
+              "texto": "Al avanzar, el jugador recibe un mensaje que anuncia la Edad de Piedra y el desbloqueo del horno de fosa o de barro (H7-F4 y el horno de arcilla existente), la carbonera y la manivela (H5-F7). Los demás jugadores no cambian de era y nadie retrocede."
+            },
+            {
+              "id": "H20-F6-C5",
+              "orden": 5,
+              "texto": "Un jugador nuevo puede completar en supervivencia, desde cero, el recorrido de recolección, tallado, fuego y pozo sin usar metal, hornos ni automatización. El refugio, el cuchillo, el hacha y el cuero no son obligatorios para avanzar."
+            },
+            {
+              "id": "H20-F6-C6",
+              "orden": 6,
+              "texto": "Las texturas del pozo son pixel art de 32×32 con el estilo de piedra, madera, cuero y fibra. Todo está traducido en en_us, es_es y es_mx, con es_mx idéntico a es_es."
+            },
+            {
+              "id": "H20-F6-C7",
+              "orden": 7,
+              "texto": "Build limpio con todas las pruebas en verde, incluidas IndependenceTest y RecipeDocsTest. Hay pruebas de cada combinación de requisitos y del agotamiento del pozo, medición de 20 TPS y capturas reales del pozo antes y después de extraer y del mensaje de avance."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "orden": 9,
+      "nombre": "Edad de Piedra",
+      "objetivo": "Era Uno, después de la Era Cero (H20): herramientas de piedra, fogata, arcilla y horno de pozo para cerámica, con energía de las manos; minería temprana con martillo de piedra, pico de asta, batea y fractura por fuego (H7-F6).",
+      "depende_de": [
+        "H20",
         "H6"
       ],
       "cancelado": false,
@@ -1924,8 +2212,8 @@
         {
           "id": "H7-F6",
           "orden": 6,
-          "nombre": "Minería temprana: Era Cero y Edad de Piedra",
-          "logro": "La minería empieza con herramientas simples, batea y fuego para fracturar la roca.",
+          "nombre": "Minería temprana de la Edad de Piedra",
+          "logro": "La minería empieza con herramientas simples, batea y fuego para fracturar la roca. La recolección superficial de la Era Cero, antes en H7-F6-C1, pasó a H20-F2-C1 (H20, Era Cero).",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [
             "H7-F1"
@@ -1934,7 +2222,9 @@
             {
               "id": "H7-F6-C1",
               "orden": 1,
-              "texto": "Incluye la Era Cero: en la superficie hay piedras sueltas, pedernal, arcilla y algunos fragmentos de cobre nativo que se recogen a mano."
+              "texto": "Incluye la Era Cero: en la superficie hay piedras sueltas, pedernal, arcilla y algunos fragmentos de cobre nativo que se recogen a mano.",
+              "cancelado": true,
+              "motivo_cancelacion": "Trasladado a H20-F2-C1 (Era Cero, recolección superficial a mano), por decisión de Angel del 1-ene-2027"
             },
             {
               "id": "H7-F6-C2",
@@ -2030,7 +2320,7 @@
     },
     {
       "id": "H8",
-      "orden": 10,
+      "orden": 11,
       "nombre": "Edad del Bronce",
       "objetivo": "Tercera era: aleación de cobre y estaño para obtener bronce, con crisol y moldes; se siguen usando el horno de arcilla, el carbón vegetal en pila o fosa y el fuelle manual de la Edad del Cobre, y se agregan manivelas, poleas, engranes y contrapesos. Incluye la minería de bronce: pico de bronce, canales de lavado y pico de prospección (H8-F7).",
       "depende_de": [
@@ -2281,7 +2571,7 @@
     },
     {
       "id": "H9",
-      "orden": 11,
+      "orden": 12,
       "nombre": "Edad del Hierro",
       "objetivo": "Esquema: bajo horno (bloomery), fragua y fuelle; hierro esponja y forja, unos 5 minutos por lupia. Incluye puntales de madera y derrumbes que dejan escombro fijo (H9-F3).",
       "depende_de": [
@@ -2505,7 +2795,7 @@
     },
     {
       "id": "H10",
-      "orden": 12,
+      "orden": 13,
       "nombre": "Preindustrial",
       "objetivo": "Esquema: rueda de agua y molino de viento, con torque bajo, variable y limitado para molinos, fuelles y martinetes; ejes, poleas, engranes y contrapesos. Sin energía animal.",
       "depende_de": [
@@ -2588,7 +2878,7 @@
     },
     {
       "id": "H11",
-      "orden": 13,
+      "orden": 14,
       "nombre": "Primera Revolución Industrial",
       "objetivo": "Esquema: coque, calderas y máquina de vapor como primera fuente de alta potencia, pudelado y laminado.",
       "depende_de": [
@@ -2714,7 +3004,7 @@
     },
     {
       "id": "H12",
-      "orden": 14,
+      "orden": 15,
       "nombre": "Acero",
       "objetivo": "Esquema: alto horno con coque (unos 10 minutos de calentamiento inicial y después continuo), Bessemer y BOF, colada y temple.",
       "depende_de": [
@@ -2905,7 +3195,7 @@
     },
     {
       "id": "H13",
-      "orden": 15,
+      "orden": 16,
       "nombre": "Electrificación",
       "objetivo": "Esquema: dinamos movidos por máquinas de vapor o turbinas, horno de arco eléctrico y electrólisis del aluminio.",
       "depende_de": [
@@ -2988,7 +3278,7 @@
     },
     {
       "id": "H14",
-      "orden": 16,
+      "orden": 17,
       "nombre": "Petroquímica",
       "objetivo": "Esquema: destilación, craqueo, plásticos y química.",
       "depende_de": [
@@ -3026,7 +3316,7 @@
     },
     {
       "id": "H15",
-      "orden": 17,
+      "orden": 18,
       "nombre": "Moderna",
       "objetivo": "Esquema: automatización, CNC, electrónica y control de emisiones.",
       "depende_de": [
@@ -3064,7 +3354,7 @@
     },
     {
       "id": "H16",
-      "orden": 18,
+      "orden": 19,
       "nombre": "Add-on aparte: integración LinePipes × ErosionFlow",
       "objetivo": "La integración con LinePipes es un add-on aparte, con su propio jar (nombre de trabajo «LinePipes × ErosionFlow»), que requiere LinePipes y ErosionFlow y solo hace algo cuando ambos están instalados. Ninguno de los dos mods base lo contiene: LinePipes sigue siendo solo tuberías, puertos y tuberías Ender, y el núcleo de ErosionFlow no incluye código de LinePipes. Es una excepción a la decisión 1 (decisión 19). Incluye el desbloqueo de las tuberías de cobre en la Edad del Cobre (H18), las tuberías de líquidos del tier refractario para metal fundido, con riesgo de taponamiento por solidificación, el desgaste y mantenimiento de tuberías, puertos, acoplamientos y tuberías Ender (H16-F3), y pruebas con y sin LinePipes sobre los puertos de las estructuras, mediante capabilities de Forge.",
       "depende_de": [
@@ -3234,7 +3524,7 @@
     },
     {
       "id": "H17",
-      "orden": 19,
+      "orden": 20,
       "nombre": "Conceptos futuros: por definir con Angel",
       "objetivo": "Espacio reservado para otros conceptos que Angel tiene en mente; no se define nada todavía.",
       "depende_de": [],
@@ -3260,7 +3550,7 @@
     },
     {
       "id": "H18",
-      "orden": 9,
+      "orden": 10,
       "nombre": "Edad del Cobre (Calcolítico)",
       "objetivo": "Segunda era, entre la Edad de Piedra (H7) y la Edad del Bronce (H8): fundición de cobre nativo y malaquita a unos 1,085 °C en el horno de arcilla con fuelle, colada de cobre en moldes abiertos y herramientas de cobre, más blandas que las de bronce. En esta era se desbloquean las tuberías de cobre de LinePipes (H16). Incluye la minería de cobre guiada por las manchas de malaquita (H18-F4).",
       "depende_de": [
