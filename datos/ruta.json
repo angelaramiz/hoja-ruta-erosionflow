@@ -1008,8 +1008,105 @@
           "origen": "Pedido por Angel (1-ene-2027): el fuelle se veía como una caja de madera plana"
         },
         {
-          "id": "H3-F15",
+          "id": "H3-F12c",
           "orden": 14,
+          "nombre": "Fuelle con cuero real (ronda 2 visual)",
+          "logro": "El fuelle de forja se distingue al instante con tablas de madera en cuña con veta clara y tachuelas de latón, cuero oscuro con pliegues horizontales de acordeón claramente separados de la madera, bisagra de latón y pose comprimida real sin entidad de bloque.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F12b"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F12c-C1",
+              "orden": 1,
+              "texto": "Dos tablas de madera en forma de pera/cuña con textura más clara y veta visible, tachuelas de latón y bisagra de latón junto a la tobera."
+            },
+            {
+              "id": "H3-F12c-C2",
+              "orden": 2,
+              "texto": "Cuero marrón rojizo oscuro con pliegues horizontales de acordeón claramente distintos de la madera."
+            },
+            {
+              "id": "H3-F12c-C3",
+              "orden": 3,
+              "texto": "En pose activa comprimida (activo=true, compresion=true) la tabla superior pivota en la bisagra y los pliegues se compactan sin atravesar la madera."
+            },
+            {
+              "id": "H3-F12c-C4",
+              "orden": 4,
+              "texto": "Solo cambios visuales (modelos/texturas/pruebas): cero cambios de lógica y sin entidad de bloque ni NBT."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
+        },
+        {
+          "id": "H3-F13",
+          "orden": 15,
+          "nombre": "Fusión por cualquier fuente de calor",
+          "logro": "Cualquier bloque metálico fundible alcanza su punto de fusión sin necesidad de lava, se registra en FundidosActivos en el mismo tick con su temperatura real inicial, conserva su masa en mB, respeta la carcasa del convertidor Bessemer y transfiere su temperatura a MapaCalor al solidificar.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F5",
+            "H3-F7",
+            "H3-F12"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F13-C1",
+              "orden": 1,
+              "texto": "Bloques de hierro (1,538 °C), oro (1,064 °C) y cobre (1,085 °C) se funden sin lava al superar su punto de fusión."
+            },
+            {
+              "id": "H3-F13-C2",
+              "orden": 2,
+              "texto": "Al fundirse, el bloque líquido se registra en FundidosActivos en el mismo tick con temperatura real inicial (nunca 20 °C frío en Jade) y se sincroniza al cliente."
+            },
+            {
+              "id": "H3-F13-C3",
+              "orden": 3,
+              "texto": "Al enfriarse bajo su punto de solidificación vuelve a bloque sólido transfiriendo su temperatura a MapaCalor."
+            },
+            {
+              "id": "H3-F13-C4",
+              "orden": 4,
+              "texto": "Conservación de masa (bloque 1,296 mB, marco de cobre 576 mB, lámina 144 mB) y carcasa Bessemer (riveted_steel_plate) intacta a 1,590 °C."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
+        },
+        {
+          "id": "H3-F13b",
+          "orden": 16,
+          "nombre": "Tres correcciones de fundición en lava profunda",
+          "logro": "En lava profunda (>1,538 °C, y<-39), los lingotes de hierro sueltan gotas fundidas flotantes de forma determinista en el mismo punto, el mineral crudo deja escoria flotante visible sobre la lava, y en lava superficial (1,200 °C) el hierro no se funde.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H3-F6",
+            "H3-F13"
+          ],
+          "criterios": [
+            {
+              "id": "H3-F13b-C1",
+              "orden": 1,
+              "texto": "Lingote de hierro en lava profunda (y=-48, 1,660 °C) produce gota fundida (erosionflow:molten_drop, 144 mB) flotando sobre la lava de forma determinista (3/3 repeticiones en el mismo punto)."
+            },
+            {
+              "id": "H3-F13b-C2",
+              "orden": 2,
+              "texto": "Mineral crudo de hierro (raw_iron) en lava profunda produce escoria (erosionflow:slag) flotante y visible sobre la superficie de la lava."
+            },
+            {
+              "id": "H3-F13b-C3",
+              "orden": 3,
+              "texto": "Lingote de hierro en lava superficial (y=63, 1,200 °C) no se funde (permanece bajo su punto de fusión de 1,538 °C)."
+            }
+          ],
+          "origen": "Decidido por Angel (1-ene-2027)"
+        },
+        {
+          "id": "H3-F15",
+          "orden": 17,
           "nombre": "Unidades y modelo de datos del metal en pepitas",
           "logro": "El metal líquido se cuenta en pepitas enteras: canal, cucharón y Bessemer pasan de 1,000 a 1,296 mB, y una celda activa guarda de 0 a 81 pepitas y su temperatura.",
           "responsable": "dev_mine (openbot-pm_vm)",
@@ -1042,7 +1139,7 @@
         },
         {
           "id": "H3-F16",
-          "orden": 15,
+          "orden": 18,
           "nombre": "Flujo finito y conservación del metal en pepitas",
           "logro": "El metal fundido es finito: baja por gravedad, se iguala con los vecinos en pepitas enteras y la suma de pepitas se conserva, sin fuentes infinitas.",
           "responsable": "dev_mine (openbot-pm_vm)",
@@ -1075,7 +1172,7 @@
         },
         {
           "id": "H3-F17",
-          "orden": 16,
+          "orden": 19,
           "nombre": "Viscosidad, enfriamiento y solidificación en pepitas",
           "logro": "El metal se frena al enfriarse y, al solidificar, forma bloque, lingotes, pepitas o una plancha parcial recuperable según la cuenta.",
           "responsable": "dev_mine (openbot-pm_vm)",
@@ -1108,7 +1205,7 @@
         },
         {
           "id": "H3-F18",
-          "orden": 17,
+          "orden": 20,
           "nombre": "Integración de la colada en pepitas",
           "logro": "Canales, moldes, cucharón, crisol y Bessemer cuentan en pepitas: el molde de lingote exige 9 y el de bloque 81, y los sobrantes y derrames conservan la cuenta.",
           "responsable": "dev_mine (openbot-pm_vm)",
@@ -1141,7 +1238,7 @@
         },
         {
           "id": "H3-F19",
-          "orden": 18,
+          "orden": 21,
           "nombre": "Rendimiento y modelo visual 3×3×9 del metal en pepitas",
           "logro": "El metal líquido se dibuja con voxels reales 3×3×9 y texturas de 32×32, y 200 celdas activas se mantienen a 20 TPS.",
           "responsable": "dev_mine (openbot-pm_vm)",

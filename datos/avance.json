@@ -501,6 +501,59 @@
       "fecha": "2027-01-01T19:10:00-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F12c": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F12c-C1",
+        "H3-F12c-C2",
+        "H3-F12c-C3",
+        "H3-F12c-C4"
+      ],
+      "nota": "Ronda 2 visual del fuelle: tablas en forma de pera/cuña con madera más clara, tachuelas y bisagra de latón, cuero oscuro en pliegues de acordeón bien diferenciados, pose comprimida articulada y cero cambios de lógica ni BlockEntity.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "06534ce",
+        "pruebas": "93 suites, 558 tests (0 fallos); E2E en vivo con jar propio ErosionFlow-0.2.0.192.jar (SHA-256 dd200a96...): 3/4, perfil, superior, 4 orientaciones, reposo y compresión"
+      },
+      "fecha": "2027-01-01T21:48:00-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F13": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F13-C1",
+        "H3-F13-C2",
+        "H3-F13-C3",
+        "H3-F13-C4"
+      ],
+      "nota": "Fusión por cualquier fuente de calor sin lava: hierro, oro y cobre se funden al alcanzar su punto de fusión, registran temperatura real inicial en el mismo tick en FundidosActivos, solidifican transfiriendo calor a MapaCalor, conservan masa (1,296 / 576 / 144 mB) y dejan intacta la carcasa Bessemer a 1,590 °C. Nota: adenda c-myds5sbn-dbdb (pepitas al enfriar flujo no-fuente) sigue pendiente para parche o H3-F15.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "f5af7a8",
+        "pruebas": "93 suites, 558 tests (0 fallos); E2E en vivo con jar propio ErosionFlow-0.2.0.192.jar, video real-time 18s sin lava y benchmark TPS 200 bloques calientes (20.00 TPS prom, 4.79 ms MSPT)"
+      },
+      "fecha": "2027-01-01T21:48:00-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F13b": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F13b-C1",
+        "H3-F13b-C2",
+        "H3-F13b-C3"
+      ],
+      "nota": "Tres correcciones en lava profunda (y=-48, 1,660 °C): lingote de hierro suelta gota fundida (144 mB) flotando en el mismo punto exacto en 3/3 repeticiones, mineral crudo de hierro genera escoria flotante visible sobre la lava y en lava superficial (y=63, 1,200 °C) el hierro no se funde.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "f5af7a8",
+        "pruebas": "93 suites, 558 tests (0 fallos); E2E en vivo con jar propio ErosionFlow-0.2.0.192.jar: 3/3 lingotes de hierro en lava y=-48, 4x raw_iron -> 4x slag flotante, 1x iron_ingot en y=63 sin fusión"
+      },
+      "fecha": "2027-01-01T21:48:00-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
   },
   "bitacora": [

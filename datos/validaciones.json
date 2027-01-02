@@ -970,6 +970,153 @@
         "fecha": "2027-01-01T19:06:00-06:00"
       },
       "firma": "+gw5KlQVqfziImYY/OFpvt4dr/0T8HLyOFZGl63MzyOba87TUIBvmhcHYVW9MjdaVRJoSEPXpNE6q76Qy6bFDA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F12c",
+      "resultado": "validada",
+      "motivo": "APROBADA: silueta de cuña en pera clara, cuero oscuro con pliegues horizontales diferenciados de la madera, bisagra y tachuelas de latón, pose comprimida articulada, sin BlockEntity.",
+      "fecha": "2027-01-01T21:49:50-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "1642b8b6330ca6d066e4fceb1241753797195e2fff4fdcbfda379f913e5d4e27",
+      "definicion_sha256": "a95f088ef0e4dbcad75ebab9deddc635a3bc77126cf7c8799d37245b7c0c3041",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F12c-1.png",
+          "descripcion": "Fuelle H3-F12c en reposo (vista 3/4): tablas de madera clara en cuña, tachuelas y bisagra de latón, cuero oscuro en pliegues de acordeón junto al horno de arcilla",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "06534ce",
+          "sha256": "d17276986dfb916bc125ac8d12cc3884e44b8d3032f556f875208b843bf44816",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12c-2.png",
+          "descripcion": "Fuelle H3-F12c comprimido (activo=true, compresion=true, vista 3/4): la tabla superior pivota en la bisagra y los pliegues se compactan",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "06534ce",
+          "sha256": "3aedcdce592e6ec3d94583f64b476d09eca25938b39a424553811abe722a53ab",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12c-3.png",
+          "descripcion": "Fuelle H3-F12c vista lateral en reposo mostrando silueta en cuña, tobera alineada al horno y contraste madera-cuero",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "06534ce",
+          "sha256": "0bba5304ddeca6bab9da1e1d664a28137727bceef8e5036b9c8dfc28e9c2ddc9",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F12c-4.png",
+          "descripcion": "Fuelle H3-F12c vista lateral comprimida verificando cierre limpio sin colisiones de geometría",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "06534ce",
+          "sha256": "6cce147e8f6b6473cc5887c2e1540b67d6480cbc88643d3418fe6cba39b62d56",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Compilación propia de 06534ce (ErosionFlow-0.2.0.192.jar, SHA-256 dd200a96a521fe4e0ccd382a20d06245d0af7a06ca826b6d7b676011caf7e60f), 93 suites / 558 tests (0 fallos), auditoría de diff (solo modelos/texturas/test, 0 lógica), verificación data get block sin BlockEntity, capturas en vivo 3/4, perfil, superior y 4 orientaciones en reposo y compresión.",
+        "resultado": "APROBADA: silueta de cuña en pera clara, cuero oscuro con pliegues horizontales diferenciados de la madera, bisagra y tachuelas de latón, pose comprimida articulada, sin BlockEntity.",
+        "commit": "06534ce",
+        "fecha": "2027-01-01T21:49:50-06:00"
+      },
+      "firma": "4kyVelTpaMAuFBz794ucYJIyzGz2a9QqpFK5sHVGLRZA5041F6ARcwLev1fRHtQ/d5L972hFlYPqtUBdlGAfAw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F13",
+      "resultado": "validada",
+      "motivo": "APROBADA: fusión sin lava para hierro/oro/cobre con temperatura inicial real en tick 0, solidificación limpia con transferencia térmica, Bessemer intacto a 1,590 °C, masa exacta (copper_frame 576 mB, iron_plate 144 mB) y 20.00 TPS prom (mín 19.98, MSPT 4.79 ms). Pendiente aparte: adenda c-myds5sbn-dbdb (pepitas al enfriar flujo no-fuente).",
+      "fecha": "2027-01-01T21:49:50-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "56f01ce57fb1c220dc6eca82dfbdab2b3f0e890040e8987214cbb338e436f03d",
+      "definicion_sha256": "46b8e2cc66c97b385d2617131c5cd3efbb7ed9475e3483b2e7ae84344f265331",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F13-1.png",
+          "descripcion": "Hierro fundido sin lava: Jade muestra 1,591 °C · fundido · blanco desde el primer tick (sin 20 °C frío)",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "f5af7a8",
+          "sha256": "7d0db9dcd5544feabcfae834e4bf9496944b57c5f7e0aba2f29d7bca1bfb02f9",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F13-2.png",
+          "descripcion": "Solidificación tras enfriar bajo 1,538 °C: vuelve a bloque de hierro caliente transfiriendo temperatura a MapaCalor y calentando los ladrillos adyacentes a 368 °C",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "f5af7a8",
+          "sha256": "ab080e951c1fabcecf8d6f1068438bee95cb86d8f56415198da6e6cdd0f88128",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Compilación propia de f5af7a8/06534ce (ErosionFlow-0.2.0.192.jar), 93 suites / 558 tests (0 fallos), E2E en vivo sin lava con bloques de hierro (1,620 °C), oro (1,150 °C) y cobre (1,150 °C), enfriamiento y solidificación con transferencia a MapaCalor, carcasa Bessemer (riveted_steel_plate) a 1,590 °C, conservación de masa (1,296 / 576 / 144 mB), video real-time de 18 s y benchmark TPS con 200 bloques calientes (300 activos).",
+        "resultado": "APROBADA: fusión sin lava para hierro/oro/cobre con temperatura inicial real en tick 0, solidificación limpia con transferencia térmica, Bessemer intacto a 1,590 °C, masa exacta (copper_frame 576 mB, iron_plate 144 mB) y 20.00 TPS prom (mín 19.98, MSPT 4.79 ms). Pendiente aparte: adenda c-myds5sbn-dbdb (pepitas al enfriar flujo no-fuente).",
+        "commit": "f5af7a8",
+        "fecha": "2027-01-01T21:49:50-06:00"
+      },
+      "firma": "hYBjEm4JIRE1FF/eeVlgKIzPEbC/1miv55YiWxNMklwe0lGhMztBYhvQNEbKosVc7YEJgtzeuQZrKyVlqxUjDg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H3-F13b",
+      "resultado": "validada",
+      "motivo": "APROBADA: 3/3 lingotes de hierro generaron erosionflow:molten_drop (iron, 144 mB) flotando en [110.5, -47.091111, 10.5]; 4x raw_iron generó 4x erosionflow:slag flotante y visible; en y=63 (1,200 °C) el lingote alcanzó 1,189.8 °C sin fundirse.",
+      "fecha": "2027-01-01T21:49:50-06:00",
+      "firmante": "mine (PM de los mods de Angel)",
+      "avance_sha256": "d703d4b718069b83c084e36c3abe6d318b19d99058b90d91c5e769ec4870303a",
+      "definicion_sha256": "31981c948212ed179950c1e2ed1bb14ab71e2856a5707d04b49df160f21793bb",
+      "capturas": [
+        {
+          "archivo": "capturas/H3-F13b-1.png",
+          "descripcion": "Repetición 1/3: lingote de hierro en lava profunda (y=-48, 1,660 °C) produce gota fundida (144 mB) flotando en [110.5, -47.09, 10.5]",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "f5af7a8",
+          "sha256": "f18b0591f037b723ff59b5e4a1ddf0ad7aaa762192a1cc7237c886879e46cdfc",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F13b-2.png",
+          "descripcion": "Repetición 2/3 en el mismo punto exacto: gota fundida de hierro (144 mB) flotando en [110.5, -47.09, 10.5]",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "f5af7a8",
+          "sha256": "4137148bbee7a868a026c4da2b2dd13deddd597ab479ff3dcb8286b6e242a98f",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F13b-3.png",
+          "descripcion": "Repetición 3/3 en el mismo punto exacto: gota fundida de hierro (144 mB) flotando en [110.5, -47.09, 10.5]",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "f5af7a8",
+          "sha256": "b0844f409fd78d5ed104e88d9cd9d9844ab02fde108bd3e66a325d381746b82a",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H3-F13b-4.png",
+          "descripcion": "Mineral crudo de hierro (4x raw_iron) en lava profunda (y=-48, 1,660 °C) genera 4x erosionflow:slag flotando visible sobre la lava",
+          "fecha": "2027-01-01T21:49:50-06:00",
+          "commit": "f5af7a8",
+          "sha256": "33da7544a82e58c9b38f12b301991f07fd241cebfdfbfd0731a3aba8a7b361c2",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "E2E en vivo en lava profunda a y=-48 (1,660 °C > 1,538 °C) con 3 repeticiones de minecraft:iron_ingot en el mismo punto exacto, 4x minecraft:raw_iron para verificar escoria flotante, y prueba negativa con minecraft:iron_ingot en lava superficial a y=63 (1,200 °C).",
+        "resultado": "APROBADA: 3/3 lingotes de hierro generaron erosionflow:molten_drop (iron, 144 mB) flotando en [110.5, -47.091111, 10.5]; 4x raw_iron generó 4x erosionflow:slag flotante y visible; en y=63 (1,200 °C) el lingote alcanzó 1,189.8 °C sin fundirse.",
+        "commit": "f5af7a8",
+        "fecha": "2027-01-01T21:49:50-06:00"
+      },
+      "firma": "mDSj2+SfjRq5iojYHqXhWgeqZTZBguBjug72l73/wMCGmhawi8nkhdurPFg8u/aq9oxdhFiCdZs0LOnN6kIVAQ=="
     }
   ]
 }
